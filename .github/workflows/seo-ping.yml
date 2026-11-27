@@ -1,0 +1,54 @@
+name: seo-ping
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # täglich 06:17 (MEZ) / 07:17 (MESZ)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Alle Seiten neu melden (nur nach großen Umbauten)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [config.yaml]   # nach Config-Änderungen sofort laufen
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seo-ping
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Seiten prüfen, melden, Feed aktualisieren
+        id: ping
+        run: python -m seo_ping.main ${{ inputs.force && '--force' || '' }}
+
+      # Auch bei Fehlern speichern: sonst gehen erkannte Änderungen verloren
+      # (fehlgeschlagene Meldungen stehen als „pending“ im Zustand und werden nachgeholt).
+      - name: Zustand und Feed committen
+        if: always()
+        run: |
+          git config user.name "seo-ping[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json feed/profile-feed.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen am Zustand."
+          else
+            git commit -m "chore(seo-ping): Zustand $(date -u +%F)"
+            git push
+          fi

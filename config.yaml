@@ -1,0 +1,121 @@
+# seo-ping – Konfiguration
+# Alles, was du anpassen willst, steht hier. Nach Änderungen einfach committen und pushen.
+
+person:
+  name: Martin Schäpe
+  url: https://martin-schaepe.de
+  description: Lehrer und Bildungsforscher – forschungsbasiertes Unterrichtsmaterial für Grundschule und Klasse 5–10.
+
+# IndexNow: meldet geänderte Seiten an Bing, Yandex, Seznam, Naver u. a.
+# Der Schlüssel ist absichtlich öffentlich: Er muss als Datei unter
+# https://<domain>/<key>.txt erreichbar sein (liegt in der Website unter public/).
+indexnow:
+  key: c9d6e6105b7a224b7136bf548b631f52
+  endpoint: https://api.indexnow.org/indexnow
+
+# Eigene Domains. Für jede Domain wird die Sitemap gelesen und jede Seite
+# per Inhalts-Hash mit dem letzten Lauf verglichen. Nur geänderte/neue Seiten
+# werden gemeldet.
+sites:
+  - host: martin-schaepe.de
+    sitemap: https://martin-schaepe.de/sitemap.xml
+  - host: materialnest.de
+    sitemap: https://materialnest.de/sitemap.xml
+  # - host: leuchtturm.academy
+  #   sitemap: https://leuchtturm.academy/sitemap.xml
+
+# Die Linkseite auf deiner Website (liest feed/profile-feed.json live ein).
+hub_page: https://martin-schaepe.de/de/materialien-und-profile
+
+# Profile auf anderen Plattformen. Erscheinen auf der Linkseite und im
+# strukturierten Datensatz (schema.org Person.sameAs).
+profiles:
+  - platform: materialnest
+    label: Materialnest
+    url: https://materialnest.de/
+    description: Alle Unterrichtsmaterialien mit Vorschau
+  - platform: eduki
+    label: eduki
+    url: https://eduki.com/de/autor/4580873/martin-schaepe-1
+    description: Mein Shop für Unterrichtsmaterial
+  - platform: youtube
+    label: YouTube
+    url: https://www.youtube.com/@materialnest
+    description: Erklärvideos, Geschichten und Shorts
+  - platform: instagram
+    label: Instagram
+    url: https://www.instagram.com/materialnest_martin/
+    description: Einblicke in neue Materialien
+  - platform: pinterest
+    label: Pinterest
+    url: https://www.pinterest.de/materialnest_martin/
+    description: Ideen und Materialien zum Merken
+  - platform: researchgate
+    label: ResearchGate
+    url: https://www.researchgate.net/profile/Martin-Schaepe
+    description: Wissenschaftliche Veröffentlichungen
+
+# Quellen für „Neue Inhalte“ auf der Linkseite.
+sources:
+  youtube:
+    enabled: true
+    channel_id: UCEKS61pqED5E7l_1Iy0BhXQ   # @materialnest
+    max_items: 12
+  materialnest:
+    enabled: true
+    host: materialnest.de
+    # Produktseiten haben zwei Pfad-Ebenen, z. B. /advent-winter/xm
+    item_path_depth: 2
+    max_items: 12
+  eduki:
+    # Eduki-Links werden NICHT bei eduki abgefragt, sondern aus deinen
+    # Materialnest-Seiten gelesen (die verlinken jedes Material auf eduki).
+    enabled: true
+    link_pattern: 'https://eduki\.com/[a-z]{2}/material/\d+/[^"''\s<>#?]*'
+  orcid:
+    # ResearchGate blockt automatische Abrufe. Veröffentlichungen kommen daher
+    # über die offene ORCID-API. Trage hier deine ORCID-iD ein (0000-0000-0000-0000).
+    enabled: true
+    orcid_id: ""
+    max_items: 20
+  manual:
+    # Einträge, die automatisch nicht abrufbar sind (z. B. Instagram-Posts,
+    # ResearchGate-Publikationen ohne ORCID). Felder: platform, title, url, date (optional).
+    items:
+      - platform: researchgate
+        title: "Aufmerksamkeit als sozial und räumlich hervorgebrachte Praxis – eine erziehungswissenschaftliche Rekonstruktion und ihre professionellen Konsequenzen für inklusiven Unterricht"
+        url: https://www.researchgate.net/publication/404762625
+      - platform: researchgate
+        title: "Wer spielt mit wem – und wer sitzt neben wem?"
+        url: https://www.researchgate.net/publication/417751663
+        date: 2026
+      - platform: researchgate
+        title: "Wer sagt die Wahrheit? Historische Methodenkompetenz im Sachunterricht fördern"
+        url: https://www.researchgate.net/publication/417652755
+        date: 2026
+
+# Klassische XML-RPC-Pings (Ping-O-Matic). Wirken heute kaum noch; werden
+# deshalb nur ausgelöst, wenn sich auf einer Domain wirklich etwas geändert hat.
+legacy_pings:
+  enabled: true
+  endpoints:
+    - http://rpc.pingomatic.com/
+
+crawl:
+  user_agent: "seo-ping/1.0 (+https://martin-schaepe.de)"
+  timeout_seconds: 20
+  own_site_workers: 4          # parallele Abrufe der eigenen Seiten
+  own_site_delay_seconds: 0.2  # Pause je Abruf auf eigenen Domains
+  external_delay_seconds: 2.0  # Pause je Abruf auf fremden Domains
+
+healthcheck:
+  # Externe Links (z. B. die ~270 eduki-Links) werden rotierend geprüft,
+  # damit fremde Server nicht täglich hunderte Anfragen bekommen.
+  max_external_checks_per_run: 25
+  # Diese Plattformen blocken Bots grundsätzlich (403/429) – das gilt nicht als „tot“.
+  bot_blocking_hosts: [researchgate.net, instagram.com, pinterest.de, pinterest.com]
+  fail_on_dead_links: true
+
+output:
+  feed_file: feed/profile-feed.json
+  state_file: state.json
