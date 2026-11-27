@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-27T20:59:55+00:00",
+  "generated_at": "2026-11-27T21:29:11+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -44,7 +44,7 @@
       "description": "Wissenschaftliche Veröffentlichungen"
     }
   ],
-  "eduki_material_count": 268,
+  "eduki_material_count": 270,
   "sections": [
     {
       "platform": "materialnest",
@@ -52,17 +52,17 @@
       "items": [
         {
           "platform": "materialnest",
-          "title": "Mathe-Adventskalender Klasse 6: 24 Türchen zum Wiederholen · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xm",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2434771/mathe-adventskalender-klasse-6-24-tuerchen-zum-wiederholen-brueche-dezimalzahlen-groessen-prozente-daten"
-        },
-        {
-          "platform": "materialnest",
           "title": "KI-Adventskalender: Wie denkt eine Maschine? – 24 Türchen ohne Gerät · Für Advent und Winter",
           "url": "https://materialnest.de/advent-winter/xk",
           "date": "2026-11-27",
           "eduki_url": "https://eduki.com/de/material/2434849/ki-adventskalender-wie-denkt-eine-maschine-24-tuerchen-ohne-geraet-klasse-3-4"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Mathe-Adventskalender Klasse 6: 24 Türchen zum Wiederholen · Für Advent und Winter",
+          "url": "https://materialnest.de/advent-winter/xm",
+          "date": "2026-11-27",
+          "eduki_url": "https://eduki.com/de/material/2434771/mathe-adventskalender-klasse-6-24-tuerchen-zum-wiederholen-brueche-dezimalzahlen-groessen-prozente-daten"
         },
         {
           "platform": "materialnest",
@@ -94,6 +94,20 @@
         },
         {
           "platform": "materialnest",
+          "title": "Einstiegs-Set",
+          "url": "https://materialnest.de/eva-ki/b01",
+          "date": "2026-11-27",
+          "eduki_url": "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-ki-impulskarten-ab-klasse-4-sek-i"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Das komplette EVA-KI-Paket",
+          "url": "https://materialnest.de/eva-ki/b02",
+          "date": "2026-11-27",
+          "eduki_url": "https://eduki.com/de/material/2029094/ki-im-unterricht-das-grosse-bundle-1"
+        },
+        {
+          "platform": "materialnest",
           "title": "Lehrkräfte-Handbuch",
           "url": "https://materialnest.de/eva-ki/m01",
           "date": "2026-11-27",
@@ -119,20 +133,6 @@
           "url": "https://materialnest.de/eva-ki/m04",
           "date": "2026-11-27",
           "eduki_url": "https://eduki.com/de/material/2029081/ki-kompetenz-beobachtung-diagnose-foerderung"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Einstiegs-Set",
-          "url": "https://materialnest.de/eva-ki/b01",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-ki-impulskarten-ab-klasse-4-sek-i"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Das komplette EVA-KI-Paket",
-          "url": "https://materialnest.de/eva-ki/b02",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2029094/ki-im-unterricht-das-grosse-bundle-1"
         }
       ]
     },
@@ -141,81 +141,81 @@
       "title": "Neue Videos auf YouTube",
       "items": [
         {
+          "date": "2026-11-27",
+          "image": "https://i4.ytimg.com/vi/kY7nIiZLZ8w/hqdefault.jpg",
           "platform": "youtube",
           "title": "Die zwölf Raunächte – Wintergeschichte in 12 Folgen | Lese-Countdown für Klasse 3–6",
-          "url": "https://www.youtube.com/watch?v=kY7nIiZLZ8w",
-          "date": "2026-11-27",
-          "image": "https://i4.ytimg.com/vi/kY7nIiZLZ8w/hqdefault.jpg"
+          "url": "https://www.youtube.com/watch?v=kY7nIiZLZ8w"
         },
         {
+          "date": "2026-11-27",
+          "image": "https://i3.ytimg.com/vi/rWgcAcKlcYA/hqdefault.jpg",
           "platform": "youtube",
           "title": "Russisch: Wo bleibt Lina? Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/rWgcAcKlcYA",
-          "date": "2026-11-27",
-          "image": "https://i3.ytimg.com/vi/rWgcAcKlcYA/hqdefault.jpg"
+          "url": "https://www.youtube.com/shorts/rWgcAcKlcYA"
         },
         {
+          "date": "2026-11-26",
+          "image": "https://i2.ytimg.com/vi/QPSM5bhoncI/hqdefault.jpg",
           "platform": "youtube",
           "title": "Wo steht das Verb auf Türkisch? Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/QPSM5bhoncI",
-          "date": "2026-11-26",
-          "image": "https://i2.ytimg.com/vi/QPSM5bhoncI/hqdefault.jpg"
+          "url": "https://www.youtube.com/shorts/QPSM5bhoncI"
         },
         {
+          "date": "2026-11-26",
+          "image": "https://i4.ytimg.com/vi/cPVKP72NqwE/hqdefault.jpg",
           "platform": "youtube",
           "title": "Wo steht das Verb auf Türkisch? Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/cPVKP72NqwE",
-          "date": "2026-11-26",
-          "image": "https://i4.ytimg.com/vi/cPVKP72NqwE/hqdefault.jpg"
+          "url": "https://www.youtube.com/shorts/cPVKP72NqwE"
         },
         {
+          "date": "2026-11-25",
+          "image": "https://i4.ytimg.com/vi/OM9AGXUlHoA/hqdefault.jpg",
           "platform": "youtube",
           "title": "„ihn“ klein, „das Blau“ groß: Woran erkennt ein Kind das? | Großschreibung Grundschule",
-          "url": "https://www.youtube.com/shorts/OM9AGXUlHoA",
-          "date": "2026-11-25",
-          "image": "https://i4.ytimg.com/vi/OM9AGXUlHoA/hqdefault.jpg"
+          "url": "https://www.youtube.com/shorts/OM9AGXUlHoA"
         },
         {
+          "date": "2026-11-23",
+          "image": "https://i2.ytimg.com/vi/-BNmSunMSSc/hqdefault.jpg",
           "platform": "youtube",
           "title": "Nomen kann man anfassen? Ein Kind zeigt, warum die Regel nicht reicht | Großschreibung Grundschule",
-          "url": "https://www.youtube.com/shorts/-BNmSunMSSc",
-          "date": "2026-11-23",
-          "image": "https://i2.ytimg.com/vi/-BNmSunMSSc/hqdefault.jpg"
+          "url": "https://www.youtube.com/shorts/-BNmSunMSSc"
         },
         {
+          "date": "2026-11-23",
+          "image": "https://i3.ytimg.com/vi/r8pvln3wf-g/hqdefault.jpg",
           "platform": "youtube",
           "title": "Wo steht das Verb? Feldermodell und Satzglieder mit Wortkarten | Grammatik Grundschule",
-          "url": "https://www.youtube.com/shorts/r8pvln3wf-g",
-          "date": "2026-11-23",
-          "image": "https://i3.ytimg.com/vi/r8pvln3wf-g/hqdefault.jpg"
+          "url": "https://www.youtube.com/shorts/r8pvln3wf-g"
         },
         {
+          "date": "2026-11-23",
+          "image": "https://i2.ytimg.com/vi/--S7zLONHV4/hqdefault.jpg",
           "platform": "youtube",
           "title": "Wo steht die Personalform? Satzglieder umstellen mit Legekarten | Krabbe Klara · Werkstatt 1",
-          "url": "https://www.youtube.com/watch?v=--S7zLONHV4",
-          "date": "2026-11-23",
-          "image": "https://i2.ytimg.com/vi/--S7zLONHV4/hqdefault.jpg"
+          "url": "https://www.youtube.com/watch?v=--S7zLONHV4"
         },
         {
+          "date": "2026-11-22",
+          "image": "https://i2.ytimg.com/vi/UilJDv59Xdo/hqdefault.jpg",
           "platform": "youtube",
           "title": "Krabbe Klara und die Satzklammer – Trailer zu Staffel 1 (Deutsch, Klasse 3–6)",
-          "url": "https://www.youtube.com/watch?v=UilJDv59Xdo",
-          "date": "2026-11-22",
-          "image": "https://i2.ytimg.com/vi/UilJDv59Xdo/hqdefault.jpg"
+          "url": "https://www.youtube.com/watch?v=UilJDv59Xdo"
         },
         {
+          "date": "2026-11-22",
+          "image": "https://i3.ytimg.com/vi/JtM4nNbIcfc/hqdefault.jpg",
           "platform": "youtube",
           "title": "Wo steht das Verb im Aussagesatz? Satzglieder umstellen | Krabbe Klara · Folge 1",
-          "url": "https://www.youtube.com/watch?v=JtM4nNbIcfc",
-          "date": "2026-11-22",
-          "image": "https://i3.ytimg.com/vi/JtM4nNbIcfc/hqdefault.jpg"
+          "url": "https://www.youtube.com/watch?v=JtM4nNbIcfc"
         },
         {
+          "date": "2026-11-19",
+          "image": "https://i4.ytimg.com/vi/Wf5hKSI4Htk/hqdefault.jpg",
           "platform": "youtube",
           "title": "„Nomen schreibt man groß“ – reicht das? Die Blau-Szene aus meinem Praxissemester #Shorts",
-          "url": "https://www.youtube.com/shorts/Wf5hKSI4Htk",
-          "date": "2026-11-19",
-          "image": "https://i4.ytimg.com/vi/Wf5hKSI4Htk/hqdefault.jpg"
+          "url": "https://www.youtube.com/shorts/Wf5hKSI4Htk"
         }
       ]
     },
