@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-27T20:49:40+00:00",
+  "generated_at": "2026-11-27T20:59:55+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -52,17 +52,17 @@
       "items": [
         {
           "platform": "materialnest",
-          "title": "KI-Adventskalender: Wie denkt eine Maschine? – 24 Türchen ohne Gerät · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xk",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2434849/ki-adventskalender-wie-denkt-eine-maschine-24-tuerchen-ohne-geraet-klasse-3-4"
-        },
-        {
-          "platform": "materialnest",
           "title": "Mathe-Adventskalender Klasse 6: 24 Türchen zum Wiederholen · Für Advent und Winter",
           "url": "https://materialnest.de/advent-winter/xm",
           "date": "2026-11-27",
           "eduki_url": "https://eduki.com/de/material/2434771/mathe-adventskalender-klasse-6-24-tuerchen-zum-wiederholen-brueche-dezimalzahlen-groessen-prozente-daten"
+        },
+        {
+          "platform": "materialnest",
+          "title": "KI-Adventskalender: Wie denkt eine Maschine? – 24 Türchen ohne Gerät · Für Advent und Winter",
+          "url": "https://materialnest.de/advent-winter/xk",
+          "date": "2026-11-27",
+          "eduki_url": "https://eduki.com/de/material/2434849/ki-adventskalender-wie-denkt-eine-maschine-24-tuerchen-ohne-geraet-klasse-3-4"
         },
         {
           "platform": "materialnest",
@@ -94,20 +94,6 @@
         },
         {
           "platform": "materialnest",
-          "title": "Einstiegs-Set",
-          "url": "https://materialnest.de/eva-ki/b01",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-ki-impulskarten-ab-klasse-4-sek-i"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Das komplette EVA-KI-Paket",
-          "url": "https://materialnest.de/eva-ki/b02",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2029094/ki-im-unterricht-das-grosse-bundle-1"
-        },
-        {
-          "platform": "materialnest",
           "title": "Lehrkräfte-Handbuch",
           "url": "https://materialnest.de/eva-ki/m01",
           "date": "2026-11-27",
@@ -133,6 +119,20 @@
           "url": "https://materialnest.de/eva-ki/m04",
           "date": "2026-11-27",
           "eduki_url": "https://eduki.com/de/material/2029081/ki-kompetenz-beobachtung-diagnose-foerderung"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Einstiegs-Set",
+          "url": "https://materialnest.de/eva-ki/b01",
+          "date": "2026-11-27",
+          "eduki_url": "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-ki-impulskarten-ab-klasse-4-sek-i"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Das komplette EVA-KI-Paket",
+          "url": "https://materialnest.de/eva-ki/b02",
+          "date": "2026-11-27",
+          "eduki_url": "https://eduki.com/de/material/2029094/ki-im-unterricht-das-grosse-bundle-1"
         }
       ]
     },
