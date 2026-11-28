@@ -5,6 +5,16 @@
    "status": 200,
    "verdict": "ok"
   },
+  "https://eduki.com/de/material/2029044/ki-scheckkarten-16-hilfeka": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2029044/ki-scheckkarten-16-hilfekarten-a": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
   "https://eduki.com/de/material/2029044/ki-scheckkarten-16-hilfekarten-ab-klasse-4-sek-i-1": {
    "checked_at": "2026-11-27T20:59:55+00:00",
    "status": 200,
@@ -27,16 +37,6 @@
   },
   "https://eduki.com/de/material/2029094/ki-im-unterricht-das-grosse-bundle-1": {
    "checked_at": "2026-11-27T20:59:55+00:00",
-   "status": 200,
-   "verdict": "ok"
-  },
-  "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-k": {
-   "checked_at": "2026-11-27T21:29:11+00:00",
-   "status": 200,
-   "verdict": "ok"
-  },
-  "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-ki-impu": {
-   "checked_at": "2026-11-27T21:29:11+00:00",
    "status": 200,
    "verdict": "ok"
   },
@@ -355,6 +355,121 @@
    "status": 200,
    "verdict": "ok"
   },
+  "https://eduki.com/de/material/2431265/nebenan-48-perspektiv-karten-figuren-ereignisse-fragen-und-vier-spiele-klasse-3-6": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2431355/winterabenteuer-klasse-3-4-4-einheiten-erlebnispaedagogik-fuer-advent-und-winter": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2431373/winterabenteuer-klasse-5-6-4-einheiten-erlebnispaedagogik-fuer-advent-und-winter": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432784/brueche-check-klasse-6-kurzdiagnose-mit-auswertungsraster-wo-fange-ich-mit-der-foerderung-an": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432811/bruch-als-anteil-foerderstunde-mathe-klasse-5-6-teil-ganzes-anteil": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432818/brueche-kuerzen-und-erweitern-foerderstunde-mathe-klasse-6-gleichwertige-brueche-verstehen": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432829/nebenan-gesamtpaket-perspektivwechsel-und-soziale-vielfalt-fuer-ein-ganzes-schuljahr-klasse-3-4": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432832/brueche-vergleichen-und-ordnen-foerderstunde-mathe-klasse-6-mit-streifen-und-zahlenstrahl": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432842/brueche-und-dezimalzahlen-foerderstunde-mathe-klasse-6-das-komma-verstehen": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432855/brueche-addieren-und-subtrahieren-foerderstunde-mathe-klasse-6-erst-gleich-einteilen-dann-rechnen": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432865/nebenan-grundpaket-geld-sprachen-hausaufgaben-mit-lehrkraftband-und-karten-klasse-3-4": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432867/brueche-multiplizieren-und-dividieren-foerderstunde-mathe-klasse-6-von-und-wie-oft-passt": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432872/nebenan-gesamtpaket-perspektivwechsel-und-soziale-vielfalt-fuer-ein-ganzes-schuljahr-klasse-5-6": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432878/nebenan-grundpaket-geld-sprachen-hausaufgaben-mit-lehrkraftband-und-karten-klasse-5-6": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432879/sachaufgaben-mit-bruechen-foerderstunde-mathe-klasse-6-schritt-fuer-schritt-zur-antwort": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2432908/foerderstunde-mathe-brueche-klasse-6-brueche-check-7-druckfertige-foerderstunden-paket": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2433390/im-dunkeln-hoeren-gruselgeschichten-genau-lesen-atmosphaere-sinne-und-vorstellungsbilder-klasse-3-4": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2433410/im-dunkeln-hoeren-gruselgeschichten-genau-lesen-atmosphaere-sinne-und-vorstellungsbilder-klasse-5-6": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2433417/roemer-legionaer-und-lager-echter-fund-marschgepaeck-wiegen-mythos-check-klasse-3-4": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2433419/was-der-text-verschweigt-leerstellen-andeutungen-und-unsichere-erzaehler-in-gruselgeschichten-klasse-3-4": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2433430/was-der-text-verschweigt-leerstellen-andeutungen-und-unsichere-erzaehler-in-gruselgeschichten-klasse-5-6": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2433440/alte-schauer-grimms-fuerchten-lernen-und-hauffs-gespensterschiff-maerchen-und-sage-klasse-3-4": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2433442/roemer-und-germanen-limes-gesichtsmaske-hermann-mythos-klasse-3-4": {
+   "checked_at": "2026-11-28T14:15:24+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
   "https://www.instagram.com/materialnest_martin/": {
    "checked_at": "2026-11-27T20:59:55+00:00",
    "status": null,
@@ -381,6 +496,16 @@
    {
     "platform": "eduki",
     "title": "Materialien & Profile – Martin Schäpe",
+    "url": "https://eduki.com/de/material/2029044/ki-scheckkarten-16-hilfeka"
+   },
+   {
+    "platform": "eduki",
+    "title": "Materialien & Profile – Martin Schäpe",
+    "url": "https://eduki.com/de/material/2029044/ki-scheckkarten-16-hilfekarten-a"
+   },
+   {
+    "platform": "eduki",
+    "title": "Materialien & Profile – Martin Schäpe",
     "url": "https://eduki.com/de/material/2029044/ki-scheckkarten-16-hilfekarten-ab-klasse-4-sek-i-1"
    },
    {
@@ -402,16 +527,6 @@
     "platform": "eduki",
     "title": "Materialien & Profile – Martin Schäpe",
     "url": "https://eduki.com/de/material/2029094/ki-im-unterricht-das-grosse-bundle-1"
-   },
-   {
-    "platform": "eduki",
-    "title": "Materialien & Profile – Martin Schäpe",
-    "url": "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-k"
-   },
-   {
-    "platform": "eduki",
-    "title": "Materialien & Profile – Martin Schäpe",
-    "url": "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-ki-impu"
    },
    {
     "platform": "eduki",
@@ -1837,6 +1952,13 @@
   "orcid": [],
   "youtube": [
    {
+    "date": "2026-11-28",
+    "image": "https://i2.ytimg.com/vi/y9ctP0nh3p4/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "Auf Arabisch darf das Verb nach vorn – Krabbe Klara vergleicht #Shorts",
+    "url": "https://www.youtube.com/shorts/y9ctP0nh3p4"
+   },
+   {
     "date": "2026-11-27",
     "image": "https://i4.ytimg.com/vi/kY7nIiZLZ8w/hqdefault.jpg",
     "platform": "youtube",
@@ -1917,8 +2039,8 @@
  },
  "last_submission": {
   "martin-schaepe.de": {
-   "at": "2026-11-27T21:29:11+00:00",
-   "count": 30
+   "at": "2026-11-28T14:15:24+00:00",
+   "count": 4
   },
   "materialnest.de": {
    "at": "2026-11-27T21:32:13+00:00",
@@ -1996,21 +2118,21 @@
    "eduki_links": [],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c15cb9f41cca51119c2a",
+   "hash": "778a34abf690bf6ddd99",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-11-27T21:29:11+00:00",
+   "last_changed": "2026-11-28T14:15:24+00:00",
    "last_modified": null,
    "lastmod": "2026-11-27T21:27:04.741Z",
    "title": "Hilf mir, besseres Lernmaterial zu bauen. — Martin Schäpe"
   },
   "https://martin-schaepe.de/de/materialien-und-profile": {
    "eduki_links": [
+    "https://eduki.com/de/material/2029044/ki-scheckkarten-16-hilfekarten-a",
     "https://eduki.com/de/material/2029044/ki-scheckkarten-16-hilfekarten-ab-klasse-4-sek-i-1",
     "https://eduki.com/de/material/2029059/ki-recherche-im-unterricht-lehrkraefte-handbuch-ab-klasse-4-sek-i-1",
     "https://eduki.com/de/material/2029069/ki-im-unterricht-3-werkzeuge-2-klassen-plakate-forscherheft-ab-klasse-4-sek-i",
     "https://eduki.com/de/material/2029081/ki-kompetenz-beobachtung-diagnose-foerderung",
     "https://eduki.com/de/material/2029094/ki-im-unterricht-das-grosse-bundle-1",
-    "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-ki-impu",
     "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-ki-impulskarten-ab-klasse-4-sek-i",
     "https://eduki.com/de/material/2431355/winterabenteuer-klasse-3-4-4-einheiten-erlebnispaedagogik-fuer-advent-und-winter",
     "https://eduki.com/de/material/2431373/winterabenteuer-klasse-5-6-4-einheiten-erlebnispaedagogik-fuer-advent-und-winter",
@@ -2019,11 +2141,11 @@
     "https://eduki.com/de/material/2434911/die-zwoelf-raunaechte-wintergeschichte-in-12-folgen-mit-aufgaben-zum-literarischen-lernen-klasse-3-4",
     "https://eduki.com/de/material/2434924/die-zwoelf-raunaechte-wintergeschichte-in-12-folgen-mit-aufgaben-zum-literarischen-lernen-klasse-5-6"
    ],
-   "etag": "\"sllscs12qb5zu2\"",
+   "etag": "\"yftv4od9yd5zu2\"",
    "first_seen": "2026-11-27T21:29:11+00:00",
-   "hash": "2011994ab57af886b5c7",
+   "hash": "a6a5f3fd0767cada7e2f",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-11-27T21:29:11+00:00",
+   "last_changed": "2026-11-28T14:15:24+00:00",
    "last_modified": null,
    "lastmod": "2026-11-27T21:27:04.741Z",
    "title": "Materialien & Profile – Martin Schäpe"
@@ -2187,21 +2309,21 @@
    "eduki_links": [],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "2879fbbe12662172098a",
+   "hash": "553bb1bed5abd7b6abe4",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-11-27T21:29:11+00:00",
+   "last_changed": "2026-11-28T14:15:24+00:00",
    "last_modified": null,
    "lastmod": "2026-11-27T21:27:04.741Z",
    "title": "Help me build better learning materials. — Martin Schäpe"
   },
   "https://martin-schaepe.de/en/materialien-und-profile": {
    "eduki_links": [
+    "https://eduki.com/de/material/2029044/ki-scheckkarten-16-hilfeka",
     "https://eduki.com/de/material/2029044/ki-scheckkarten-16-hilfekarten-ab-klasse-4-sek-i-1",
     "https://eduki.com/de/material/2029059/ki-recherche-im-unterricht-lehrkraefte-handbuch-ab-klasse-4-sek-i-1",
     "https://eduki.com/de/material/2029069/ki-im-unterricht-3-werkzeuge-2-klassen-plakate-forscherheft-ab-klasse-4-sek-i",
     "https://eduki.com/de/material/2029081/ki-kompetenz-beobachtung-diagnose-foerderung",
     "https://eduki.com/de/material/2029094/ki-im-unterricht-das-grosse-bundle-1",
-    "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-k",
     "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-ki-impulskarten-ab-klasse-4-sek-i",
     "https://eduki.com/de/material/2431355/winterabenteuer-klasse-3-4-4-einheiten-erlebnispaedagogik-fuer-advent-und-winter",
     "https://eduki.com/de/material/2431373/winterabenteuer-klasse-5-6-4-einheiten-erlebnispaedagogik-fuer-advent-und-winter",
@@ -2210,11 +2332,11 @@
     "https://eduki.com/de/material/2434911/die-zwoelf-raunaechte-wintergeschichte-in-12-folgen-mit-aufgaben-zum-literarischen-lernen-klasse-3-4",
     "https://eduki.com/de/material/2434924/die-zwoelf-raunaechte-wintergeschichte-in-12-folgen-mit-aufgaben-zum-literarischen-lernen-klasse-5-6"
    ],
-   "etag": "\"mh3qk0q73q63zr\"",
+   "etag": "\"m7d146ts58640d\"",
    "first_seen": "2026-11-27T21:29:11+00:00",
-   "hash": "2a003818c744639ca238",
+   "hash": "be38771ee01880c23989",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-11-27T21:29:11+00:00",
+   "last_changed": "2026-11-28T14:15:24+00:00",
    "last_modified": null,
    "lastmod": "2026-11-27T21:27:04.741Z",
    "title": "Materialien & Profile – Martin Schäpe"

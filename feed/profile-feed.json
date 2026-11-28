@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-27T21:29:11+00:00",
+  "generated_at": "2026-11-28T14:15:24+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -141,81 +141,88 @@
       "title": "Neue Videos auf YouTube",
       "items": [
         {
-          "date": "2026-11-27",
-          "image": "https://i4.ytimg.com/vi/kY7nIiZLZ8w/hqdefault.jpg",
+          "platform": "youtube",
+          "title": "Auf Arabisch darf das Verb nach vorn – Krabbe Klara vergleicht #Shorts",
+          "url": "https://www.youtube.com/shorts/y9ctP0nh3p4",
+          "date": "2026-11-28",
+          "image": "https://i2.ytimg.com/vi/y9ctP0nh3p4/hqdefault.jpg"
+        },
+        {
           "platform": "youtube",
           "title": "Die zwölf Raunächte – Wintergeschichte in 12 Folgen | Lese-Countdown für Klasse 3–6",
-          "url": "https://www.youtube.com/watch?v=kY7nIiZLZ8w"
+          "url": "https://www.youtube.com/watch?v=kY7nIiZLZ8w",
+          "date": "2026-11-27",
+          "image": "https://i4.ytimg.com/vi/kY7nIiZLZ8w/hqdefault.jpg"
         },
         {
-          "date": "2026-11-27",
-          "image": "https://i3.ytimg.com/vi/rWgcAcKlcYA/hqdefault.jpg",
           "platform": "youtube",
           "title": "Russisch: Wo bleibt Lina? Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/rWgcAcKlcYA"
+          "url": "https://www.youtube.com/shorts/rWgcAcKlcYA",
+          "date": "2026-11-27",
+          "image": "https://i3.ytimg.com/vi/rWgcAcKlcYA/hqdefault.jpg"
         },
         {
-          "date": "2026-11-26",
-          "image": "https://i2.ytimg.com/vi/QPSM5bhoncI/hqdefault.jpg",
           "platform": "youtube",
           "title": "Wo steht das Verb auf Türkisch? Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/QPSM5bhoncI"
+          "url": "https://www.youtube.com/shorts/QPSM5bhoncI",
+          "date": "2026-11-26",
+          "image": "https://i2.ytimg.com/vi/QPSM5bhoncI/hqdefault.jpg"
         },
         {
-          "date": "2026-11-26",
-          "image": "https://i4.ytimg.com/vi/cPVKP72NqwE/hqdefault.jpg",
           "platform": "youtube",
           "title": "Wo steht das Verb auf Türkisch? Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/cPVKP72NqwE"
+          "url": "https://www.youtube.com/shorts/cPVKP72NqwE",
+          "date": "2026-11-26",
+          "image": "https://i4.ytimg.com/vi/cPVKP72NqwE/hqdefault.jpg"
         },
         {
-          "date": "2026-11-25",
-          "image": "https://i4.ytimg.com/vi/OM9AGXUlHoA/hqdefault.jpg",
           "platform": "youtube",
           "title": "„ihn“ klein, „das Blau“ groß: Woran erkennt ein Kind das? | Großschreibung Grundschule",
-          "url": "https://www.youtube.com/shorts/OM9AGXUlHoA"
+          "url": "https://www.youtube.com/shorts/OM9AGXUlHoA",
+          "date": "2026-11-25",
+          "image": "https://i4.ytimg.com/vi/OM9AGXUlHoA/hqdefault.jpg"
         },
         {
-          "date": "2026-11-23",
-          "image": "https://i2.ytimg.com/vi/-BNmSunMSSc/hqdefault.jpg",
           "platform": "youtube",
           "title": "Nomen kann man anfassen? Ein Kind zeigt, warum die Regel nicht reicht | Großschreibung Grundschule",
-          "url": "https://www.youtube.com/shorts/-BNmSunMSSc"
+          "url": "https://www.youtube.com/shorts/-BNmSunMSSc",
+          "date": "2026-11-23",
+          "image": "https://i2.ytimg.com/vi/-BNmSunMSSc/hqdefault.jpg"
         },
         {
-          "date": "2026-11-23",
-          "image": "https://i3.ytimg.com/vi/r8pvln3wf-g/hqdefault.jpg",
           "platform": "youtube",
           "title": "Wo steht das Verb? Feldermodell und Satzglieder mit Wortkarten | Grammatik Grundschule",
-          "url": "https://www.youtube.com/shorts/r8pvln3wf-g"
+          "url": "https://www.youtube.com/shorts/r8pvln3wf-g",
+          "date": "2026-11-23",
+          "image": "https://i3.ytimg.com/vi/r8pvln3wf-g/hqdefault.jpg"
         },
         {
-          "date": "2026-11-23",
-          "image": "https://i2.ytimg.com/vi/--S7zLONHV4/hqdefault.jpg",
           "platform": "youtube",
           "title": "Wo steht die Personalform? Satzglieder umstellen mit Legekarten | Krabbe Klara · Werkstatt 1",
-          "url": "https://www.youtube.com/watch?v=--S7zLONHV4"
+          "url": "https://www.youtube.com/watch?v=--S7zLONHV4",
+          "date": "2026-11-23",
+          "image": "https://i2.ytimg.com/vi/--S7zLONHV4/hqdefault.jpg"
         },
         {
-          "date": "2026-11-22",
-          "image": "https://i2.ytimg.com/vi/UilJDv59Xdo/hqdefault.jpg",
           "platform": "youtube",
           "title": "Krabbe Klara und die Satzklammer – Trailer zu Staffel 1 (Deutsch, Klasse 3–6)",
-          "url": "https://www.youtube.com/watch?v=UilJDv59Xdo"
+          "url": "https://www.youtube.com/watch?v=UilJDv59Xdo",
+          "date": "2026-11-22",
+          "image": "https://i2.ytimg.com/vi/UilJDv59Xdo/hqdefault.jpg"
         },
         {
-          "date": "2026-11-22",
-          "image": "https://i3.ytimg.com/vi/JtM4nNbIcfc/hqdefault.jpg",
           "platform": "youtube",
           "title": "Wo steht das Verb im Aussagesatz? Satzglieder umstellen | Krabbe Klara · Folge 1",
-          "url": "https://www.youtube.com/watch?v=JtM4nNbIcfc"
+          "url": "https://www.youtube.com/watch?v=JtM4nNbIcfc",
+          "date": "2026-11-22",
+          "image": "https://i3.ytimg.com/vi/JtM4nNbIcfc/hqdefault.jpg"
         },
         {
-          "date": "2026-11-19",
-          "image": "https://i4.ytimg.com/vi/Wf5hKSI4Htk/hqdefault.jpg",
           "platform": "youtube",
           "title": "„Nomen schreibt man groß“ – reicht das? Die Blau-Szene aus meinem Praxissemester #Shorts",
-          "url": "https://www.youtube.com/shorts/Wf5hKSI4Htk"
+          "url": "https://www.youtube.com/shorts/Wf5hKSI4Htk",
+          "date": "2026-11-19",
+          "image": "https://i4.ytimg.com/vi/Wf5hKSI4Htk/hqdefault.jpg"
         }
       ]
     },
