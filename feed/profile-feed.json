@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T14:15:24+00:00",
+  "generated_at": "2026-11-29T14:16:51+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -142,6 +142,13 @@
       "items": [
         {
           "platform": "youtube",
+          "title": "Persisch: Auch hier hat das Verb zwei Teile – Krabbe Klara #Shorts",
+          "url": "https://www.youtube.com/shorts/WsXFNrNNI0o",
+          "date": "2026-11-29",
+          "image": "https://i4.ytimg.com/vi/WsXFNrNNI0o/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
           "title": "Auf Arabisch darf das Verb nach vorn – Krabbe Klara vergleicht #Shorts",
           "url": "https://www.youtube.com/shorts/y9ctP0nh3p4",
           "date": "2026-11-28",
@@ -216,13 +223,6 @@
           "url": "https://www.youtube.com/watch?v=JtM4nNbIcfc",
           "date": "2026-11-22",
           "image": "https://i3.ytimg.com/vi/JtM4nNbIcfc/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "„Nomen schreibt man groß“ – reicht das? Die Blau-Szene aus meinem Praxissemester #Shorts",
-          "url": "https://www.youtube.com/shorts/Wf5hKSI4Htk",
-          "date": "2026-11-19",
-          "image": "https://i4.ytimg.com/vi/Wf5hKSI4Htk/hqdefault.jpg"
         }
       ]
     },
