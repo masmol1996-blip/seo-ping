@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T14:16:51+00:00",
+  "generated_at": "2026-11-30T16:57:44+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -44,7 +44,7 @@
       "description": "Wissenschaftliche Veröffentlichungen"
     }
   ],
-  "eduki_material_count": 270,
+  "eduki_material_count": 268,
   "sections": [
     {
       "platform": "materialnest",
@@ -142,6 +142,41 @@
       "items": [
         {
           "platform": "youtube",
+          "title": "Fast gleiche Buchstaben, andere Regel: Kurmandschi – Krabbe Klara #Shorts",
+          "url": "https://www.youtube.com/shorts/JACOOGSS8eg",
+          "date": "2026-11-30",
+          "image": "https://i3.ytimg.com/vi/JACOOGSS8eg/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Kann ein Verb zwei Teile haben? Krabbe Klara, Folge 2",
+          "url": "https://www.youtube.com/shorts/ureoh18e3Mg",
+          "date": "2026-11-29",
+          "image": "https://i2.ytimg.com/vi/ureoh18e3Mg/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Warum dreht sich das Spinnrad? Die zwölf Raunächte – Wintergeschichte für Klasse 3–6",
+          "url": "https://www.youtube.com/shorts/0sUahjpJn_E",
+          "date": "2026-11-29",
+          "image": "https://i1.ytimg.com/vi/0sUahjpJn_E/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Satzklammer einfach erklärt – trennbare Verben erkennen | Krabbe Klara · Folge 2",
+          "url": "https://www.youtube.com/watch?v=E28SpOFYyFc",
+          "date": "2026-11-29",
+          "image": "https://i2.ytimg.com/vi/E28SpOFYyFc/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Trennbare Verben in der Satzklammer – die Probe mit »will« | Krabbe Klara · Werkstatt 2",
+          "url": "https://www.youtube.com/watch?v=BR0-t5bxTuI",
+          "date": "2026-11-29",
+          "image": "https://i3.ytimg.com/vi/BR0-t5bxTuI/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
           "title": "Persisch: Auch hier hat das Verb zwei Teile – Krabbe Klara #Shorts",
           "url": "https://www.youtube.com/shorts/WsXFNrNNI0o",
           "date": "2026-11-29",
@@ -188,41 +223,6 @@
           "url": "https://www.youtube.com/shorts/OM9AGXUlHoA",
           "date": "2026-11-25",
           "image": "https://i4.ytimg.com/vi/OM9AGXUlHoA/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Nomen kann man anfassen? Ein Kind zeigt, warum die Regel nicht reicht | Großschreibung Grundschule",
-          "url": "https://www.youtube.com/shorts/-BNmSunMSSc",
-          "date": "2026-11-23",
-          "image": "https://i2.ytimg.com/vi/-BNmSunMSSc/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Wo steht das Verb? Feldermodell und Satzglieder mit Wortkarten | Grammatik Grundschule",
-          "url": "https://www.youtube.com/shorts/r8pvln3wf-g",
-          "date": "2026-11-23",
-          "image": "https://i3.ytimg.com/vi/r8pvln3wf-g/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Wo steht die Personalform? Satzglieder umstellen mit Legekarten | Krabbe Klara · Werkstatt 1",
-          "url": "https://www.youtube.com/watch?v=--S7zLONHV4",
-          "date": "2026-11-23",
-          "image": "https://i2.ytimg.com/vi/--S7zLONHV4/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Krabbe Klara und die Satzklammer – Trailer zu Staffel 1 (Deutsch, Klasse 3–6)",
-          "url": "https://www.youtube.com/watch?v=UilJDv59Xdo",
-          "date": "2026-11-22",
-          "image": "https://i2.ytimg.com/vi/UilJDv59Xdo/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Wo steht das Verb im Aussagesatz? Satzglieder umstellen | Krabbe Klara · Folge 1",
-          "url": "https://www.youtube.com/watch?v=JtM4nNbIcfc",
-          "date": "2026-11-22",
-          "image": "https://i3.ytimg.com/vi/JtM4nNbIcfc/hqdefault.jpg"
         }
       ]
     },
