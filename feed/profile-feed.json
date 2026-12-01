@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T16:57:44+00:00",
+  "generated_at": "2026-12-01T23:55:02+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -142,6 +142,20 @@
       "items": [
         {
           "platform": "youtube",
+          "title": "Sieben Fenster, ein Dezember – wie verschieden der Abend hinter sieben Fenstern ist",
+          "url": "https://www.youtube.com/shorts/MfuP7uM-NaY",
+          "date": "2026-11-30",
+          "image": "https://i2.ytimg.com/vi/MfuP7uM-NaY/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Nebenan – Sieben Fenster, ein Dezember | Unterrichtsmaterial zu sozialer Ungleichheit (Kl. 3–6)",
+          "url": "https://www.youtube.com/watch?v=vJqFfd6aLxI",
+          "date": "2026-11-30",
+          "image": "https://i3.ytimg.com/vi/vJqFfd6aLxI/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
           "title": "Fast gleiche Buchstaben, andere Regel: Kurmandschi – Krabbe Klara #Shorts",
           "url": "https://www.youtube.com/shorts/JACOOGSS8eg",
           "date": "2026-11-30",
@@ -209,20 +223,6 @@
           "url": "https://www.youtube.com/shorts/QPSM5bhoncI",
           "date": "2026-11-26",
           "image": "https://i2.ytimg.com/vi/QPSM5bhoncI/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Wo steht das Verb auf Türkisch? Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/cPVKP72NqwE",
-          "date": "2026-11-26",
-          "image": "https://i4.ytimg.com/vi/cPVKP72NqwE/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "„ihn“ klein, „das Blau“ groß: Woran erkennt ein Kind das? | Großschreibung Grundschule",
-          "url": "https://www.youtube.com/shorts/OM9AGXUlHoA",
-          "date": "2026-11-25",
-          "image": "https://i4.ytimg.com/vi/OM9AGXUlHoA/hqdefault.jpg"
         }
       ]
     },
