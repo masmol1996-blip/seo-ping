@@ -50,6 +50,10 @@ profiles:
     label: Pinterest
     url: https://www.pinterest.de/materialnest_martin/
     description: Ideen und Materialien zum Merken
+  - platform: facebook
+    label: Facebook
+    url: https://www.facebook.com/materialnest.martin
+    description: Neuigkeiten aus dem Materialnest
   - platform: researchgate
     label: ResearchGate
     url: https://www.researchgate.net/profile/Martin-Schaepe
@@ -113,7 +117,7 @@ healthcheck:
   # damit fremde Server nicht täglich hunderte Anfragen bekommen.
   max_external_checks_per_run: 25
   # Diese Plattformen blocken Bots grundsätzlich (403/429) – das gilt nicht als „tot“.
-  bot_blocking_hosts: [researchgate.net, instagram.com, pinterest.de, pinterest.com]
+  bot_blocking_hosts: [researchgate.net, instagram.com, pinterest.de, pinterest.com, facebook.com]
   fail_on_dead_links: true
 
 output:
