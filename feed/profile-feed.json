@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T23:55:02+00:00",
+  "generated_at": "2026-12-03T05:05:30+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -44,12 +44,75 @@
       "description": "Wissenschaftliche Veröffentlichungen"
     }
   ],
-  "eduki_material_count": 268,
+  "eduki_material_count": 277,
   "sections": [
     {
       "platform": "materialnest",
       "title": "Neu bei Materialnest",
       "items": [
+        {
+          "platform": "materialnest",
+          "title": "Mein Mond-Kalender · Gegenprobe",
+          "url": "https://materialnest.de/gegenprobe/gp00",
+          "date": "2026-12-03",
+          "eduki_url": "https://eduki.com/de/material/2550799/mondphasen-beobachten-klasse-5-7-kostenlos-mond-kalender-fuer-einen-monat"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Warum sehe ich, was nicht leuchtet? · Gegenprobe",
+          "url": "https://materialnest.de/gegenprobe/gp01",
+          "date": "2026-12-03",
+          "eduki_url": "https://eduki.com/de/material/2550726/lichtquellen-und-sehen-klasse-5-6-optik-arbeitsheft-mit-versuch-im-dunkelkasten"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Warum hat mein Schatten zwei Ränder? · Gegenprobe",
+          "url": "https://materialnest.de/gegenprobe/gp02",
+          "date": "2026-12-03",
+          "eduki_url": "https://eduki.com/de/material/2550751/licht-und-schatten-klasse-5-6-kernschatten-und-halbschatten-arbeitsheft-mit-versuch"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Warum steht das Bild auf dem Kopf? · Gegenprobe",
+          "url": "https://materialnest.de/gegenprobe/gp03",
+          "date": "2026-12-03",
+          "eduki_url": "https://eduki.com/de/material/2550763/lochkamera-klasse-5-6-optik-arbeitsheft-mit-versuch-warum-das-bild-auf-dem-kopf-steht"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Wer beißt vom Mond ab? · Gegenprobe",
+          "url": "https://materialnest.de/gegenprobe/gp04",
+          "date": "2026-12-03",
+          "eduki_url": "https://eduki.com/de/material/2550770/mondphasen-klasse-5-7-arbeitsheft-mit-versuch-lampe-und-ball-warum-der-mond-sich-aendert"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Warum ist nicht jeden Monat Finsternis? · Gegenprobe",
+          "url": "https://materialnest.de/gegenprobe/gp05",
+          "date": "2026-12-03",
+          "eduki_url": "https://eduki.com/de/material/2550778/sonnenfinsternis-und-mondfinsternis-klasse-5-7-arbeitsheft-mit-versuch-und-teller-modell"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Warum ist es im Sommer wärmer? · Gegenprobe",
+          "url": "https://materialnest.de/gegenprobe/gp06",
+          "date": "2026-12-03",
+          "eduki_url": "https://eduki.com/de/material/2550787/jahreszeiten-klasse-5-7-erdachse-und-sonnenstand-arbeitsheft-mit-versuch-taschenlampe"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Paket Optik: Licht, Schatten und Lochkamera · Gegenprobe",
+          "url": "https://materialnest.de/gegenprobe/gpp-optik",
+          "date": "2026-12-03",
+          "eduki_url": "https://eduki.com/de/material/2550966/licht-schatten-und-lochkamera-klasse-5-6-3-optik-arbeitshefte-mit-versuchen-gegenprobe"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Paket Himmel: Mondphasen, Finsternisse und Jahreszeiten · Gegenprobe",
+          "url": "https://materialnest.de/gegenprobe/gpp-himmel",
+          "date": "2026-12-03",
+          "eduki_url": "https://eduki.com/de/material/2550974/mondphasen-finsternisse-und-jahreszeiten-klasse-5-7-3-arbeitshefte-mit-versuchen-gegenprobe"
+        },
         {
           "platform": "materialnest",
           "title": "KI-Adventskalender: Wie denkt eine Maschine? – 24 Türchen ohne Gerät · Für Advent und Winter",
@@ -70,69 +133,6 @@
           "url": "https://materialnest.de/advent-winter/xr34",
           "date": "2026-11-27",
           "eduki_url": "https://eduki.com/de/material/2434911/die-zwoelf-raunaechte-wintergeschichte-in-12-folgen-mit-aufgaben-zum-literarischen-lernen-klasse-3-4"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Die zwölf Raunächte – Wintergeschichte in 12 Folgen (Klasse 5/6) · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xr56",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2434924/die-zwoelf-raunaechte-wintergeschichte-in-12-folgen-mit-aufgaben-zum-literarischen-lernen-klasse-5-6"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Winterabenteuer Klasse 3/4: 4 Einheiten Erlebnispädagogik für Advent und Winter · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xw34",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2431355/winterabenteuer-klasse-3-4-4-einheiten-erlebnispaedagogik-fuer-advent-und-winter"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Winterabenteuer Klasse 5/6: 4 Einheiten Erlebnispädagogik für Advent und Winter · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xw56",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2431373/winterabenteuer-klasse-5-6-4-einheiten-erlebnispaedagogik-fuer-advent-und-winter"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Einstiegs-Set",
-          "url": "https://materialnest.de/eva-ki/b01",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-ki-impulskarten-ab-klasse-4-sek-i"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Das komplette EVA-KI-Paket",
-          "url": "https://materialnest.de/eva-ki/b02",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2029094/ki-im-unterricht-das-grosse-bundle-1"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Lehrkräfte-Handbuch",
-          "url": "https://materialnest.de/eva-ki/m01",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2029059/ki-recherche-im-unterricht-lehrkraefte-handbuch-ab-klasse-4-sek-i-1"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Material & Werkzeuge",
-          "url": "https://materialnest.de/eva-ki/m02",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2029069/ki-im-unterricht-3-werkzeuge-2-klassen-plakate-forscherheft-ab-klasse-4-sek-i"
-        },
-        {
-          "platform": "materialnest",
-          "title": "KI-Impulskarten",
-          "url": "https://materialnest.de/eva-ki/m03",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2029044/ki-scheckkarten-16-hilfekarten-ab-klasse-4-sek-i-1"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Beobachten & Unterstützen",
-          "url": "https://materialnest.de/eva-ki/m04",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2029081/ki-kompetenz-beobachtung-diagnose-foerderung"
         }
       ]
     },
@@ -140,6 +140,20 @@
       "platform": "youtube",
       "title": "Neue Videos auf YouTube",
       "items": [
+        {
+          "platform": "youtube",
+          "title": "Wer beißt vom Mond ab? Die Gegenprobe mit Lampe und Ball #Shorts",
+          "url": "https://www.youtube.com/shorts/b6mKOoSa3jI",
+          "date": "2026-12-02",
+          "image": "https://i3.ytimg.com/vi/b6mKOoSa3jI/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Wer beißt vom Mond ab? Mondphasen mit Lampe und Ball erklärt (Klasse 5–7)",
+          "url": "https://www.youtube.com/watch?v=rB9FvlKgZEo",
+          "date": "2026-12-02",
+          "image": "https://i3.ytimg.com/vi/rB9FvlKgZEo/hqdefault.jpg"
+        },
         {
           "platform": "youtube",
           "title": "Sieben Fenster, ein Dezember – wie verschieden der Abend hinter sieben Fenstern ist",
@@ -209,20 +223,6 @@
           "url": "https://www.youtube.com/watch?v=kY7nIiZLZ8w",
           "date": "2026-11-27",
           "image": "https://i4.ytimg.com/vi/kY7nIiZLZ8w/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Russisch: Wo bleibt Lina? Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/rWgcAcKlcYA",
-          "date": "2026-11-27",
-          "image": "https://i3.ytimg.com/vi/rWgcAcKlcYA/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Wo steht das Verb auf Türkisch? Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/QPSM5bhoncI",
-          "date": "2026-11-26",
-          "image": "https://i2.ytimg.com/vi/QPSM5bhoncI/hqdefault.jpg"
         }
       ]
     },
