@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T12:23:39+00:00",
+  "generated_at": "2026-12-03T19:33:20+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -42,6 +42,12 @@
       "label": "Facebook",
       "url": "https://www.facebook.com/materialnest.martin",
       "description": "Neuigkeiten aus dem Materialnest"
+    },
+    {
+      "platform": "tiktok",
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@materialnest_martin",
+      "description": "Kurze Clips aus dem Materialnest"
     },
     {
       "platform": "researchgate",

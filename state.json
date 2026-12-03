@@ -1080,6 +1080,126 @@
    "status": 200,
    "verdict": "ok"
   },
+  "https://eduki.com/de/material/2455317/altes-aegypten-nil-und-alltag-kinderheft-und-lehrkraft-band-im-paket-klasse-3-4": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2455338/altes-aegypten-schrift-und-schreiber-kinderheft-und-lehrkraft-band-im-paket-klasse-3-4": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2455363/altes-aegypten-pharao-und-pyramide-kinderheft-und-lehrkraft-band-im-paket-klasse-3-4": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2455393/altes-aegypten-grab-und-jenseits-kinderheft-und-lehrkraft-band-im-paket-klasse-3-4": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2455407/altes-aegypten-das-komplettpaket-fuer-klasse-3-4-4-kinderhefte-4-lehrkraft-baende-projekttag-und-fries": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463702/funktionen-check-zp10-klasse-9-10-kurzdiagnose-mit-auswertungsraster-geraden-parabeln-wachstum": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463717/lineare-funktionen-lesen-foerderstunde-mathe-zp10-klasse-9-10-start-auf-der-y-achse-dann-die-treppe": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463735/funktionsgleichung-aufstellen-foerderstunde-mathe-zp10-klasse-9-10-erst-die-steigung-dann-der-startwert": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463749/schnittpunkt-und-tarifvergleich-foerderstunde-mathe-zp10-klasse-9-10-wo-beide-gleich-viel-kosten": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463765/parabeln-lesen-foerderstunde-mathe-zp10-klasse-9-10-scheitel-oeffnung-eng-oder-weit": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463772/quadratische-gleichungen-foerderstunde-mathe-zp10-klasse-9-10-x2-c-hat-zwei-loesungen": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463785/exponentielles-wachstum-foerderstunde-mathe-zp10-klasse-9-10-immer-mal-dasselbe-der-faktor-q": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463794/sachaufgaben-wie-in-teil-2-foerderstunde-mathe-zp10-klasse-9-10-verstehen-rechnen-antworten": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463806/scheitelpunktform-und-p-q-formel-e-kurs-foerderstunde-mathe-zp10-klasse-9-10-wo-wird-die-klammer-null": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463818/geometrie-und-stochastik-check-zp10-klasse-9-10-kurzdiagnose-mit-auswertungsraster-im-stil-von-teil-1": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463839/satz-des-pythagoras-foerderstunde-mathe-zp10-klasse-9-10-erst-den-rechten-winkel-suchen-dann-rechnen": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463856/kreis-und-zusammengesetzte-flaechen-foerderstunde-mathe-zp10-klasse-9-10-erst-den-radius-dann-rechnen": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463870/prisma-und-zylinder-foerderstunde-mathe-zp10-klasse-9-10-erst-die-grundflaeche-finden-dann-rechnen": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463879/pyramide-kegel-kugel-foerderstunde-mathe-zp10-klasse-9-10-ein-drittel-von-grundflaeche-mal-hoehe": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463888/wahrscheinlichkeit-foerderstunde-mathe-zp10-klasse-9-10-erst-einzeln-zaehlen-dann-den-bruch-bilden": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463896/daten-auswerten-foerderstunde-mathe-zp10-klasse-9-10-erst-ordnen-dann-die-mitte-suchen": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463902/sinus-kosinus-tangens-e-kurs-foerderstunde-mathe-zp10-klasse-9-10-seiten-vom-winkel-aus-benennen": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463910/baumdiagramm-und-pfadregeln-e-kurs-foerderstunde-mathe-zp10-klasse-9-10-entlang-mal-daneben-plus": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2463919/boxplot-und-quartile-e-kurs-foerderstunde-mathe-zp10-klasse-9-10-vier-viertel-der-daten": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
   "https://www.facebook.com/materialnest.martin": {
    "checked_at": "2026-12-03T12:23:39+00:00",
    "status": null,
@@ -1097,6 +1217,11 @@
   },
   "https://www.researchgate.net/profile/Martin-Schaepe": {
    "checked_at": "2026-11-27T20:59:55+00:00",
+   "status": 403,
+   "verdict": "blocked"
+  },
+  "https://www.tiktok.com/@materialnest_martin": {
+   "checked_at": "2026-12-03T19:33:20+00:00",
    "status": 403,
    "verdict": "blocked"
   },
@@ -2689,79 +2814,79 @@
  },
  "last_submission": {
   "martin-schaepe.de": {
-   "at": "2026-12-03T12:23:39+00:00",
-   "count": 26
+   "at": "2026-12-03T19:33:20+00:00",
+   "count": 24
   },
   "materialnest.de": {
-   "at": "2026-12-03T12:23:39+00:00",
+   "at": "2026-12-03T19:33:20+00:00",
    "count": 294
   }
  },
  "pages": {
   "https://martin-schaepe.de/de": {
    "eduki_links": [],
-   "etag": "\"31dd8zvr9y5tog\"",
+   "etag": "\"13ws0868vrb5uey\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0facb11628872d66e65a",
+   "hash": "12922d3fcab9fb626860",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/de/datenschutz": {
    "eduki_links": [],
-   "etag": "\"155tgscx0sa5b0x\"",
+   "etag": "\"mc282jtxm75c5i\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "df22c03c1c76b996cd78",
+   "hash": "28e4f055a856d3726951",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/de/forschung": {
    "eduki_links": [],
-   "etag": "\"175knhe33ah5l4i\"",
+   "etag": "\"14a5f6er8c35lsy\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7b997b87a196a457771d",
+   "hash": "01e8c3c0867e26d0f097",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/de/forschung/masterarbeit": {
    "eduki_links": [],
-   "etag": "\"149etqhu58k5rer\"",
+   "etag": "\"g2ifntsve65s37\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "243b5cb8cf03d4268265",
+   "hash": "afe1258f01d108ed7d88",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/de/impressum": {
    "eduki_links": [],
-   "etag": "\"10umz4uchwy4yzz\"",
+   "etag": "\"11xx105vx9u4zof\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "6831754771a5cdf7a32b",
+   "hash": "bdb70a7aeb916af9be7e",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/de/kontakt": {
    "eduki_links": [],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "4b880b4a883582c3bfa3",
+   "hash": "a4abcc821a726ff00b3f",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/de/materialien-und-profile": {
@@ -2779,35 +2904,35 @@
     "https://eduki.com/de/material/2550966/licht-schatten-und-lochkamera-klasse-5-6-3-optik-arbeitshefte-mit-versuchen-gegenprobe",
     "https://eduki.com/de/material/2550974/mondphasen-finsternisse-und-jahreszeiten-klasse-5-7-3-arbeitshefte-mit-versuchen-gegenprobe"
    ],
-   "etag": "\"xev5utao6f60wk\"",
+   "etag": "\"s29qu7qd91623c\"",
    "first_seen": "2026-11-27T21:29:11+00:00",
-   "hash": "8ddd3315cd7a8eb6b1bd",
+   "hash": "2f7c9b52baab0e0aea91",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Materialien & Profile – Martin Schäpe"
   },
   "https://martin-schaepe.de/de/nachhilfe": {
    "eduki_links": [],
-   "etag": "\"iqhbwph2mg53zl\"",
+   "etag": "\"2vwghgl24v54o1\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "a544e25e19c324e69ab0",
+   "hash": "73d13c66437df27e4978",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/de/reihen": {
    "eduki_links": [],
-   "etag": "\"nzt2ppij604zgc\"",
+   "etag": "\"xkzaijjy4h504s\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0e39fa67e87551a01235",
+   "hash": "e831bfc2e51f46bf34f5",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Reihen"
   },
   "https://martin-schaepe.de/de/reihen/satzklammer": {
@@ -2844,103 +2969,103 @@
     "https://eduki.com/de/material/2524942/satzbau-im-sprachvergleich-klasse-3-4-paket-mit-fuenf-arbeitsheften-sprachenbruecke",
     "https://eduki.com/de/material/2524948/mehrsprachigkeit-im-klassenzimmer-klasse-5-6-paket-satzbau-im-sprachvergleich-sprachenbruecke"
    ],
-   "etag": "\"awwmyq2njp8wml\"",
+   "etag": "\"ckczbyi9ly8xb1\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "e4491b747e0afbee01d1",
+   "hash": "81cbb4c485548ed6e0a9",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Klara und die Satzklammer – Lernspiel und Hefte"
   },
   "https://martin-schaepe.de/de/spiele": {
    "eduki_links": [],
-   "etag": "\"hz319v8m0u56sq\"",
+   "etag": "\"8jmvomqntb57h6\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "53375d29ce3d7b2fea31",
+   "hash": "1d9eb38a2ba624898625",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/de/stories": {
    "eduki_links": [
     "https://eduki.com/de/material/2029094/ki-im-unterricht-das-grosse-bundle-1"
    ],
-   "etag": "\"sblmvswfqm57rt\"",
+   "etag": "\"v5iwoopc3w58g9\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "bcb463830eea6e461266",
+   "hash": "05a4aab14388033f05c6",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Pädagogische Fallgeschichten."
   },
   "https://martin-schaepe.de/en": {
    "eduki_links": [],
-   "etag": "\"7hicru22875xrp\"",
+   "etag": "\"c52eof6jm35yj8\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "1d7bd6075d5b1146a616",
+   "hash": "e0b839b076d7c3174ce4",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/en/datenschutz": {
    "eduki_links": [],
-   "etag": "\"1111rpxlacr5fcv\"",
+   "etag": "\"aqolt8biow5ghe\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "2c6c4435d2907d168c15",
+   "hash": "9f508e480300bbcb3423",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/en/forschung": {
    "eduki_links": [],
-   "etag": "\"c0zl91ar9q5pdn\"",
+   "etag": "\"r171eiygd65q21\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "80d1f000c626367f3491",
+   "hash": "c46f7e651bc201c1fe79",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/en/forschung/masterarbeit": {
    "eduki_links": [],
-   "etag": "\"ys0q9l42st5ve2\"",
+   "etag": "\"bhqgwz4lvp5w2g\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "640315022aa3c6cbf902",
+   "hash": "63740e4aa7d4caa775fd",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/en/impressum": {
    "eduki_links": [],
-   "etag": "\"lslqnmmq853bx\"",
+   "etag": "\"x06c5ik6d5540b\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "dd0ebb07b42106f682aa",
+   "hash": "e8219ee8cd1d6077961f",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/en/kontakt": {
    "eduki_links": [],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "aa66cf883cd0d2467e1e",
+   "hash": "3d8fba12100e05d6f485",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/en/materialien-und-profile": {
@@ -2958,35 +3083,35 @@
     "https://eduki.com/de/material/2550966/licht-schatten-und-lochkamera-klasse-5-6-3-optik-arbeitshefte-mit-versuchen-gegenprobe",
     "https://eduki.com/de/material/2550974/mondphasen-finsternisse-und-jahreszeiten-klasse-5-7-3-arbeitshefte-mit-versuchen-gegenprobe"
    ],
-   "etag": "\"9rzcswliec658o\"",
+   "etag": "\"ker2z0wovu66fc\"",
    "first_seen": "2026-11-27T21:29:11+00:00",
-   "hash": "a0552a00d97173ad8dc6",
+   "hash": "5751cdaf6304e8d04091",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Materialien & Profile – Martin Schäpe"
   },
   "https://martin-schaepe.de/en/nachhilfe": {
    "eduki_links": [],
-   "etag": "\"14fz8lrabf3585h\"",
+   "etag": "\"vonieggijb58tv\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "61709bc4806b5f925ba5",
+   "hash": "721b70740503ddc79501",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/en/reihen": {
    "eduki_links": [],
-   "etag": "\"11ue6zooire53sk\"",
+   "etag": "\"14dutaenv2o54gy\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7485a0a8d258b19731f7",
+   "hash": "8270610e37847488ce74",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Series"
   },
   "https://martin-schaepe.de/en/reihen/satzklammer": {
@@ -3023,37 +3148,37 @@
     "https://eduki.com/de/material/2524942/satzbau-im-sprachvergleich-klasse-3-4-paket-mit-fuenf-arbeitsheften-sprachenbruecke",
     "https://eduki.com/de/material/2524948/mehrsprachigkeit-im-klassenzimmer-klasse-5-6-paket-satzbau-im-sprachvergleich-sprachenbruecke"
    ],
-   "etag": "\"10q4w11y58591x0\"",
+   "etag": "\"1103o18eh8192le\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "70025c25c66d99eccaba",
+   "hash": "90082ab67bdcdc31a603",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Klara and the sentence bracket – learning game and workbooks"
   },
   "https://martin-schaepe.de/en/spiele": {
    "eduki_links": [],
-   "etag": "\"cvfay2zk035ayn\"",
+   "etag": "\"16r52ex5ma25bn1\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ce778cb5f67904f8d1f8",
+   "hash": "a78a0654a336eb083662",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Martin Schäpe"
   },
   "https://martin-schaepe.de/en/stories": {
    "eduki_links": [
     "https://eduki.com/de/material/2029094/ki-im-unterricht-das-grosse-bundle-1"
    ],
-   "etag": "\"rf3pyv6hrt5cbd\"",
+   "etag": "\"y4b36fo3sh5czr\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "9e34b769f5d56904c980",
+   "hash": "9ea8aadc235cb8487b6f",
    "host": "martin-schaepe.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Pedagogical case stories."
   },
   "https://martin-schaepe.de/games/mathe-escape/index.html": {
@@ -3064,7 +3189,7 @@
    "host": "martin-schaepe.de",
    "last_changed": "2026-11-27T20:59:55+00:00",
    "last_modified": "Tue, 30 Jun 2026 13:54:21 GMT",
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Mathe-Exit-Games · Wähle dein Abenteuer"
   },
   "https://martin-schaepe.de/games/satzklammer/index.html": {
@@ -3075,7 +3200,7 @@
    "host": "martin-schaepe.de",
    "last_changed": "2026-11-27T20:59:55+00:00",
    "last_modified": "Sat, 21 Nov 2026 12:43:16 GMT",
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Klaras Satzreise"
   },
   "https://martin-schaepe.de/stories/ein-riss-im-spiegel/index.html": {
@@ -3086,7 +3211,7 @@
    "host": "martin-schaepe.de",
    "last_changed": "2026-11-27T20:59:55+00:00",
    "last_modified": "Tue, 30 Jun 2026 13:54:23 GMT",
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Ein Riss im Spiegel — Eine Fallgeschichte"
   },
   "https://martin-schaepe.de/stories/spiegel-sozialer-ungleichheiten/index.html": {
@@ -3097,18 +3222,18 @@
    "host": "martin-schaepe.de",
    "last_changed": "2026-11-27T20:59:55+00:00",
    "last_modified": "Tue, 30 Jun 2026 13:54:23 GMT",
-   "lastmod": "2026-12-03T10:51:14.918Z",
+   "lastmod": "2026-12-03T12:52:51.962Z",
    "title": "Spiegel digitaler Bildungschancen — Eine Anthologie in sechs Episoden"
   },
   "https://materialnest.de/": {
    "eduki_links": [],
-   "etag": "\"2d222r5gpi8k0p\"",
+   "etag": "\"uai103gm3e8k85\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7b3bcad67e1f1ff8a945",
+   "hash": "b35524c86cb4d5a69b5d",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Materialnest – Unterrichtsmaterial von Martin Schäpe"
   },
   "https://materialnest.de/advent-winter": {
@@ -3124,13 +3249,13 @@
     "https://eduki.com/de/material/2434924/die-zwoelf-raunaechte-wintergeschichte-in-12-folgen-mit-aufgaben-zum-literarischen-lernen-klasse-5-6",
     "https://eduki.com/de/material/2506189/weihnachten-adventskalender-klasse-3-6-paket-mit-9-materialien-fuer-advent-und-winter"
    ],
-   "etag": "\"q87wyzwaa56q3j\"",
+   "etag": "\"xhxeiuff356qaz\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "98ccf5addf6fe37bbff8",
+   "hash": "c5ab55d4fcedc98a3052",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Advent & Winter · Materialnest"
   },
   "https://materialnest.de/advent-winter/xk": {
@@ -3139,11 +3264,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ed22f504d8ac302f1e7e",
+   "hash": "79562be30321d906041a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "KI-Adventskalender: Wie denkt eine Maschine? – 24 Türchen ohne Gerät · Für Advent und Winter"
   },
   "https://materialnest.de/advent-winter/xm": {
@@ -3152,11 +3277,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "6dbf418d5489097a373e",
+   "hash": "01b8f102d2fc4d04cbd0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Mathe-Adventskalender Klasse 6: 24 Türchen zum Wiederholen · Für Advent und Winter"
   },
   "https://materialnest.de/advent-winter/xr34": {
@@ -3165,11 +3290,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "2c02a35c090689e097f6",
+   "hash": "41a3ad10d2b946e34fd0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Die zwölf Raunächte – Wintergeschichte in 12 Folgen (Klasse 3/4) · Für Advent und Winter"
   },
   "https://materialnest.de/advent-winter/xr56": {
@@ -3178,11 +3303,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7000b78e82d8238fca23",
+   "hash": "9fb6cc8d682615a0e124",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Die zwölf Raunächte – Wintergeschichte in 12 Folgen (Klasse 5/6) · Für Advent und Winter"
   },
   "https://materialnest.de/advent-winter/xw34": {
@@ -3191,11 +3316,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "acc7659e92a4d0be2919",
+   "hash": "09f167526b437b34eed6",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Winterabenteuer Klasse 3/4: 4 Einheiten Erlebnispädagogik für Advent und Winter · Für Advent und Winter"
   },
   "https://materialnest.de/advent-winter/xw56": {
@@ -3204,11 +3329,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0830051ca3cec4ae11fa",
+   "hash": "3ad7c8c06c167497dc63",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Winterabenteuer Klasse 5/6: 4 Einheiten Erlebnispädagogik für Advent und Winter · Für Advent und Winter"
   },
   "https://materialnest.de/alle": {
@@ -3490,13 +3615,13 @@
     "https://eduki.com/de/material/2550966/licht-schatten-und-lochkamera-klasse-5-6-3-optik-arbeitshefte-mit-versuchen-gegenprobe",
     "https://eduki.com/de/material/2550974/mondphasen-finsternisse-und-jahreszeiten-klasse-5-7-3-arbeitshefte-mit-versuchen-gegenprobe"
    ],
-   "etag": "\"yc3ry8tvcs955x\"",
+   "etag": "\"itn71oo5a395dd\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "a9fb8ff0752d9cf14522",
+   "hash": "afe3de6d2c9e1303e99a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Materialnest – Unterrichtsmaterial von Martin Schäpe"
   },
   "https://materialnest.de/eva-ki": {
@@ -3508,13 +3633,13 @@
     "https://eduki.com/de/material/2029094/ki-im-unterricht-das-grosse-bundle-1",
     "https://eduki.com/de/material/2033866/ki-im-unterricht-einstiegs-set-handbuch-16-ki-impulskarten-ab-klasse-4-sek-i"
    ],
-   "etag": "\"ewz0mqsb6t67mw\"",
+   "etag": "\"10lfbonaus567uc\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "238a79fc4b7181e6faab",
+   "hash": "4d87ef7bdafd3a09e06f",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "EVA-KI · Materialnest"
   },
   "https://materialnest.de/eva-ki/b01": {
@@ -3523,11 +3648,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "e58d87e4d4c071b0d67e",
+   "hash": "6835fac9cd89d6abba0c",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Einstiegs-Set"
   },
   "https://materialnest.de/eva-ki/b02": {
@@ -3536,11 +3661,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "b0b265ec7c94931d35b0",
+   "hash": "1d8ffad069e99e09bae5",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Das komplette EVA-KI-Paket"
   },
   "https://materialnest.de/eva-ki/m01": {
@@ -3549,11 +3674,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "e093b0d1bd81048791d4",
+   "hash": "860f3346d484ffc3ebc6",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Lehrkräfte-Handbuch"
   },
   "https://materialnest.de/eva-ki/m02": {
@@ -3562,11 +3687,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "473551d938f0621c8186",
+   "hash": "147b6844e0e5967e9166",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Material & Werkzeuge"
   },
   "https://materialnest.de/eva-ki/m03": {
@@ -3575,11 +3700,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ba2a4f2f3dca2cb7f820",
+   "hash": "560ad74c1d239c32f7b6",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "KI-Impulskarten"
   },
   "https://materialnest.de/eva-ki/m04": {
@@ -3588,11 +3713,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7e060e919da88ea5b871",
+   "hash": "ea56c8cdf2c31841b0d9",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Beobachten & Unterstützen"
   },
   "https://materialnest.de/foerderstunde-mathe": {
@@ -3675,13 +3800,13 @@
     "https://eduki.com/de/material/2465882/foerderstunde-mathe-gesamtpaket-klasse-7-2-checks-14-foerderstunden-zu-negativen-zahlen-zuordnungen-und-prozenten",
     "https://eduki.com/de/material/2465902/foerderstunde-mathe-gesamtpaket-klasse-8-2-checks-11-foerderstunden-zu-termen-und-gleichungen"
    ],
-   "etag": "\"tfkhoj9mk1hbr4\"",
+   "etag": "\"qxx5kayls7hbyk\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ce7062fb2b41cccee8f9",
+   "hash": "1bebef527347f910cd29",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Förderstunde Mathe · Materialnest"
   },
   "https://materialnest.de/foerderstunde-mathe/d0": {
@@ -3690,11 +3815,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7921435b96cde886170d",
+   "hash": "9ef6609e94e922fea61e",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Dezimalzahlen-Check · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/d1": {
@@ -3703,11 +3828,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ffe7ddc794ef05834e0a",
+   "hash": "2177ad0f91df24bec3f7",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 1: Dezimalzahlen verstehen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/d2": {
@@ -3716,11 +3841,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "1f2d28ca2b09e1ffb2ae",
+   "hash": "a9410a4e788568310689",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 2: Addieren und subtrahieren · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/d3": {
@@ -3729,11 +3854,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0ac66cf484654c2624c9",
+   "hash": "2046b5b27085c40a1574",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 3: Multiplizieren · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/d4": {
@@ -3742,11 +3867,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "a605f6ac0ed7b89def53",
+   "hash": "b4c13c44afc29f5d3d63",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 4: Dividieren · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/d5": {
@@ -3755,11 +3880,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "d0e721f29ffcbf2107d1",
+   "hash": "757ac5058d3b406ff5a0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 5: Größen umrechnen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/d6": {
@@ -3768,11 +3893,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "05444cd09c5033adaeea",
+   "hash": "3931e2363a9d2498fd2c",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 6: Prozente als Anteile · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/d7": {
@@ -3781,11 +3906,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "d4d21afac52829e2a1cc",
+   "hash": "ebb3b38a43c1f90dcc17",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 7: Daten erheben und darstellen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/d8": {
@@ -3794,11 +3919,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "70b89f81fe1fcb741c1d",
+   "hash": "26bd97a296791ca96c70",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 8: Kreisdiagramme · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/dp": {
@@ -3807,11 +3932,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "00f806f959726e1cfbf5",
+   "hash": "8991010d88ee763a7cff",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Band Dezimalzahlen & Daten · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/f0": {
@@ -3820,11 +3945,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "379a8e8404a7be61434d",
+   "hash": "4f298f6d5fde2b6bdd8a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Brüche-Check · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/f1": {
@@ -3833,11 +3958,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ed977e4faaa9965ad22f",
+   "hash": "ec50a05f32ebfb79c91b",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 1: Bruch als Anteil · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/f2": {
@@ -3846,11 +3971,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "feb0b5b8f8c17c3d6c1f",
+   "hash": "dedc84679fcaf314bc57",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 2: Kürzen und erweitern · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/f3": {
@@ -3859,11 +3984,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3d218fb7859f4e1e519b",
+   "hash": "b2b177d7e07a00ab71c6",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 3: Vergleichen und ordnen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/f4": {
@@ -3872,11 +3997,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "d13575f433d482d80c27",
+   "hash": "93cf1cdd4a9126d24190",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 4: Brüche und Dezimalzahlen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/f5": {
@@ -3885,11 +4010,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "96b10b963d5d93bfabe5",
+   "hash": "45d916416d73361c710a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 5: Addieren und subtrahieren · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/f6": {
@@ -3898,11 +4023,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "b24e257ec71ad7aaf7dd",
+   "hash": "b9692ab4138a1fa310b5",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 6: Multiplizieren und dividieren · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/f7": {
@@ -3911,11 +4036,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "5957ea4161f1d5637d21",
+   "hash": "848d3c4fa3b73e4257d7",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 7: Sachaufgaben · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/fg": {
@@ -3924,11 +4049,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "1c2641f55d2c96cad66e",
+   "hash": "6467abc50182a518a2e3",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Klasse 6 · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/fg7": {
@@ -3937,11 +4062,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "5946e94a8552e7a1ee18",
+   "hash": "3f8dee823819aea1be26",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Klasse 7 · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/fg8": {
@@ -3950,11 +4075,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "de280cd1af0619fd6bf0",
+   "hash": "f25a748afcb0d9151334",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Klasse 8 · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/fp": {
@@ -3963,11 +4088,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c928947712f84061ebf9",
+   "hash": "f9326c5d413ef3d21d51",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Band Brüche · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/gl0": {
@@ -3976,11 +4101,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "652ff3f0c724912e02b3",
+   "hash": "55e0488f93905cfe4406",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gleichungen-Check · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/gl1": {
@@ -3989,11 +4114,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "31d675e150a0a497162d",
+   "hash": "868b2dcbf3b08ac04cc9",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 1: Gleichungen verstehen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/gl2": {
@@ -4002,11 +4127,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "d9c91e982795622f37ee",
+   "hash": "4109a3ce2a89e8306aea",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 2: Gleichungen lösen mit der Waage · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/gl3": {
@@ -4015,11 +4140,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "9425b944788965430127",
+   "hash": "d218d282844b95165320",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 3: x auf beiden Seiten · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/gl4": {
@@ -4028,11 +4153,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "4161a3396a8fe2f8929d",
+   "hash": "25a9eae6704ffcba4e61",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 4: Gleichungen mit Klammern · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/gl5": {
@@ -4041,11 +4166,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "8a6e86ea1a3ce3e19301",
+   "hash": "4f78a371c628e25c35bb",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 5: Sachaufgaben mit Gleichungen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/glp": {
@@ -4054,11 +4179,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c34c77b7bbd15b8c74b5",
+   "hash": "b1ff3d9ea73c3a4def1d",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Band Gleichungen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/p0": {
@@ -4067,11 +4192,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ade814ae383b076a6726",
+   "hash": "6fe00862d128121b45cb",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Zuordnungen-und-Prozente-Check · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/p1": {
@@ -4080,11 +4205,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "e857153095546294cfa1",
+   "hash": "74ba30980d9335ebe093",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 1: Zuordnungen darstellen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/p2": {
@@ -4093,11 +4218,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "bf12e35b18dfe8990d0b",
+   "hash": "ac57c91e771551df372d",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 2: Proportionale Zuordnungen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/p3": {
@@ -4106,11 +4231,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "bd596110a242e021b37c",
+   "hash": "663cca60ca3c9a5fccb1",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 3: Dreisatz · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/p4": {
@@ -4119,11 +4244,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "06eacc428383fc45cbfa",
+   "hash": "803cf7f8f4b954418f66",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 4: Antiproportionale Zuordnungen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/p5": {
@@ -4132,11 +4257,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "123257641c69a464be13",
+   "hash": "6e18d3bda1864a414c80",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 5: Prozentwert berechnen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/p6": {
@@ -4145,11 +4270,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "be8d5cc67e095e282fba",
+   "hash": "3dc315a73d456ca5dee3",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 6: Prozentsatz und Grundwert · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/p7": {
@@ -4158,11 +4283,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "cca95f6c33c1db709a80",
+   "hash": "2c3bbc6d60e869558f63",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 7: Rabatt und Preiserhöhung · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/p8": {
@@ -4171,11 +4296,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "a27794e0acf6a9c53167",
+   "hash": "fdfb6b8f8cb6eda7e778",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 8: Zinsen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/pp": {
@@ -4184,11 +4309,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3242f71aa8b6719f5134",
+   "hash": "7a89e4c432caf76074e6",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Band Zuordnungen & Prozente · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/tm0": {
@@ -4197,11 +4322,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "89df41b456827f37dea8",
+   "hash": "b1c1359ce0576b9c5ca2",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Terme-Check · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/tm1": {
@@ -4210,11 +4335,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "b7dce4663d0db0217e82",
+   "hash": "9ae41563f7dc93e093db",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 1: Variablen und Terme · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/tm2": {
@@ -4223,11 +4348,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "61d9c517aa6332d00cc1",
+   "hash": "0222d12c72ea392df6f2",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 2: Terme zusammenfassen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/tm3": {
@@ -4236,11 +4361,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "19be93391387eb3252f1",
+   "hash": "ba22ce6fb97843ff69a8",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 3: Klammern auflösen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/tm4": {
@@ -4249,11 +4374,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ea0dbccef1dddb3a1d30",
+   "hash": "d2330ff4a6ab34e80c19",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 4: Summe mal Summe · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/tm5": {
@@ -4262,11 +4387,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "1d697684bcfc0b80d6d9",
+   "hash": "50f32fcc443475a86a4f",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 5: Binomische Formeln · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/tm6": {
@@ -4275,11 +4400,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "38760c48f3e774e8fcbe",
+   "hash": "fe3889e33233c228a4f2",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 6: Ausklammern und faktorisieren · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/tmp": {
@@ -4288,11 +4413,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "338a5675afb2f432d9d9",
+   "hash": "197ef09d774e9009eca9",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Band Terme · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/z0": {
@@ -4301,11 +4426,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "eed0a49fe8cd864570b6",
+   "hash": "68baf3198b8ac5bf65f9",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Negative-Zahlen-Check · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/z1": {
@@ -4314,11 +4439,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "fb45d26edfb1b3bf5fed",
+   "hash": "7adb830829cab5970bad",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 1: Negative Zahlen verstehen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/z2": {
@@ -4327,11 +4452,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "697bb737b703cbfa576e",
+   "hash": "011d3e0bb975af28f0a5",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 2: Ordnen und vergleichen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/z3": {
@@ -4340,11 +4465,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "5e625869cfad4aa9f76c",
+   "hash": "008fe2f2158a6ac964a7",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 3: Addieren und subtrahieren · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/z4": {
@@ -4353,11 +4478,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "8e03f29b374c02e298b5",
+   "hash": "ac4845f3a4ddbc6f6b57",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 4: Vorzeichen und Rechenzeichen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/z5": {
@@ -4366,11 +4491,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c6d59137495a93d65b98",
+   "hash": "285c3be6be4e93aae1a1",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 5: Multiplizieren und dividieren · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/z6": {
@@ -4379,11 +4504,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "f96b0b964d495b931412",
+   "hash": "31dbf4c3127a449fa1a7",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 6: Rechenausdrücke und Sachaufgaben · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zf0": {
@@ -4392,11 +4517,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "87b196a30f35925a49f3",
+   "hash": "063d53ca9a4fadc85f19",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Funktionen-Check · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zf1": {
@@ -4405,11 +4530,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7af268654fd9fa83be24",
+   "hash": "e04658799f71779dce67",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 1: Lineare Funktionen lesen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zf2": {
@@ -4418,11 +4543,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c7057d690ee825db983f",
+   "hash": "13d1733626df11ffdf7d",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 2: Funktionsgleichung aufstellen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zf3": {
@@ -4431,11 +4556,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "10a57ca24212b24d87cb",
+   "hash": "e097a25a5e60e32cde29",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 3: Schnittpunkt und Tarifvergleich · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zf4": {
@@ -4444,11 +4569,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "dc98060606ed684ebfd1",
+   "hash": "3fb9ff78d0f2f727619a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 4: Parabeln lesen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zf5": {
@@ -4457,11 +4582,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "45c01f65f92b20980a32",
+   "hash": "23519800110ecb0b25ec",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 5: Quadratische Gleichungen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zf6": {
@@ -4470,11 +4595,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "47e197515ac74e53c274",
+   "hash": "1c0d842d61283115648e",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 6: Exponentielles Wachstum · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zf7": {
@@ -4483,11 +4608,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "db927b02c20f837a003c",
+   "hash": "64f56e47ff602965345e",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 7: Sachaufgaben wie in Teil 2 · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zf8": {
@@ -4496,11 +4621,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "b668de3041d42c60b582",
+   "hash": "3585aa30024ef8d67adc",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 8 (E-Kurs): Scheitelpunktform und p-q-Formel · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zfp": {
@@ -4509,11 +4634,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "84c8ea6087d6518ae40e",
+   "hash": "f968b26e4d40c4295265",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Band ZP10: Funktionen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zg0": {
@@ -4522,11 +4647,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "d404eeafc11503b678e4",
+   "hash": "ca4ad3d635fb1b0f8478",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Geometrie-und-Stochastik-Check · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zg1": {
@@ -4535,11 +4660,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "430af8f607ecddcead60",
+   "hash": "ee5434cce9c953e24b6c",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 1: Satz des Pythagoras · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zg2": {
@@ -4548,11 +4673,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "53d9584ca2ec703115ec",
+   "hash": "913123edf170ff62027b",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 2: Kreis und zusammengesetzte Flächen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zg3": {
@@ -4561,11 +4686,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "8321c7e07916ba6fdf0e",
+   "hash": "7746fc917d5dc5aa4ae1",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 3: Prisma und Zylinder · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zg4": {
@@ -4574,11 +4699,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "e6e40eee4f900946758f",
+   "hash": "d432255453a6ea511591",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 4: Pyramide, Kegel, Kugel · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zg5": {
@@ -4587,11 +4712,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3cd5649583e2a6e74dc4",
+   "hash": "cb78c43102d7ad6a7989",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 5: Wahrscheinlichkeit · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zg6": {
@@ -4600,11 +4725,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3f54b28e3328930eb3aa",
+   "hash": "56b9c554badd3e3f2035",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 6: Daten auswerten · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zg7": {
@@ -4613,11 +4738,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "65c7fac14bf91fb02edf",
+   "hash": "31fc08c3e3eff449febb",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 7 (E-Kurs): Sinus, Kosinus, Tangens · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zg8": {
@@ -4626,11 +4751,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "f62b8ef7935b5605f77f",
+   "hash": "ce80db01e35776b3377f",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 8 (E-Kurs): Baumdiagramm und Pfadregeln · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zg9": {
@@ -4639,11 +4764,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "4eac7e1485a59571662b",
+   "hash": "1eca4a9b393137eea367",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stunde 9 (E-Kurs): Boxplot und Quartile · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zgp": {
@@ -4652,11 +4777,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ea457dec69dfc80ac772",
+   "hash": "e99f75587bc550bd5ada",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Band ZP10: Geometrie & Stochastik · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zp": {
@@ -4665,11 +4790,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "cb002b79d5df32965df3",
+   "hash": "078fd1a739004f0c23c7",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Band Rationale Zahlen · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/zpg": {
@@ -4678,11 +4803,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "d3321237d1e20f785258",
+   "hash": "8b1ebac5c6f9202e95f8",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "ZP10-Gesamtpaket · Förderstunde Mathe"
   },
   "https://materialnest.de/fundstueck-aegypten": {
@@ -4709,13 +4834,13 @@
     "https://eduki.com/de/material/2455393/altes-aegypten-grab-und-jenseits-kinderheft-und-lehrkraft-band-im-paket-klasse-3-4",
     "https://eduki.com/de/material/2455407/altes-aegypten-das-komplettpaket-fuer-klasse-3-4-4-kinderhefte-4-lehrkraft-baende-projekttag-und-fries"
    ],
-   "etag": "\"4w36hbk23894i4\"",
+   "etag": "\"us8uhe04yj94pk\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "e8de0ef395e98f28588d",
+   "hash": "5f90c9cff9d9cbd2d0e5",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Fundstück Ägypten · Materialnest"
   },
   "https://materialnest.de/fundstueck-aegypten/eg00": {
@@ -4724,11 +4849,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "bc61267b819c199f2383",
+   "hash": "658961ee54e1985f46fb",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Zeitleisten-Fries „Nilufer“ + Fundkarten · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg01": {
@@ -4737,11 +4862,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "b2c9d3c7e93ec82d9d73",
+   "hash": "6c233bbfaf1328dbd583",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Nil & Alltag · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg02": {
@@ -4750,11 +4875,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "771f767410ba7e8f865c",
+   "hash": "81bdb494f7b548d2229a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Schrift & Schreiber · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg03": {
@@ -4763,11 +4888,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "45d45192b0485b5270ad",
+   "hash": "6e263d92afe5ecdaf98f",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Pharao & Pyramide · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg04": {
@@ -4776,11 +4901,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "fc5254d7b988308d7d13",
+   "hash": "271aa3662b392fc9508c",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Grab & Jenseits · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg05": {
@@ -4789,11 +4914,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "066040eea5e4ee24d2d3",
+   "hash": "80e0916be9b7e33a2954",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Projekttag „Ein Tag am Nil“ · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg11": {
@@ -4802,11 +4927,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "a2f5976231574356a5c7",
+   "hash": "647fa4a995da22ac2711",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Wasser heben und Korn · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg12": {
@@ -4815,11 +4940,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "9515f93f0d454e7fc4cd",
+   "hash": "1839a09d4c4ac364e642",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Schreiben wie die Schreiber · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg13": {
@@ -4828,11 +4953,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "d279747e59673429542f",
+   "hash": "f8fc665e37933de7a25a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Bauen und Messen · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg14": {
@@ -4841,11 +4966,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7b68498261d9bfbd08df",
+   "hash": "03769a544576dbde01e1",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Grab und Beigaben · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg31": {
@@ -4854,11 +4979,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "36a1b9df202a4844f4cf",
+   "hash": "4a49df8fd85ac5acc74c",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Nil & Alltag · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg32": {
@@ -4867,11 +4992,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "16acf7ea6d8b925080e0",
+   "hash": "fedfb1dfc3c559a0a883",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Schrift & Schreiber · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg33": {
@@ -4880,11 +5005,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "02b6027cb87b645dbba8",
+   "hash": "9c4736ee5c781152b524",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Pharao & Pyramide · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/eg34": {
@@ -4893,11 +5018,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "9fb91156a36d83b316cc",
+   "hash": "9b8186725ee74fba9f50",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Grab & Jenseits · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/egk34": {
@@ -4906,11 +5031,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "78b21257029045620498",
+   "hash": "0134aec50419327c4e73",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Komplettpaket Klasse 3/4 · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/egp34": {
@@ -4919,11 +5044,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "9981b485c0ed1f4159e8",
+   "hash": "0a080d4e623cc03be05c",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Klasse 3/4 · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/egp56": {
@@ -4932,11 +5057,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "65dcbb0e692a56086f38",
+   "hash": "3e9d286a3950ee695372",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Geschichte 5/6 · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/egt1": {
@@ -4945,11 +5070,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "da82302baf51579e760e",
+   "hash": "8037032a3acf264f8fb7",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Themenpaket Nil & Alltag · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/egt2": {
@@ -4958,11 +5083,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ce0abc23c09504cac37b",
+   "hash": "eb1d3a4972223a935e34",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Themenpaket Schrift & Schreiber · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/egt3": {
@@ -4971,11 +5096,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "d252d5c134afac6f53f9",
+   "hash": "342dcf452416238cad3e",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Themenpaket Pharao & Pyramide · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-aegypten/egt4": {
@@ -4984,11 +5109,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "470c917ae82ed175e21e",
+   "hash": "619de3edbb42946d67e7",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Themenpaket Grab & Jenseits · Fundstück Ägypten"
   },
   "https://materialnest.de/fundstueck-mittelalter": {
@@ -5024,13 +5149,13 @@
     "https://eduki.com/de/material/2433873/dorf-und-bauern-im-mittelalter-kinderheft-und-lehrkraft-band-klasse-3-4",
     "https://eduki.com/de/material/2433877/mittelalter-geschichte-8-hefte-mit-quellenarbeit-und-urteilsbildung-klasse-5-7"
    ],
-   "etag": "\"mzz4nxcx8598mm\"",
+   "etag": "\"5va60mb02r98w2\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "53738b8b5082468494ae",
+   "hash": "037c38c2e40bfbb5c62f",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Fundstück Mittelalter · Materialnest"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma00": {
@@ -5039,11 +5164,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "1eebe101a78190b8122c",
+   "hash": "88887451848a723fa1c6",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Zeitleisten-Fries + Quellen-Karten · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma01": {
@@ -5052,11 +5177,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "d78fe1e2b9b7226a527b",
+   "hash": "32d2051df71e3d289627",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Weihnachten im Mittelalter · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma02": {
@@ -5065,11 +5190,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0f9b86e835b205bb976e",
+   "hash": "1171d5290430ca4e6a64",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Kloster & Schrift · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma03": {
@@ -5078,11 +5203,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3506237e0974c030bf20",
+   "hash": "cd7b8ea11e5ee6ba7476",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Burg & Ritter · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma04": {
@@ -5091,11 +5216,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "496c532233ae68fa73f5",
+   "hash": "ac28888399ff56a478c1",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Markt & Stadt · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma05": {
@@ -5104,11 +5229,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ef3d5c34517218031aee",
+   "hash": "e98e5f8f9b3c05cb1fe0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Dorf & Bauern · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma06": {
@@ -5117,11 +5242,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7ec256f120aa22c14370",
+   "hash": "1a49ace78345617d5ab7",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Handwerk & Zunft · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma07": {
@@ -5130,11 +5255,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "8a135a7370360e8a1ac1",
+   "hash": "75acf603e4a9f5660a13",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Kleidung & Stoff · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma08": {
@@ -5143,11 +5268,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "aceeb8728822b8601809",
+   "hash": "b2f6441df5544a4fc558",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Kräuter & Heilkunde · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma09": {
@@ -5156,11 +5281,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "b8b9bfb90baa80675339",
+   "hash": "26f5675bf91d49226d92",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Pilger, Reisen & Wege · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma10": {
@@ -5169,11 +5294,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "b5ca286869ea0185b01b",
+   "hash": "f415e803a74d762a0ac2",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Projekttag „Ein Tag im Mittelalter“ · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma21": {
@@ -5182,11 +5307,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "85706a2a29272029a0cf",
+   "hash": "da0c8ba002785ad1a3a5",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Schreiben wie in der Schreibstube · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma22": {
@@ -5195,11 +5320,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "e5a317a0848d521861af",
+   "hash": "a7b41ff8357766358c53",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Ringe, Schild und Wappen · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma23": {
@@ -5208,11 +5333,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "4710eefb42dd8aaa1925",
+   "hash": "130b64bd9e3a337f3df0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Wiegen und prägen wie auf dem Markt · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/ma24": {
@@ -5221,11 +5346,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "4b2acc06bcfb8da4d270",
+   "hash": "f3aaa6cfe61899d70fc4",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Vom Korn zum Brot · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mg1": {
@@ -5234,11 +5359,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "77c6c5415746a238162f",
+   "hash": "62ac3b07406415317f78",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Kloster & Macht · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mg2": {
@@ -5247,11 +5372,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0b7c7d407b38e78269d8",
+   "hash": "6984034b7fc163b09bf9",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Burg & Herrschaft · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mg3": {
@@ -5260,11 +5385,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "6d240198220d1bc23dd3",
+   "hash": "f59585b475fc8669894e",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stadt & Freiheit · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mg4": {
@@ -5273,11 +5398,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "6868f8d5d70cfa30b82c",
+   "hash": "c7ba8c84b0556cbe7f27",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Bauern & Herren · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mg5": {
@@ -5286,11 +5411,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0f45d3ad73b37185ef11",
+   "hash": "aba70f8b3f2583963b75",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Handwerk & Zunft · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mg6": {
@@ -5299,11 +5424,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "99e26864bed3cc6dd091",
+   "hash": "a6d00307db7bbf03a6ff",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Kleidung & Ordnung · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mg7": {
@@ -5312,11 +5437,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "87e90b7ba3db2f2a1d6c",
+   "hash": "8da310d506d8a63dd5d0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Kräuter & Heilwissen · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mg8": {
@@ -5325,11 +5450,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "192ff647f2b95f6d7f76",
+   "hash": "9882bdefe1db38ecb53a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Pilger & Wege · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mp2": {
@@ -5338,11 +5463,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "1af23f31ef65fa3e505c",
+   "hash": "1ec4b7338800df80e157",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Welle 2 · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mpb": {
@@ -5351,11 +5476,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "f66e8e93c1d15f1d3798",
+   "hash": "985a5513ceab7a7e77e0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Burg & Ritter · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mpd": {
@@ -5364,11 +5489,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "2aa2f84fdfa367a1d3dd",
+   "hash": "d29716f693e850e9d6b6",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Dorf & Bauern · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mpg": {
@@ -5377,11 +5502,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "49e2977dac2b328adb88",
+   "hash": "5ee2cf8f5304cdf6faac",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Grundschule · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mpk": {
@@ -5390,11 +5515,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "4f6c4f04498f9dd9cff0",
+   "hash": "9955ada0bcfeb8f22a31",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Kloster & Schrift · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mpm": {
@@ -5403,11 +5528,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "b0ea43650313a3ffb225",
+   "hash": "0e0d9ebafc4f8f5ff524",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Markt & Stadt · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-mittelalter/mps": {
@@ -5416,11 +5541,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "5224eae36932d112ea53",
+   "hash": "080ea3d0e7a1f64c2928",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Geschichte 5–7 · Fundstück Mittelalter"
   },
   "https://materialnest.de/fundstueck-ostsee": {
@@ -5437,13 +5562,13 @@
     "https://eduki.com/de/material/2466944/wikinger-und-slawen-die-reihe-fuer-klasse-3-4-4-kinderhefte-und-zeitleisten-fries-fundstueck-ostsee",
     "https://eduki.com/de/material/2466956/wikinger-und-slawen-quellenarbeit-geschichte-klasse-6-7-4-hefte-im-paket-fundstueck-ostsee"
    ],
-   "etag": "\"rf9oaxwzue7qq4\"",
+   "etag": "\"l2yo6kduho7qxk\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "53a1a0611acd8cc3b30f",
+   "hash": "eb8b5cc848dbc4051980",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Fundstück Ostsee · Materialnest"
   },
   "https://materialnest.de/fundstueck-ostsee/os00": {
@@ -5452,11 +5577,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7735cd7b57da0e5651ce",
+   "hash": "f90373c924a03eea5acb",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Zeitleisten-Fries „Ein Steg über die Ostsee“ + Fundkarten · Fundstück Ostsee"
   },
   "https://materialnest.de/fundstueck-ostsee/os01": {
@@ -5465,11 +5590,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "976b867448b60294e8ac",
+   "hash": "be61ec1d33ea3dbda2d7",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Burg & Dorf · Fundstück Ostsee"
   },
   "https://materialnest.de/fundstueck-ostsee/os02": {
@@ -5478,11 +5603,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "1a85f1900eed5ab7e570",
+   "hash": "77efd90e266b6c158427",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Schiff & Handel · Fundstück Ostsee"
   },
   "https://materialnest.de/fundstueck-ostsee/os03": {
@@ -5491,11 +5616,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "fac311446f871adabf1d",
+   "hash": "8a9ad108ede00314705d",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Runen & Zeichen · Fundstück Ostsee"
   },
   "https://materialnest.de/fundstueck-ostsee/os04": {
@@ -5504,11 +5629,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "336ce0307f97403eaee4",
+   "hash": "37cb4a2836d6a91275c9",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Glaube & Götter · Fundstück Ostsee"
   },
   "https://materialnest.de/fundstueck-ostsee/os31": {
@@ -5517,11 +5642,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "10d66f566c240694c564",
+   "hash": "e4b68fab3ad6c47e13a4",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Burg & Dorf · Fundstück Ostsee"
   },
   "https://materialnest.de/fundstueck-ostsee/os32": {
@@ -5530,11 +5655,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "79864fc88891789f054a",
+   "hash": "54b75110709abc6208ca",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Schiff & Handel · Fundstück Ostsee"
   },
   "https://materialnest.de/fundstueck-ostsee/os33": {
@@ -5543,11 +5668,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "abe7ff8e6660da2896f0",
+   "hash": "d5c4be4042bec489461b",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Runen & Zeichen · Fundstück Ostsee"
   },
   "https://materialnest.de/fundstueck-ostsee/os34": {
@@ -5556,11 +5681,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0a1bf43a9e2c54427c4b",
+   "hash": "881f7277fddc0a63d3a3",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Glaube & Götter · Fundstück Ostsee"
   },
   "https://materialnest.de/fundstueck-ostsee/osp34": {
@@ -5569,11 +5694,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "abccd3409445ce1b3d9b",
+   "hash": "e7926667da161548a573",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Klasse 3/4 · Fundstück Ostsee"
   },
   "https://materialnest.de/fundstueck-ostsee/osp67": {
@@ -5582,11 +5707,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "9fb1255cb4f53331c53c",
+   "hash": "eb097f3d336475fc152b",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Geschichte 6/7 · Fundstück Ostsee"
   },
   "https://materialnest.de/fundstueck-roemerzeit": {
@@ -5602,13 +5727,13 @@
     "https://eduki.com/de/material/2433520/roemisch-bauen-und-baden-mosaik-fussbodenheizung-oellampe-lehrkraft-band-klasse-3-4",
     "https://eduki.com/de/material/2433532/wie-die-roemer-schreiben-und-rechnen-wachstafel-griffel-rechenbrett-lehrkraft-band-klasse-3-4"
    ],
-   "etag": "\"w57wkdy9qa7bx8\"",
+   "etag": "\"ts8akk6urw7c4o\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "04dc472c8768f553fbc5",
+   "hash": "3cc17039d9efcb850512",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Fundstück Römerzeit · Materialnest"
   },
   "https://materialnest.de/fundstueck-roemerzeit/rz00": {
@@ -5617,11 +5742,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "a24b6dc90c1de1918d9d",
+   "hash": "dd72f5bdbbbd765ce718",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Zeitleisten-Fries „Römerstraße“ + Fundkarten · Fundstück Römerzeit"
   },
   "https://materialnest.de/fundstueck-roemerzeit/rz01": {
@@ -5630,11 +5755,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "929031f094e48dc50623",
+   "hash": "5185d83745297f4cf108",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Legionär & Lager · Fundstück Römerzeit"
   },
   "https://materialnest.de/fundstueck-roemerzeit/rz02": {
@@ -5643,11 +5768,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "6a0ddbb19dff939a2888",
+   "hash": "7e1f421612c85973d1ab",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Römer & Germanen · Fundstück Römerzeit"
   },
   "https://materialnest.de/fundstueck-roemerzeit/rz03": {
@@ -5656,11 +5781,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "6b49a9d580765c4e3428",
+   "hash": "1b141217fddb34d42e1b",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Stadt & Alltag · Fundstück Römerzeit"
   },
   "https://materialnest.de/fundstueck-roemerzeit/rz04": {
@@ -5669,11 +5794,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ba5a594e44276a979220",
+   "hash": "f5bf3ea307f42aaf7ce5",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Schrift & Zahlen · Fundstück Römerzeit"
   },
   "https://materialnest.de/fundstueck-roemerzeit/rz05": {
@@ -5682,11 +5807,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "bb9aa93157bc79bd1ff1",
+   "hash": "1e711c4fa852447cc9d7",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Projekttag „Ein Tag am Limes“ · Fundstück Römerzeit"
   },
   "https://materialnest.de/fundstueck-roemerzeit/rz11": {
@@ -5695,11 +5820,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "cbd7937f4989e128864b",
+   "hash": "65f6296929b7baefec83",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Römische Ausrüstung nachbauen · Fundstück Römerzeit"
   },
   "https://materialnest.de/fundstueck-roemerzeit/rz12": {
@@ -5708,11 +5833,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c487b141bebcabb2b77c",
+   "hash": "4d51e230694e3cedd429",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Römische Grenze erkunden · Fundstück Römerzeit"
   },
   "https://materialnest.de/fundstueck-roemerzeit/rz13": {
@@ -5721,11 +5846,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c6e0379920fe3730d708",
+   "hash": "e7711bb010e528b79ccd",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Römisch bauen und baden · Fundstück Römerzeit"
   },
   "https://materialnest.de/fundstueck-roemerzeit/rz14": {
@@ -5734,11 +5859,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7a9192204bd4c7a2a282",
+   "hash": "0d91ab5e45666c219073",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Wie die Römer schreiben und rechnen · Fundstück Römerzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit": {
@@ -5759,13 +5884,13 @@
     "https://eduki.com/de/material/2423299/steinzeit-hoehlenmalerei-wie-in-lascaux-themenpaket-heft-lehrkraft-band-klasse-3-6",
     "https://eduki.com/de/material/2423336/steinzeit-zum-anfassen-gesamtpaket-4-hefte-4-lehrkraft-baende-projekttag-zeitleiste-kl-3-6"
    ],
-   "etag": "\"9dprjn17au7df5\"",
+   "etag": "\"x39va13ylh7dml\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "63f72b6e219f11304b6a",
+   "hash": "d5101b941d152ad67880",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Fundstück Steinzeit · Materialnest"
   },
   "https://materialnest.de/fundstueck-steinzeit/g1": {
@@ -5774,11 +5899,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0cec393a51905a3fb5ac",
+   "hash": "5d784c40acfba04dc4c4",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket „Steinzeit zum Anfassen“ · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/s00": {
@@ -5787,11 +5912,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0c482f41d2d421b6db15",
+   "hash": "0d291fcfc99b1f5e80b9",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Zeitleisten-Fries + Forscher-Lupen · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/s01": {
@@ -5800,11 +5925,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "63d4cc034bfce479bb7d",
+   "hash": "3e273fa0fbfbbecbeda5",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Schnur & Seil · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/s02": {
@@ -5813,11 +5938,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "4e251058d538bbea3616",
+   "hash": "d815c0b7f9049806566b",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Feuer · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/s03": {
@@ -5826,11 +5951,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "08d1aedece4ac511ab2a",
+   "hash": "1b97429cd144a4320f82",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Höhlenkunst · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/s04": {
@@ -5839,11 +5964,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "5edf2537035cbef1df52",
+   "hash": "a72826bbcde30727c95f",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Pfeil & Bogen · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/s05": {
@@ -5852,11 +5977,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "bb5cd2cfcda205328e54",
+   "hash": "e9335980862221f42fec",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Projekttag „Ein Tag in der Steinzeit“ · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/s11": {
@@ -5865,11 +5990,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "2b9ab87246992d1b836b",
+   "hash": "e041bf84e74d1cd65c77",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Schnur und Seil drehen · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/s12": {
@@ -5878,11 +6003,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "4248a76baa4f67fb981e",
+   "hash": "412e9f74a5d9d48b87ba",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Feuer machen · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/s13": {
@@ -5891,11 +6016,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "32ad5d2817b9e8856d26",
+   "hash": "3513a7a7bc5e28599314",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Farbe, Licht und Figur · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/s14": {
@@ -5904,11 +6029,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7fb653449f7b274f2057",
+   "hash": "1b2c7f3748e30eb36df0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Pfeil und Bogen bauen · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/t1": {
@@ -5917,11 +6042,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "958c4bdacf84ced8a8b4",
+   "hash": "47c8c281cedb3bff2e55",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Schnur & Seil · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/t2": {
@@ -5930,11 +6055,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "64848509c1ffe1025a51",
+   "hash": "71ca97d2cdba844daee0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Feuer · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/t3": {
@@ -5943,11 +6068,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "f4e66da79b7f65a3b72e",
+   "hash": "31a61f47a66216145737",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Höhlenkunst · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-steinzeit/t4": {
@@ -5956,24 +6081,24 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "14395285485bef66f32b",
+   "hash": "ef93f5165cc8c5e695fa",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Pfeil & Bogen · Fundstück Steinzeit"
   },
   "https://materialnest.de/fundstueck-zeitleiste": {
    "eduki_links": [
     "https://eduki.com/de/material/2448444/kostenlose-zeitleiste-von-der-steinzeit-bis-heute-fuer-die-klassenwand-6-teile-zeit-treppe-fundkarten-klasse-3-6"
    ],
-   "etag": "\"13hurloqbtb5g67\"",
+   "etag": "\"pbr5rikipk5gdn\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "e6cba831137dc51132c3",
+   "hash": "2845133363204a216c05",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Zeitleiste (gratis) · Materialnest"
   },
   "https://materialnest.de/fundstueck-zeitleiste/zl": {
@@ -5982,11 +6107,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "5ef1f7cfe6e83bb59239",
+   "hash": "c29234e08a84d12b14a3",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Zeitleiste von der Steinzeit bis heute"
   },
   "https://materialnest.de/gegenprobe": {
@@ -6001,13 +6126,13 @@
     "https://eduki.com/de/material/2550966/licht-schatten-und-lochkamera-klasse-5-6-3-optik-arbeitshefte-mit-versuchen-gegenprobe",
     "https://eduki.com/de/material/2550974/mondphasen-finsternisse-und-jahreszeiten-klasse-5-7-3-arbeitshefte-mit-versuchen-gegenprobe"
    ],
-   "etag": "\"p1s6qo6ywq6sei\"",
+   "etag": "\"35tjpykfl6smf\"",
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "cf5b317c61b0175f4f98",
+   "hash": "d8b6a066ed2973db5e36",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gegenprobe · Materialnest"
   },
   "https://materialnest.de/gegenprobe/gp00": {
@@ -6016,11 +6141,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "fdfb2806f768862fc3ca",
+   "hash": "18d2c8704fb7f63bd119",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Mein Mond-Kalender · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp01": {
@@ -6029,11 +6154,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "78ce5d73e538069ef8a9",
+   "hash": "b4eaa1f48cc9557aa220",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Warum sehe ich, was nicht leuchtet? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp02": {
@@ -6042,11 +6167,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "b345158a7ee1103f4f73",
+   "hash": "2475525c838b062fc496",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Warum hat mein Schatten zwei Ränder? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp03": {
@@ -6055,11 +6180,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "1fb166f9be629df65fbc",
+   "hash": "528f1eeda9de8e7639f3",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Warum steht das Bild auf dem Kopf? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp04": {
@@ -6068,11 +6193,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "c224a3fffd14b4ef6e6b",
+   "hash": "72d0ad1c83dd9b5324ac",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Wer beißt vom Mond ab? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp05": {
@@ -6081,11 +6206,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "9b5981d892eb28ce31a0",
+   "hash": "cefdd11783ce735b346a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Warum ist nicht jeden Monat Finsternis? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp06": {
@@ -6094,11 +6219,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "0f8a522180d4b3ac195e",
+   "hash": "6c12a81b5bafd624e58f",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Warum ist es im Sommer wärmer? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpp-himmel": {
@@ -6107,11 +6232,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "7dcf2ba7201f38220e3f",
+   "hash": "f02c75626149f8028ff0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Himmel: Mondphasen, Finsternisse und Jahreszeiten · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpp-optik": {
@@ -6120,11 +6245,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "6f9835c7a18cb30fdd63",
+   "hash": "6f231f3c8f713b19907a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Optik: Licht, Schatten und Lochkamera · Gegenprobe"
   },
   "https://materialnest.de/klassen-mobile": {
@@ -6137,13 +6262,13 @@
     "https://eduki.com/de/material/2425774/klassen-mobile-werkzeugkasten-soziogramm-erheben-auswerten-und-eingreifen-klasse-5-6",
     "https://eduki.com/de/material/2425814/klassen-mobile-gesamtpaket-soziogramm-interventionen-soziales-lernen-klasse-5-6"
    ],
-   "etag": "\"31m0sncavz6kf4\"",
+   "etag": "\"14drv6oipln6kn1\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0e1c3bead7098b56607c",
+   "hash": "c3475835cdcb77e2c7af",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Klassen-Mobile · Materialnest"
   },
   "https://materialnest.de/klassen-mobile/k01": {
@@ -6152,11 +6277,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "98d4c59ab44d461bba90",
+   "hash": "7248d783294bf402ac38",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Grundlagenband · Klassen-Mobile"
   },
   "https://materialnest.de/klassen-mobile/k02": {
@@ -6165,11 +6290,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "77bc5b8124cc1fbc605a",
+   "hash": "10e87151a0909e6efac7",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Erhebungs-Set · Klassen-Mobile"
   },
   "https://materialnest.de/klassen-mobile/k03": {
@@ -6178,11 +6303,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "221b31cdb61fd2c5868b",
+   "hash": "42faae92836670887db0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Auswertungs-Set · Klassen-Mobile"
   },
   "https://materialnest.de/klassen-mobile/k04": {
@@ -6191,11 +6316,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "2e96abba645a8b38b310",
+   "hash": "27d4ccea1ee68016d5fc",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "30 Interventionskarten · Klassen-Mobile"
   },
   "https://materialnest.de/klassen-mobile/k05": {
@@ -6204,11 +6329,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "69de4f82b7f33b4a0760",
+   "hash": "79059edbd1370d22a6b8",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Unsere Klasse als Mobile · Klassen-Mobile"
   },
   "https://materialnest.de/klassen-mobile/kg": {
@@ -6217,11 +6342,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "192cf1025aac35772880",
+   "hash": "6c998e14067f6b17c964",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket „Klassen-Mobile“ · Klassen-Mobile"
   },
   "https://materialnest.de/klassen-mobile/kw": {
@@ -6230,11 +6355,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "2e578637ba94da349f41",
+   "hash": "758304c8fd40c81011d1",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Werkzeugkasten · Klassen-Mobile"
   },
   "https://materialnest.de/laternenlicht": {
@@ -6254,13 +6379,13 @@
     "https://eduki.com/de/material/2433535/laternenlicht-gesamtpaket-literarisches-lernen-mit-schauergeschichten-4-hefte-lehrkraftband-64-erzaehlkarten-klasse-5-6",
     "https://eduki.com/de/material/2433539/laternenlicht-heftpaket-vier-hefte-literarisches-lernen-mit-schauergeschichten-klasse-5-6"
    ],
-   "etag": "\"7ba2o776fa76ey\"",
+   "etag": "\"gash8ci1ra76me\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "b04b29d4da22d3819752",
+   "hash": "581aa78ea2a55d12b4d0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Laternenlicht · Materialnest"
   },
   "https://materialnest.de/laternenlicht/l134": {
@@ -6269,11 +6394,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "fbe0ce42d4ed056607a2",
+   "hash": "80df707040c506adb442",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 1: Im Dunkeln hören · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/l156": {
@@ -6282,11 +6407,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "b6e71176999b6c7979eb",
+   "hash": "3b65d36c409c6f72ef37",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 1: Im Dunkeln hören · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/l234": {
@@ -6295,11 +6420,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "994d1024acd207bd78c0",
+   "hash": "fbcff4a2e2ac46d6f6b9",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 2: Was der Text verschweigt · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/l256": {
@@ -6308,11 +6433,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3aa5157a8914feb5b117",
+   "hash": "522558e31d2a58f4c278",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 2: Was der Text verschweigt · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/l334": {
@@ -6321,11 +6446,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3d5996cb41bd8302261c",
+   "hash": "e35cf143d1bf634c93f9",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 3: Alte Schauer · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/l356": {
@@ -6334,11 +6459,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3a9d8f3ef5acad78e261",
+   "hash": "fdd43e8a58b90a42c70e",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 3: Alte Schauer · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/l434": {
@@ -6347,11 +6472,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "4918f0ae932770f88cd8",
+   "hash": "877b2f666295baa4b72e",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 4: Spannung bauen · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/l456": {
@@ -6360,11 +6485,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "a49b9a4fa621d4decd37",
+   "hash": "093d4015d2b82c042990",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 4: Spannung bauen · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/lb": {
@@ -6373,11 +6498,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "96066367ad55a8fbe623",
+   "hash": "a4de016b9180351a3a68",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Lehrkraftband · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/lg34": {
@@ -6386,11 +6511,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "8d4571dc50ca0c2ba31b",
+   "hash": "93bc208163cf5ee674c8",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Klasse 3/4 · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/lg56": {
@@ -6399,11 +6524,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "d0a44409f7e723171fd9",
+   "hash": "18c683268311e6104c83",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Klasse 5/6 · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/lh34": {
@@ -6412,11 +6537,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "bc3f29cb7111cca922c5",
+   "hash": "655957c57eaac72f8f20",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heftpaket Klasse 3/4 · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/lh56": {
@@ -6425,11 +6550,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ccc1347d31aaac789b96",
+   "hash": "6415586bf189e9c63e59",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heftpaket Klasse 5/6 · Laternenlicht"
   },
   "https://materialnest.de/laternenlicht/lk": {
@@ -6438,11 +6563,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "d4b35646a9919fcf1a1c",
+   "hash": "8f54ebf44539436ed460",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Erzählkarten „Grusel-Baukasten“ · Laternenlicht"
   },
   "https://materialnest.de/nebenan": {
@@ -6468,13 +6593,13 @@
     "https://eduki.com/de/material/2432872/nebenan-gesamtpaket-perspektivwechsel-und-soziale-vielfalt-fuer-ein-ganzes-schuljahr-klasse-5-6",
     "https://eduki.com/de/material/2432878/nebenan-grundpaket-geld-sprachen-hausaufgaben-mit-lehrkraftband-und-karten-klasse-5-6"
    ],
-   "etag": "\"14yi20jawuy83uj\"",
+   "etag": "\"qxoe71pe2z841z\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "4682174f7255a4f4baa6",
+   "hash": "dbc10e7f30c2203fc4e6",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Nebenan · Materialnest"
   },
   "https://materialnest.de/nebenan/n134": {
@@ -6483,11 +6608,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "18bb191d39a04333f39d",
+   "hash": "b79189f963063a91d206",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 1: Was kostet dabei sein? · Nebenan"
   },
   "https://materialnest.de/nebenan/n156": {
@@ -6496,11 +6621,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "b7d795bf507827355171",
+   "hash": "03663d6e30e92c479ed7",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 1: Was kostet dabei sein? · Nebenan"
   },
   "https://materialnest.de/nebenan/n234": {
@@ -6509,11 +6634,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "891659be94dd041c23d1",
+   "hash": "e93e50905bd2b7620e1b",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 2: Wie klingt Zuhause? · Nebenan"
   },
   "https://materialnest.de/nebenan/n256": {
@@ -6522,11 +6647,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7648ed1a55a41124db1e",
+   "hash": "86e1e952d2ccc27d49b2",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 2: Wie klingt Zuhause? · Nebenan"
   },
   "https://materialnest.de/nebenan/n334": {
@@ -6535,11 +6660,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c9fc9a3b8879d0f54f4d",
+   "hash": "a952395d0aeb1debfc47",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 3: Wer hilft bei den Hausaufgaben? · Nebenan"
   },
   "https://materialnest.de/nebenan/n356": {
@@ -6548,11 +6673,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0bf26cb8c7bcaf6a01c3",
+   "hash": "7e40d50ba4a1d7ba68d1",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 3: Wer hilft bei den Hausaufgaben? · Nebenan"
   },
   "https://materialnest.de/nebenan/n434": {
@@ -6561,11 +6686,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "f1badece7a8b90e83ae0",
+   "hash": "bd621f96a36ae00334f9",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 4: Wenn es zuhause schwer ist · Nebenan"
   },
   "https://materialnest.de/nebenan/n456": {
@@ -6574,11 +6699,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ea4c590d9f7ff59a6603",
+   "hash": "2e883ba034243533073f",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 4: Wenn es zuhause schwer ist · Nebenan"
   },
   "https://materialnest.de/nebenan/na34": {
@@ -6587,11 +6712,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "56251c01b2678df980e1",
+   "hash": "277c75dd54854eb270d1",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Advent für alle: Sieben Fenster, ein Dezember · Nebenan"
   },
   "https://materialnest.de/nebenan/na56": {
@@ -6600,11 +6725,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "f8d26dccc062300155c3",
+   "hash": "3e3f0be4a20ac2a17769",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Advent für alle: Sieben Fenster, ein Dezember · Nebenan"
   },
   "https://materialnest.de/nebenan/nb": {
@@ -6613,11 +6738,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "8f8b20318e28a18ef914",
+   "hash": "f5134e232bc784ebc49e",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Lehrkraftband · Nebenan"
   },
   "https://materialnest.de/nebenan/nf34": {
@@ -6626,11 +6751,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "124f3fa8783a8a7fdc66",
+   "hash": "11ea22b0a7717c4be0a5",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Ferien – wohin? · Nebenan"
   },
   "https://materialnest.de/nebenan/nf56": {
@@ -6639,11 +6764,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "96fa85275d39fe8bf2a1",
+   "hash": "50f816973c0d82ac48fb",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Ferien – wohin? · Nebenan"
   },
   "https://materialnest.de/nebenan/ng34": {
@@ -6652,11 +6777,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "76e45be267f777b3f290",
+   "hash": "cec066111e24e404e59d",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Klasse 3/4 · Nebenan"
   },
   "https://materialnest.de/nebenan/ng56": {
@@ -6665,11 +6790,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "8dc922794d139136e2af",
+   "hash": "5b77ceaa36aad71d2c86",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Klasse 5/6 · Nebenan"
   },
   "https://materialnest.de/nebenan/nk": {
@@ -6678,11 +6803,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "8a55f5d92cbedd08ed4c",
+   "hash": "6a96b87bf9ead7af3bb4",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Perspektiv-Karten · Nebenan"
   },
   "https://materialnest.de/nebenan/np34": {
@@ -6691,11 +6816,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3ed4e01d49bf54176635",
+   "hash": "4b85411e371df1e2572c",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Grundpaket Klasse 3/4 · Nebenan"
   },
   "https://materialnest.de/nebenan/np56": {
@@ -6704,11 +6829,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "f6e5fdd02c2fed8ae78f",
+   "hash": "d3757ff62c0f052f5047",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Grundpaket Klasse 5/6 · Nebenan"
   },
   "https://materialnest.de/nebenan/nr34": {
@@ -6717,11 +6842,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "15c1e632774e392ee29e",
+   "hash": "fb2aa5fb3e0e10d39993",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Ramadan nebenan · Nebenan"
   },
   "https://materialnest.de/nebenan/nr56": {
@@ -6730,11 +6855,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "fa612d07071e900a1b96",
+   "hash": "5e9a9ff0636d783004ae",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Ramadan nebenan · Nebenan"
   },
   "https://materialnest.de/raum-fuer-aufmerksamkeit": {
@@ -6746,13 +6871,13 @@
     "https://eduki.com/de/material/2412952/reizarm-gestalten-raum-set-klassenzimmer",
     "https://eduki.com/de/material/2445347/klassenraum-gestalten-50-raum-hacks"
    ],
-   "etag": "\"dxpexfe75n6i0n\"",
+   "etag": "\"flva5h8fug6i83\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "f028bfd289c0a04f3759",
+   "hash": "4627642ac428d3f5c6de",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Raum für Aufmerksamkeit · Materialnest"
   },
   "https://materialnest.de/raum-fuer-aufmerksamkeit/r01": {
@@ -6761,11 +6886,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "71a37020ad44873768cd",
+   "hash": "553ef117afd86949f94d",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Leitfaden · Raum für Aufmerksamkeit"
   },
   "https://materialnest.de/raum-fuer-aufmerksamkeit/r02": {
@@ -6774,11 +6899,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "bdf32a7737f9f8d20420",
+   "hash": "8506b3fa82719ae18102",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Raum-Check Klassenraum · Raum für Aufmerksamkeit"
   },
   "https://materialnest.de/raum-fuer-aufmerksamkeit/r03": {
@@ -6787,11 +6912,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "bf347772d02a2d538fce",
+   "hash": "f84e2b472f6543feda08",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "40 Impulskarten · Raum für Aufmerksamkeit"
   },
   "https://materialnest.de/raum-fuer-aufmerksamkeit/r04": {
@@ -6800,11 +6925,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "00bb934c616e84a4fc6e",
+   "hash": "c47600b60a60b2c52366",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Raum-Set · Raum für Aufmerksamkeit"
   },
   "https://materialnest.de/raum-fuer-aufmerksamkeit/r05": {
@@ -6813,11 +6938,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "741f57fc72bf19e24e37",
+   "hash": "f08b7fbd23e950e93746",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Wand-Inventur · Raum für Aufmerksamkeit"
   },
   "https://materialnest.de/raum-fuer-aufmerksamkeit/r06": {
@@ -6826,11 +6951,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c94eddf66447baaa5f2c",
+   "hash": "a97202d126e3450db54c",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Klassenraum-Hacks · Raum für Aufmerksamkeit"
   },
   "https://materialnest.de/satzklammer": {
@@ -6867,13 +6992,13 @@
     "https://eduki.com/de/material/2524942/satzbau-im-sprachvergleich-klasse-3-4-paket-mit-fuenf-arbeitsheften-sprachenbruecke",
     "https://eduki.com/de/material/2524948/mehrsprachigkeit-im-klassenzimmer-klasse-5-6-paket-satzbau-im-sprachvergleich-sprachenbruecke"
    ],
-   "etag": "\"fhjeln670vae7j\"",
+   "etag": "\"cm7pa0c6qxaefg\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3fb32ec627d107606605",
+   "hash": "068686ae3fc88723a027",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Satzklammer · Materialnest"
   },
   "https://materialnest.de/satzklammer/sk134": {
@@ -6882,11 +7007,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "30f9258f88d139bc40e2",
+   "hash": "41aea92f47830d5fbdd8",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 1: Das Verb hält den Satz · Satzklammer"
   },
   "https://materialnest.de/satzklammer/sk156": {
@@ -6895,11 +7020,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "09d86d65b735d34c84b5",
+   "hash": "4aab6d500a02f51c915a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 1: Das Verb hält den Satz · Satzklammer"
   },
   "https://materialnest.de/satzklammer/sk234": {
@@ -6908,11 +7033,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "facc866dc48b6c454f78",
+   "hash": "0589a07dfb4fb18c681a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 2: Satzglieder spielen Rollen · Satzklammer"
   },
   "https://materialnest.de/satzklammer/sk256": {
@@ -6921,11 +7046,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "f3c6fc206bad45766dfa",
+   "hash": "4866c567648eafe48893",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 2: Satzglieder spielen Rollen · Satzklammer"
   },
   "https://materialnest.de/satzklammer/sk334": {
@@ -6934,11 +7059,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ceaac252c0420392311b",
+   "hash": "8a06ac09db67ec09ea43",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 3: Groß im Satz · Satzklammer"
   },
   "https://materialnest.de/satzklammer/sk356": {
@@ -6947,11 +7072,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "fea34f1f2ab8c8485524",
+   "hash": "908ceaf0007a016e574d",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 3: Groß im Satz · Satzklammer"
   },
   "https://materialnest.de/satzklammer/sk434": {
@@ -6960,11 +7085,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "86677aabc204f7bb4892",
+   "hash": "8ed7801e9b350203af49",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 4: Komma an der Klammer · Satzklammer"
   },
   "https://materialnest.de/satzklammer/sk456": {
@@ -6973,11 +7098,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "bfa9ba3844989cdfa98a",
+   "hash": "c41deecbe9bc1d5fc5a3",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 4: Komma an der Klammer · Satzklammer"
   },
   "https://materialnest.de/satzklammer/ska34": {
@@ -6986,11 +7111,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0e48da8ad8cae0ced2ac",
+   "hash": "7799c6c43115cbc95bb0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Sprachenbrücke Arabisch · Satzklammer"
   },
   "https://materialnest.de/satzklammer/ska56": {
@@ -6999,11 +7124,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3adea4cdaf972f2722ad",
+   "hash": "765ed4cfc2568bd8fb45",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Sprachenbrücke Arabisch · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skb": {
@@ -7012,11 +7137,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3032d78fd9ec427bc3aa",
+   "hash": "bdf744bad9490219901c",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Lehrkraftband · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skc34": {
@@ -7025,11 +7150,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ae88cf1e205ec9aac193",
+   "hash": "14505ae3c81a4982bd37",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Satz-Check zum Start · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skc56": {
@@ -7038,11 +7163,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "cc0ebc6a9df865f8467d",
+   "hash": "77f248a3c5ec98e21bbb",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Satz-Check zum Start · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skg34": {
@@ -7051,11 +7176,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "e2a29c575c59542eac72",
+   "hash": "34586dc4968eb484ac54",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Klasse 3/4 · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skg56": {
@@ -7064,11 +7189,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "52a2353ad113ea26cb6b",
+   "hash": "a22b56523b0bdc763df3",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket Klasse 5/6 · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skh34": {
@@ -7077,11 +7202,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c97ef6ec58250664cdfd",
+   "hash": "4486164a6c35c815ff89",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heftpaket Klasse 3/4 · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skh56": {
@@ -7090,11 +7215,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "a7e60fca0a509bcea102",
+   "hash": "a62ffa6c2668efff00d4",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heftpaket Klasse 5/6 · Satzklammer"
   },
   "https://materialnest.de/satzklammer/ski34": {
@@ -7103,11 +7228,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7c4725ac17f6ac9d4f78",
+   "hash": "7dfb76dfdcf01445f750",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Sprachenbrücke Persisch und Kurmandschi · Satzklammer"
   },
   "https://materialnest.de/satzklammer/ski56": {
@@ -7116,11 +7241,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "e0fdaa3734eae26dcd58",
+   "hash": "a9690047bbe0c16c84aa",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Sprachenbrücke Persisch und Kurmandschi · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skl34": {
@@ -7129,11 +7254,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "cad5a58e8880295e7b2c",
+   "hash": "9dc8bdc760f403d69324",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Feldertafel und Legekarten · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skl56": {
@@ -7142,11 +7267,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7bee39b937d962e9755f",
+   "hash": "d4e3cea024ef86fd4872",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Feldertafel und Legekarten · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skp34": {
@@ -7155,11 +7280,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c65fa73b863c410d9032",
+   "hash": "aaa5fa0e4bbb152ef541",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Projekttag „Satzwerkstatt“ · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skp56": {
@@ -7168,11 +7293,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ed2553e36ed97f2d3532",
+   "hash": "338685069750c62598b0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Projekttag „Satzwerkstatt“ · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skr34": {
@@ -7181,11 +7306,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "fd11fe95dcafdc9b0881",
+   "hash": "db592b3fdf9d18a156cd",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Sprachenbrücke Russisch, Ukrainisch und Polnisch · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skr56": {
@@ -7194,11 +7319,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "eccfe0b62c231af9faa4",
+   "hash": "f0b8e40ce885fc88d094",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Sprachenbrücke Russisch, Ukrainisch und Polnisch · Satzklammer"
   },
   "https://materialnest.de/satzklammer/sks34": {
@@ -7207,11 +7332,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "5fb211b8b192f53b660a",
+   "hash": "de9d52e3b6e0ac457075",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 5: Ein Satz – viele Sprachen · Satzklammer"
   },
   "https://materialnest.de/satzklammer/sks56": {
@@ -7220,11 +7345,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "e1bb02cc7ca8960b0440",
+   "hash": "1bc9809d75882476033a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Heft 5: Ein Satz – viele Sprachen · Satzklammer"
   },
   "https://materialnest.de/satzklammer/sksp34": {
@@ -7233,11 +7358,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "5413c855648174a34b71",
+   "hash": "d0e39b486aa1768b5c75",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Sprachenbrücke Klasse 3/4 · Satzklammer"
   },
   "https://materialnest.de/satzklammer/sksp56": {
@@ -7246,11 +7371,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "d9661bf6d72482bb8cf2",
+   "hash": "40af43cfbd5f5d7e0935",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Paket Sprachenbrücke Klasse 5/6 · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skt34": {
@@ -7259,11 +7384,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7e9d057cfc7cf3f7cb96",
+   "hash": "f6f6703356ea82d49abd",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Sprachenbrücke Türkisch · Satzklammer"
   },
   "https://materialnest.de/satzklammer/skt56": {
@@ -7272,11 +7397,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c7ffd76b83f4f8b38db6",
+   "hash": "ec66bbab720eea9f3e41",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Sprachenbrücke Türkisch · Satzklammer"
   },
   "https://materialnest.de/werkzeug/klassen-mobile/index.html": {
@@ -7287,7 +7412,7 @@
    "host": "materialnest.de",
    "last_changed": "2026-12-03T05:05:30+00:00",
    "last_modified": "Thu, 03 Dec 2026 07:25:46 GMT",
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Klassen-Mobile – Auswertung im Browser"
   },
   "https://materialnest.de/wochenabenteuer": {
@@ -7305,13 +7430,13 @@
     "https://eduki.com/de/material/2429558/wochenabenteuer-werkzeugkasten-klasse-5-6-erlebnispaedagogik-nach-dem-uebergang",
     "https://eduki.com/de/material/2429586/wochenabenteuer-gesamtpaket-erlebnispaedagogik-als-wochenroutine-klasse-3-6"
    ],
-   "etag": "\"8kfn5w0ul976jd\"",
+   "etag": "\"wp978vvyi276qt\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "ad9dc5ae10c565cea6f6",
+   "hash": "9acd55449cf686a6e273",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Wochenabenteuer · Materialnest"
   },
   "https://materialnest.de/wochenabenteuer/w01": {
@@ -7320,11 +7445,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "3650677303a3aeaa2760",
+   "hash": "4d6b8599659450377071",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Lehrkraft-Band · Wochenabenteuer"
   },
   "https://materialnest.de/wochenabenteuer/w02": {
@@ -7333,11 +7458,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "6a245306406364bc87e0",
+   "hash": "613683bfe77e72c1d416",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "16 Einheiten Klasse 3/4 · Wochenabenteuer"
   },
   "https://materialnest.de/wochenabenteuer/w03": {
@@ -7346,11 +7471,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "392ff9387154261fb6b2",
+   "hash": "c2e3571ad3725fb9f49f",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "16 Einheiten Klasse 5/6 · Wochenabenteuer"
   },
   "https://materialnest.de/wochenabenteuer/w04": {
@@ -7359,11 +7484,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "87323daa88e596d781b5",
+   "hash": "99b01dfc7034b676f9b8",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "43 Reflexions- und Transferkarten · Wochenabenteuer"
   },
   "https://materialnest.de/wochenabenteuer/w05": {
@@ -7372,11 +7497,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "7685bcd890aff7e55a42",
+   "hash": "41bfb58da2ae69c97b16",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "16 Leitungs-Taschenkarten · Wochenabenteuer"
   },
   "https://materialnest.de/wochenabenteuer/w06": {
@@ -7385,11 +7510,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "0508d0ed5c9ae5dfde65",
+   "hash": "8fc7087a3bf2d64175dd",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Mein Uferbuch · Wochenabenteuer"
   },
   "https://materialnest.de/wochenabenteuer/w07": {
@@ -7398,11 +7523,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "a4649fcc427d1cde14ff",
+   "hash": "ef9397ac9157a9dae41a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Mein Spurenbuch · Wochenabenteuer"
   },
   "https://materialnest.de/wochenabenteuer/wf1": {
@@ -7411,11 +7536,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "b84fc240d16cb4a3837c",
+   "hash": "2e6b1e56845bfb213914",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gratis-Einstieg Klasse 3/4 · Wochenabenteuer"
   },
   "https://materialnest.de/wochenabenteuer/wf2": {
@@ -7424,11 +7549,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "031011c59c5ec824a6a6",
+   "hash": "ec173d2dfa0120b73a5e",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gratis-Einstieg Klasse 5/6 · Wochenabenteuer"
   },
   "https://materialnest.de/wochenabenteuer/wg": {
@@ -7437,11 +7562,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "c64eb503c5ba2a726ba1",
+   "hash": "1bec5fce43aaa8dba94b",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Gesamtpaket „Wochenabenteuer“ · Wochenabenteuer"
   },
   "https://materialnest.de/wochenabenteuer/ww3": {
@@ -7450,11 +7575,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "17bb6935323eeeccf84f",
+   "hash": "ebd1d57f927fdf6065bc",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Werkzeugkasten Klasse 3/4 · Wochenabenteuer"
   },
   "https://materialnest.de/wochenabenteuer/ww5": {
@@ -7463,11 +7588,11 @@
    ],
    "etag": null,
    "first_seen": "2026-11-27T20:59:55+00:00",
-   "hash": "8a5213979fc3035de1f8",
+   "hash": "e55c0b0e34e14f060338",
    "host": "materialnest.de",
-   "last_changed": "2026-12-03T12:23:39+00:00",
+   "last_changed": "2026-12-03T19:33:20+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-03T10:51:14.913Z",
+   "lastmod": "2026-12-03T12:52:51.956Z",
    "title": "Werkzeugkasten Klasse 5/6 · Wochenabenteuer"
   }
  },
