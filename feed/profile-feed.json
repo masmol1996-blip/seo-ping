@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T05:05:30+00:00",
+  "generated_at": "2026-12-03T12:23:39+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -36,6 +36,12 @@
       "label": "Pinterest",
       "url": "https://www.pinterest.de/materialnest_martin/",
       "description": "Ideen und Materialien zum Merken"
+    },
+    {
+      "platform": "facebook",
+      "label": "Facebook",
+      "url": "https://www.facebook.com/materialnest.martin",
+      "description": "Neuigkeiten aus dem Materialnest"
     },
     {
       "platform": "researchgate",
@@ -101,17 +107,17 @@
         },
         {
           "platform": "materialnest",
-          "title": "Paket Optik: Licht, Schatten und Lochkamera · Gegenprobe",
-          "url": "https://materialnest.de/gegenprobe/gpp-optik",
-          "date": "2026-12-03",
-          "eduki_url": "https://eduki.com/de/material/2550966/licht-schatten-und-lochkamera-klasse-5-6-3-optik-arbeitshefte-mit-versuchen-gegenprobe"
-        },
-        {
-          "platform": "materialnest",
           "title": "Paket Himmel: Mondphasen, Finsternisse und Jahreszeiten · Gegenprobe",
           "url": "https://materialnest.de/gegenprobe/gpp-himmel",
           "date": "2026-12-03",
           "eduki_url": "https://eduki.com/de/material/2550974/mondphasen-finsternisse-und-jahreszeiten-klasse-5-7-3-arbeitshefte-mit-versuchen-gegenprobe"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Paket Optik: Licht, Schatten und Lochkamera · Gegenprobe",
+          "url": "https://materialnest.de/gegenprobe/gpp-optik",
+          "date": "2026-12-03",
+          "eduki_url": "https://eduki.com/de/material/2550966/licht-schatten-und-lochkamera-klasse-5-6-3-optik-arbeitshefte-mit-versuchen-gegenprobe"
         },
         {
           "platform": "materialnest",
@@ -140,6 +146,13 @@
       "platform": "youtube",
       "title": "Neue Videos auf YouTube",
       "items": [
+        {
+          "platform": "youtube",
+          "title": "Ukrainisch: Wo ist das „ein“? Krabbe Klara vergleicht #Shorts",
+          "url": "https://www.youtube.com/shorts/89TEbjfMvCA",
+          "date": "2026-12-03",
+          "image": "https://i1.ytimg.com/vi/89TEbjfMvCA/hqdefault.jpg"
+        },
         {
           "platform": "youtube",
           "title": "Wer beißt vom Mond ab? Die Gegenprobe mit Lampe und Ball #Shorts",
@@ -216,13 +229,6 @@
           "url": "https://www.youtube.com/shorts/y9ctP0nh3p4",
           "date": "2026-11-28",
           "image": "https://i2.ytimg.com/vi/y9ctP0nh3p4/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Die zwölf Raunächte – Wintergeschichte in 12 Folgen | Lese-Countdown für Klasse 3–6",
-          "url": "https://www.youtube.com/watch?v=kY7nIiZLZ8w",
-          "date": "2026-11-27",
-          "image": "https://i4.ytimg.com/vi/kY7nIiZLZ8w/hqdefault.jpg"
         }
       ]
     },
