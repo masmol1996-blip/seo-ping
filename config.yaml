@@ -42,10 +42,11 @@ profiles:
     label: YouTube
     url: https://www.youtube.com/@materialnest
     description: Erklärvideos, Geschichten und Shorts
-  - platform: instagram
-    label: Instagram
-    url: https://www.instagram.com/materialnest_martin/
-    description: Einblicke in neue Materialien
+  # Instagram pausiert seit 3.12.2026 (Konto deaktiviert, Einspruch läuft). Nach erfolgreichem Einspruch wieder einkommentieren.
+  # - platform: instagram
+  #   label: Instagram
+  #   url: https://www.instagram.com/materialnest_martin/
+  #   description: Einblicke in neue Materialien
   - platform: pinterest
     label: Pinterest
     url: https://www.pinterest.de/materialnest_martin/
