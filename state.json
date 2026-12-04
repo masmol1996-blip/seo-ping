@@ -1325,13 +1325,73 @@
    "status": 200,
    "verdict": "ok"
   },
+  "https://eduki.com/de/material/2524862/satzbau-klasse-3-4-deutsch-russisch-ukrainisch-und-polnisch-im-sprachvergleich-sprachenbruecke": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2524869/russisch-ukrainisch-polnisch-klasse-5-6-kasus-und-satzbau-im-sprachvergleich-sprachenbruecke": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2524942/satzbau-im-sprachvergleich-klasse-3-4-paket-mit-fuenf-arbeitsheften-sprachenbruecke": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2524948/mehrsprachigkeit-im-klassenzimmer-klasse-5-6-paket-satzbau-im-sprachvergleich-sprachenbruecke": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2550726/lichtquellen-und-sehen-klasse-5-6-optik-arbeitsheft-mit-versuch-im-dunkelkasten": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2550751/licht-und-schatten-klasse-5-6-kernschatten-und-halbschatten-arbeitsheft-mit-versuch": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2550763/lochkamera-klasse-5-6-optik-arbeitsheft-mit-versuch-warum-das-bild-auf-dem-kopf-steht": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2550770/mondphasen-klasse-5-7-arbeitsheft-mit-versuch-lampe-und-ball-warum-der-mond-sich-aendert": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2550778/sonnenfinsternis-und-mondfinsternis-klasse-5-7-arbeitsheft-mit-versuch-und-teller-modell": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2550787/jahreszeiten-klasse-5-7-erdachse-und-sonnenstand-arbeitsheft-mit-versuch-taschenlampe": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2550799/mondphasen-beobachten-klasse-5-7-kostenlos-mond-kalender-fuer-einen-monat": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2550966/licht-schatten-und-lochkamera-klasse-5-6-3-optik-arbeitshefte-mit-versuchen-gegenprobe": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2550974/mondphasen-finsternisse-und-jahreszeiten-klasse-5-7-3-arbeitshefte-mit-versuchen-gegenprobe": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
   "https://www.facebook.com/materialnest.martin": {
    "checked_at": "2026-12-03T12:23:39+00:00",
-   "status": null,
-   "verdict": "skipped"
-  },
-  "https://www.instagram.com/materialnest_martin/": {
-   "checked_at": "2026-11-27T20:59:55+00:00",
    "status": null,
    "verdict": "skipped"
   },
@@ -1352,6 +1412,66 @@
   },
   "https://www.youtube.com/@materialnest": {
    "checked_at": "2026-11-27T20:59:55+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/shorts/0sUahjpJn_E": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/shorts/89TEbjfMvCA": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/shorts/JACOOGSS8eg": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/shorts/MfuP7uM-NaY": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/shorts/WDelrJ76_AQ": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/shorts/b6mKOoSa3jI": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/shorts/ureoh18e3Mg": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/watch?v=BR0-t5bxTuI": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/watch?v=E28SpOFYyFc": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/watch?v=MMUsNlLHpP8": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/watch?v=rB9FvlKgZEo": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/watch?v=vJqFfd6aLxI": {
+   "checked_at": "2026-12-04T11:03:20+00:00",
    "status": 200,
    "verdict": "ok"
   }
