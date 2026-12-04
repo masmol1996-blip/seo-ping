@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T19:33:20+00:00",
+  "generated_at": "2026-12-04T05:58:54+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -154,6 +154,20 @@
       "items": [
         {
           "platform": "youtube",
+          "title": "Gab es den Adventskranz schon im Mittelalter? Mythos-Check mit Kater Pangur | Klasse 3/4",
+          "url": "https://www.youtube.com/shorts/WDelrJ76_AQ",
+          "date": "2026-12-03",
+          "image": "https://i4.ytimg.com/vi/WDelrJ76_AQ/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Weihnachten im Mittelalter: Was ist wirklich alt? Mythos-Check für Klasse 3/4 | Sachunterricht",
+          "url": "https://www.youtube.com/watch?v=MMUsNlLHpP8",
+          "date": "2026-12-03",
+          "image": "https://i2.ytimg.com/vi/MMUsNlLHpP8/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
           "title": "Ukrainisch: Wo ist das „ein“? Krabbe Klara vergleicht #Shorts",
           "url": "https://www.youtube.com/shorts/89TEbjfMvCA",
           "date": "2026-12-03",
@@ -221,20 +235,6 @@
           "url": "https://www.youtube.com/watch?v=BR0-t5bxTuI",
           "date": "2026-11-29",
           "image": "https://i3.ytimg.com/vi/BR0-t5bxTuI/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Persisch: Auch hier hat das Verb zwei Teile – Krabbe Klara #Shorts",
-          "url": "https://www.youtube.com/shorts/WsXFNrNNI0o",
-          "date": "2026-11-29",
-          "image": "https://i4.ytimg.com/vi/WsXFNrNNI0o/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Auf Arabisch darf das Verb nach vorn – Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/y9ctP0nh3p4",
-          "date": "2026-11-28",
-          "image": "https://i2.ytimg.com/vi/y9ctP0nh3p4/hqdefault.jpg"
         }
       ]
     },
