@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T05:58:54+00:00",
+  "generated_at": "2026-12-05T14:24:59+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -58,6 +58,54 @@
       "items": [
         {
           "platform": "materialnest",
+          "title": "Zeitleiste im Klassenzimmer, Klasse 3–6: von der Steinzeit bis heute",
+          "url": "https://materialnest.de/ratgeber/zeitleiste-klassenzimmer",
+          "date": "2026-12-05"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Negative Zahlen in Klasse 7: typische Fehler und was dahintersteckt",
+          "url": "https://materialnest.de/ratgeber/negative-zahlen-fehler-klasse-7",
+          "date": "2026-12-05"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Kooperationsspiel ohne Material, Klasse 3–6: eine Einheit anleiten",
+          "url": "https://materialnest.de/ratgeber/kooperationsspiel-anleiten",
+          "date": "2026-12-05"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Wo steht das Verb? Satzklammer und Verbplätze in Klasse 3/4",
+          "url": "https://materialnest.de/ratgeber/wo-steht-das-verb-satzklammer",
+          "date": "2026-12-05"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Mondphasen mit Lampe und Ball, Klasse 5–7: der Versuch im Klassenraum",
+          "url": "https://materialnest.de/ratgeber/mondphasen-lampe-und-ball",
+          "date": "2026-12-05"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Raunächte im Unterricht, Klasse 3–6: Sagen erzählen, Bräuche einordnen",
+          "url": "https://materialnest.de/ratgeber/raunaechte-im-unterricht",
+          "date": "2026-12-05"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Großschreibung über den Satz: warum „das Blau“ groß ist",
+          "url": "https://materialnest.de/ratgeber/grossschreibung-ueber-den-satz",
+          "date": "2026-12-05"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Klassenraum in den Weihnachtsferien umräumen: Schritt für Schritt",
+          "url": "https://materialnest.de/ratgeber/klassenraum-umraeumen-weihnachtsferien",
+          "date": "2026-12-05"
+        },
+        {
+          "platform": "materialnest",
           "title": "Mein Mond-Kalender · Gegenprobe",
           "url": "https://materialnest.de/gegenprobe/gp00",
           "date": "2026-12-03",
@@ -83,62 +131,6 @@
           "url": "https://materialnest.de/gegenprobe/gp03",
           "date": "2026-12-03",
           "eduki_url": "https://eduki.com/de/material/2550763/lochkamera-klasse-5-6-optik-arbeitsheft-mit-versuch-warum-das-bild-auf-dem-kopf-steht"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Wer beißt vom Mond ab? · Gegenprobe",
-          "url": "https://materialnest.de/gegenprobe/gp04",
-          "date": "2026-12-03",
-          "eduki_url": "https://eduki.com/de/material/2550770/mondphasen-klasse-5-7-arbeitsheft-mit-versuch-lampe-und-ball-warum-der-mond-sich-aendert"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Warum ist nicht jeden Monat Finsternis? · Gegenprobe",
-          "url": "https://materialnest.de/gegenprobe/gp05",
-          "date": "2026-12-03",
-          "eduki_url": "https://eduki.com/de/material/2550778/sonnenfinsternis-und-mondfinsternis-klasse-5-7-arbeitsheft-mit-versuch-und-teller-modell"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Warum ist es im Sommer wärmer? · Gegenprobe",
-          "url": "https://materialnest.de/gegenprobe/gp06",
-          "date": "2026-12-03",
-          "eduki_url": "https://eduki.com/de/material/2550787/jahreszeiten-klasse-5-7-erdachse-und-sonnenstand-arbeitsheft-mit-versuch-taschenlampe"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Paket Himmel: Mondphasen, Finsternisse und Jahreszeiten · Gegenprobe",
-          "url": "https://materialnest.de/gegenprobe/gpp-himmel",
-          "date": "2026-12-03",
-          "eduki_url": "https://eduki.com/de/material/2550974/mondphasen-finsternisse-und-jahreszeiten-klasse-5-7-3-arbeitshefte-mit-versuchen-gegenprobe"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Paket Optik: Licht, Schatten und Lochkamera · Gegenprobe",
-          "url": "https://materialnest.de/gegenprobe/gpp-optik",
-          "date": "2026-12-03",
-          "eduki_url": "https://eduki.com/de/material/2550966/licht-schatten-und-lochkamera-klasse-5-6-3-optik-arbeitshefte-mit-versuchen-gegenprobe"
-        },
-        {
-          "platform": "materialnest",
-          "title": "KI-Adventskalender: Wie denkt eine Maschine? – 24 Türchen ohne Gerät · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xk",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2434849/ki-adventskalender-wie-denkt-eine-maschine-24-tuerchen-ohne-geraet-klasse-3-4"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Mathe-Adventskalender Klasse 6: 24 Türchen zum Wiederholen · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xm",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2434771/mathe-adventskalender-klasse-6-24-tuerchen-zum-wiederholen-brueche-dezimalzahlen-groessen-prozente-daten"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Die zwölf Raunächte – Wintergeschichte in 12 Folgen (Klasse 3/4) · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xr34",
-          "date": "2026-11-27",
-          "eduki_url": "https://eduki.com/de/material/2434911/die-zwoelf-raunaechte-wintergeschichte-in-12-folgen-mit-aufgaben-zum-literarischen-lernen-klasse-3-4"
         }
       ]
     },
