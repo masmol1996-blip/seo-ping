@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T14:24:59+00:00",
+  "generated_at": "2026-12-06T14:26:58+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -50,7 +50,7 @@
       "description": "Wissenschaftliche Veröffentlichungen"
     }
   ],
-  "eduki_material_count": 277,
+  "eduki_material_count": 302,
   "sections": [
     {
       "platform": "materialnest",
@@ -58,79 +58,87 @@
       "items": [
         {
           "platform": "materialnest",
-          "title": "Zeitleiste im Klassenzimmer, Klasse 3–6: von der Steinzeit bis heute",
-          "url": "https://materialnest.de/ratgeber/zeitleiste-klassenzimmer",
-          "date": "2026-12-05"
+          "title": "Mathe-Adventskalender Klasse 5: 24 Türchen zum Wiederholen · Für Advent und Winter",
+          "url": "https://materialnest.de/advent-winter/xm5",
+          "date": "2026-12-06",
+          "eduki_url": "https://eduki.com/de/material/2565854/mathe-adventskalender-klasse-5-24-tuerchen-grosse-zahlen-schriftlich-rechnen-groessen-geometrie"
         },
         {
           "platform": "materialnest",
-          "title": "Negative Zahlen in Klasse 7: typische Fehler und was dahintersteckt",
-          "url": "https://materialnest.de/ratgeber/negative-zahlen-fehler-klasse-7",
-          "date": "2026-12-05"
+          "title": "Grammatik-Adventskalender Klasse 3/4: 24 Türchen zu Satzbau, Großschreibung und Komma · Für Advent und Winter",
+          "url": "https://materialnest.de/advent-winter/xg34",
+          "date": "2026-12-06",
+          "eduki_url": "https://eduki.com/de/material/2565871/grammatik-adventskalender-deutsch-klasse-3-4-24-tuerchen-zu-satzbau-grossschreibung-und-komma"
         },
         {
           "platform": "materialnest",
-          "title": "Kooperationsspiel ohne Material, Klasse 3–6: eine Einheit anleiten",
-          "url": "https://materialnest.de/ratgeber/kooperationsspiel-anleiten",
-          "date": "2026-12-05"
+          "title": "Grammatik-Adventskalender Klasse 5/6: 24 Türchen zu Satzgliedern, Komma und das/dass · Für Advent und Winter",
+          "url": "https://materialnest.de/advent-winter/xg56",
+          "date": "2026-12-06",
+          "eduki_url": "https://eduki.com/de/material/2565891/grammatik-adventskalender-deutsch-klasse-5-6-24-tuerchen-zu-satzgliedern-komma-und-das-dass"
         },
         {
           "platform": "materialnest",
-          "title": "Wo steht das Verb? Satzklammer und Verbplätze in Klasse 3/4",
-          "url": "https://materialnest.de/ratgeber/wo-steht-das-verb-satzklammer",
-          "date": "2026-12-05"
+          "title": "Adventskalender Sachunterricht Klasse 3/4: 24 Fundstücke von der Steinzeit bis zum Mittelalter · Für Advent und Winter",
+          "url": "https://materialnest.de/advent-winter/xf",
+          "date": "2026-12-06",
+          "eduki_url": "https://eduki.com/de/material/2565901/adventskalender-sachunterricht-klasse-3-4-24-fundstuecke-von-der-steinzeit-bis-zum-mittelalter"
         },
         {
           "platform": "materialnest",
-          "title": "Mondphasen mit Lampe und Ball, Klasse 5–7: der Versuch im Klassenraum",
-          "url": "https://materialnest.de/ratgeber/mondphasen-lampe-und-ball",
-          "date": "2026-12-05"
+          "title": "Schreib-Adventskalender Klasse 3/4: 24 Erzählfunken für eine eigene Wintergeschichte · Für Advent und Winter",
+          "url": "https://materialnest.de/advent-winter/xe34",
+          "date": "2026-12-06",
+          "eduki_url": "https://eduki.com/de/material/2565909/schreib-adventskalender-deutsch-klasse-3-4-24-erzaehlfunken-fuer-eine-eigene-wintergeschichte"
         },
         {
           "platform": "materialnest",
-          "title": "Raunächte im Unterricht, Klasse 3–6: Sagen erzählen, Bräuche einordnen",
-          "url": "https://materialnest.de/ratgeber/raunaechte-im-unterricht",
-          "date": "2026-12-05"
+          "title": "Schreib-Adventskalender Klasse 5/6: 24 Erzählfunken für eine eigene Wintergeschichte · Für Advent und Winter",
+          "url": "https://materialnest.de/advent-winter/xe56",
+          "date": "2026-12-06",
+          "eduki_url": "https://eduki.com/de/material/2565928/schreib-adventskalender-deutsch-klasse-5-6-24-erzaehlfunken-fuer-eine-eigene-wintergeschichte"
         },
         {
           "platform": "materialnest",
-          "title": "Großschreibung über den Satz: warum „das Blau“ groß ist",
-          "url": "https://materialnest.de/ratgeber/grossschreibung-ueber-den-satz",
-          "date": "2026-12-05"
+          "title": "Lernverlauf Stellenwert · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/lva",
+          "date": "2026-12-06",
+          "eduki_url": "https://eduki.com/de/material/2568385/stellenwert-diagnose-klasse-5-6-8-kurztests-fuer-den-lernverlauf-foerderunterricht"
         },
         {
           "platform": "materialnest",
-          "title": "Klassenraum in den Weihnachtsferien umräumen: Schritt für Schritt",
-          "url": "https://materialnest.de/ratgeber/klassenraum-umraeumen-weihnachtsferien",
-          "date": "2026-12-05"
+          "title": "Lernverlauf Rechnen ohne Zählen · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/lvb",
+          "date": "2026-12-06",
+          "eduki_url": "https://eduki.com/de/material/2568392/kopfrechnen-klasse-5-6-8-kurztests-fuer-den-lernverlauf-rechnen-ohne-zaehlen"
         },
         {
           "platform": "materialnest",
-          "title": "Mein Mond-Kalender · Gegenprobe",
-          "url": "https://materialnest.de/gegenprobe/gp00",
-          "date": "2026-12-03",
-          "eduki_url": "https://eduki.com/de/material/2550799/mondphasen-beobachten-klasse-5-7-kostenlos-mond-kalender-fuer-einen-monat"
+          "title": "Kurztest Stellenwert (Test A1) · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/lva0",
+          "date": "2026-12-06",
+          "eduki_url": "https://eduki.com/de/material/2568402/stellenwert-klasse-5-6-kostenlos-kurztest-fuer-den-lernverlauf-test-a1"
         },
         {
           "platform": "materialnest",
-          "title": "Warum sehe ich, was nicht leuchtet? · Gegenprobe",
-          "url": "https://materialnest.de/gegenprobe/gp01",
-          "date": "2026-12-03",
-          "eduki_url": "https://eduki.com/de/material/2550726/lichtquellen-und-sehen-klasse-5-6-optik-arbeitsheft-mit-versuch-im-dunkelkasten"
+          "title": "Kurztest Rechnen ohne Zählen (Test B1) · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/lvb0",
+          "date": "2026-12-06",
+          "eduki_url": "https://eduki.com/de/material/2568406/kopfrechnen-klasse-5-6-kostenlos-kurztest-fuer-den-lernverlauf-test-b1"
         },
         {
           "platform": "materialnest",
-          "title": "Warum hat mein Schatten zwei Ränder? · Gegenprobe",
-          "url": "https://materialnest.de/gegenprobe/gp02",
-          "date": "2026-12-03",
-          "eduki_url": "https://eduki.com/de/material/2550751/licht-und-schatten-klasse-5-6-kernschatten-und-halbschatten-arbeitsheft-mit-versuch"
+          "title": "Paket Lernverlauf Mathe-Basis · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/lvp",
+          "date": "2026-12-06",
+          "eduki_url": "https://eduki.com/de/material/2568491/lernverlauf-mathe-klasse-5-6-stellenwert-und-kopfrechnen-16-kurztests-paket"
         },
         {
           "platform": "materialnest",
-          "title": "Warum steht das Bild auf dem Kopf? · Gegenprobe",
-          "url": "https://materialnest.de/gegenprobe/gp03",
-          "date": "2026-12-03",
-          "eduki_url": "https://eduki.com/de/material/2550763/lochkamera-klasse-5-6-optik-arbeitsheft-mit-versuch-warum-das-bild-auf-dem-kopf-steht"
+          "title": "Wo stehe ich? Mein Zielturm · Kurs setzen",
+          "url": "https://materialnest.de/kurs-setzen/ks00",
+          "date": "2026-12-06",
+          "eduki_url": "https://eduki.com/de/material/2567537/zielvereinbarung-mit-kindern-skala-und-zielturm-kostenloser-einstieg-fuer-lerngespraech-und-foerderung-klasse-3-bis-6"
         }
       ]
     },
