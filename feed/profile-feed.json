@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T14:26:58+00:00",
+  "generated_at": "2026-12-07T17:03:30+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -50,7 +50,7 @@
       "description": "Wissenschaftliche Veröffentlichungen"
     }
   ],
-  "eduki_material_count": 302,
+  "eduki_material_count": 451,
   "sections": [
     {
       "platform": "materialnest",
@@ -58,87 +58,87 @@
       "items": [
         {
           "platform": "materialnest",
-          "title": "Mathe-Adventskalender Klasse 5: 24 Türchen zum Wiederholen · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xm5",
-          "date": "2026-12-06",
-          "eduki_url": "https://eduki.com/de/material/2565854/mathe-adventskalender-klasse-5-24-tuerchen-grosse-zahlen-schriftlich-rechnen-groessen-geometrie"
+          "title": "Paket Zahlen bis 20 · Förderstunde Mathe Grundschule",
+          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-p",
+          "date": "2026-12-07",
+          "eduki_url": "https://eduki.com/de/material/2573420/zahlen-bis-20-klasse-1-2-check-7-foerderstunden-mit-loesungen-paket"
         },
         {
           "platform": "materialnest",
-          "title": "Grammatik-Adventskalender Klasse 3/4: 24 Türchen zu Satzbau, Großschreibung und Komma · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xg34",
-          "date": "2026-12-06",
-          "eduki_url": "https://eduki.com/de/material/2565871/grammatik-adventskalender-deutsch-klasse-3-4-24-tuerchen-zu-satzbau-grossschreibung-und-komma"
+          "title": "Zahlen-bis-20-Check · Förderstunde Mathe Grundschule",
+          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-0",
+          "date": "2026-12-07",
+          "eduki_url": "https://eduki.com/de/material/2572941/zahlen-bis-20-klasse-1-2-check-mit-beobachtung-zeigt-die-passende-foerderstunde-gratis"
         },
         {
           "platform": "materialnest",
-          "title": "Grammatik-Adventskalender Klasse 5/6: 24 Türchen zu Satzgliedern, Komma und das/dass · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xg56",
-          "date": "2026-12-06",
-          "eduki_url": "https://eduki.com/de/material/2565891/grammatik-adventskalender-deutsch-klasse-5-6-24-tuerchen-zu-satzgliedern-komma-und-das-dass"
+          "title": "Stunde 1: Wie viele? Sehen statt zählen · Förderstunde Mathe Grundschule",
+          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-1",
+          "date": "2026-12-07",
+          "eduki_url": "https://eduki.com/de/material/2573015/mengen-erfassen-bis-20-klasse-1-2-die-fuenf-und-die-zehn-auf-einen-blick-foerderstunde"
         },
         {
           "platform": "materialnest",
-          "title": "Adventskalender Sachunterricht Klasse 3/4: 24 Fundstücke von der Steinzeit bis zum Mittelalter · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xf",
-          "date": "2026-12-06",
-          "eduki_url": "https://eduki.com/de/material/2565901/adventskalender-sachunterricht-klasse-3-4-24-fundstuecke-von-der-steinzeit-bis-zum-mittelalter"
+          "title": "Stunde 2: Zählen mit System · Förderstunde Mathe Grundschule",
+          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-2",
+          "date": "2026-12-07",
+          "eduki_url": "https://eduki.com/de/material/2573022/zaehlen-bis-20-klasse-1-2-vorwaerts-rueckwaerts-in-schritten-foerderstunde"
         },
         {
           "platform": "materialnest",
-          "title": "Schreib-Adventskalender Klasse 3/4: 24 Erzählfunken für eine eigene Wintergeschichte · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xe34",
-          "date": "2026-12-06",
-          "eduki_url": "https://eduki.com/de/material/2565909/schreib-adventskalender-deutsch-klasse-3-4-24-erzaehlfunken-fuer-eine-eigene-wintergeschichte"
+          "title": "Stunde 3: Die Zehn zerlegen · Förderstunde Mathe Grundschule",
+          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-3",
+          "date": "2026-12-07",
+          "eduki_url": "https://eduki.com/de/material/2573027/die-10-zerlegen-klasse-1-2-zehnerpartner-finden-und-merken-foerderstunde"
         },
         {
           "platform": "materialnest",
-          "title": "Schreib-Adventskalender Klasse 5/6: 24 Erzählfunken für eine eigene Wintergeschichte · Für Advent und Winter",
-          "url": "https://materialnest.de/advent-winter/xe56",
-          "date": "2026-12-06",
-          "eduki_url": "https://eduki.com/de/material/2565928/schreib-adventskalender-deutsch-klasse-5-6-24-erzaehlfunken-fuer-eine-eigene-wintergeschichte"
+          "title": "Stunde 4: Zehn und noch … · Förderstunde Mathe Grundschule",
+          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-4",
+          "date": "2026-12-07",
+          "eduki_url": "https://eduki.com/de/material/2573029/zehner-und-einer-bis-20-klasse-1-2-die-zahlen-von-11-bis-20-foerderstunde"
         },
         {
           "platform": "materialnest",
-          "title": "Lernverlauf Stellenwert · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/lva",
-          "date": "2026-12-06",
-          "eduki_url": "https://eduki.com/de/material/2568385/stellenwert-diagnose-klasse-5-6-8-kurztests-fuer-den-lernverlauf-foerderunterricht"
+          "title": "Stunde 5: Zahlen am Zahlenstrahl · Förderstunde Mathe Grundschule",
+          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-5",
+          "date": "2026-12-07",
+          "eduki_url": "https://eduki.com/de/material/2573030/zahlenstrahl-bis-20-klasse-1-2-nachbarzahlen-finden-zwischen-10-und-20-foerderstunde"
         },
         {
           "platform": "materialnest",
-          "title": "Lernverlauf Rechnen ohne Zählen · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/lvb",
-          "date": "2026-12-06",
-          "eduki_url": "https://eduki.com/de/material/2568392/kopfrechnen-klasse-5-6-8-kurztests-fuer-den-lernverlauf-rechnen-ohne-zaehlen"
+          "title": "Stunde 6: Mehr, weniger, gleich · Förderstunde Mathe Grundschule",
+          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-6",
+          "date": "2026-12-07",
+          "eduki_url": "https://eduki.com/de/material/2573033/groesser-kleiner-gleich-klasse-1-2-paare-bilden-und-das-zeichen-lesen-foerderstunde"
         },
         {
           "platform": "materialnest",
-          "title": "Kurztest Stellenwert (Test A1) · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/lva0",
-          "date": "2026-12-06",
-          "eduki_url": "https://eduki.com/de/material/2568402/stellenwert-klasse-5-6-kostenlos-kurztest-fuer-den-lernverlauf-test-a1"
+          "title": "Stunde 7: Doppelt und halb · Förderstunde Mathe Grundschule",
+          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-7",
+          "date": "2026-12-07",
+          "eduki_url": "https://eduki.com/de/material/2573036/verdoppeln-und-halbieren-bis-20-klasse-1-2-foerderstunde-mit-material"
         },
         {
           "platform": "materialnest",
-          "title": "Kurztest Rechnen ohne Zählen (Test B1) · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/lvb0",
-          "date": "2026-12-06",
-          "eduki_url": "https://eduki.com/de/material/2568406/kopfrechnen-klasse-5-6-kostenlos-kurztest-fuer-den-lernverlauf-test-b1"
+          "title": "Paket Plus und Minus bis 20 · Förderstunde Mathe Grundschule",
+          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g02-p",
+          "date": "2026-12-07",
+          "eduki_url": "https://eduki.com/de/material/2573613/plus-und-minus-bis-20-klasse-1-2-check-8-foerderstunden-mit-loesungen-paket"
         },
         {
           "platform": "materialnest",
-          "title": "Paket Lernverlauf Mathe-Basis · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/lvp",
-          "date": "2026-12-06",
-          "eduki_url": "https://eduki.com/de/material/2568491/lernverlauf-mathe-klasse-5-6-stellenwert-und-kopfrechnen-16-kurztests-paket"
+          "title": "Plus-und-Minus-Check · Förderstunde Mathe Grundschule",
+          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g02-0",
+          "date": "2026-12-07",
+          "eduki_url": "https://eduki.com/de/material/2573038/plus-und-minus-bis-20-klasse-1-2-check-mit-beobachtung-zeigt-die-passende-foerderstunde-gratis"
         },
         {
           "platform": "materialnest",
-          "title": "Wo stehe ich? Mein Zielturm · Kurs setzen",
-          "url": "https://materialnest.de/kurs-setzen/ks00",
-          "date": "2026-12-06",
-          "eduki_url": "https://eduki.com/de/material/2567537/zielvereinbarung-mit-kindern-skala-und-zielturm-kostenloser-einstieg-fuer-lerngespraech-und-foerderung-klasse-3-bis-6"
+          "title": "Stunde 1: Plus und minus verstehen · Förderstunde Mathe Grundschule",
+          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g02-1",
+          "date": "2026-12-07",
+          "eduki_url": "https://eduki.com/de/material/2573040/plus-und-minus-verstehen-klasse-1-2-was-passiert-in-der-geschichte-foerderstunde"
         }
       ]
     },
@@ -146,6 +146,27 @@
       "platform": "youtube",
       "title": "Neue Videos auf YouTube",
       "items": [
+        {
+          "platform": "youtube",
+          "title": "Polnisch: Die Tasche ändert ihr Ende. Krabbe Klara vergleicht #Shorts",
+          "url": "https://www.youtube.com/shorts/h37TbJ5eF4w",
+          "date": "2026-12-07",
+          "image": "https://i1.ytimg.com/vi/h37TbJ5eF4w/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Die Personenprobe anleiten – ich, du, wir | Krabbe Klara · Werkstatt 3",
+          "url": "https://www.youtube.com/watch?v=Pi5cKFeXfVY",
+          "date": "2026-12-06",
+          "image": "https://i1.ytimg.com/vi/Pi5cKFeXfVY/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Verben erkennen mit der Personenprobe – ich, du, wir | Krabbe Klara · Folge 3",
+          "url": "https://www.youtube.com/watch?v=Q3MZSL82S_8",
+          "date": "2026-12-06",
+          "image": "https://i2.ytimg.com/vi/Q3MZSL82S_8/hqdefault.jpg"
+        },
         {
           "platform": "youtube",
           "title": "Gab es den Adventskranz schon im Mittelalter? Mythos-Check mit Kater Pangur | Klasse 3/4",
@@ -208,27 +229,6 @@
           "url": "https://www.youtube.com/shorts/ureoh18e3Mg",
           "date": "2026-11-29",
           "image": "https://i2.ytimg.com/vi/ureoh18e3Mg/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Warum dreht sich das Spinnrad? Die zwölf Raunächte – Wintergeschichte für Klasse 3–6",
-          "url": "https://www.youtube.com/shorts/0sUahjpJn_E",
-          "date": "2026-11-29",
-          "image": "https://i1.ytimg.com/vi/0sUahjpJn_E/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Satzklammer einfach erklärt – trennbare Verben erkennen | Krabbe Klara · Folge 2",
-          "url": "https://www.youtube.com/watch?v=E28SpOFYyFc",
-          "date": "2026-11-29",
-          "image": "https://i2.ytimg.com/vi/E28SpOFYyFc/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Trennbare Verben in der Satzklammer – die Probe mit »will« | Krabbe Klara · Werkstatt 2",
-          "url": "https://www.youtube.com/watch?v=BR0-t5bxTuI",
-          "date": "2026-11-29",
-          "image": "https://i3.ytimg.com/vi/BR0-t5bxTuI/hqdefault.jpg"
         }
       ]
     },
