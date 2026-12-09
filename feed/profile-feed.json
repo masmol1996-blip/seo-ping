@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T16:45:40+00:00",
+  "generated_at": "2026-12-09T18:59:26+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -50,12 +50,67 @@
       "description": "Wissenschaftliche Veröffentlichungen"
     }
   ],
-  "eduki_material_count": 451,
+  "eduki_material_count": 452,
   "sections": [
     {
       "platform": "materialnest",
       "title": "Neu bei Materialnest",
       "items": [
+        {
+          "platform": "materialnest",
+          "title": "Zuschauen ist auch eine Rolle · Klassen-Mobile",
+          "url": "https://materialnest.de/klassen-mobile/k00",
+          "date": "2026-12-09",
+          "eduki_url": "https://eduki.com/de/material/2585209/mobbing-zuschauen-ist-auch-eine-rolle-eine-stunde-gratis-klasse-5-6-2"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Die sechs Rollen beim Mobbing: Was die Klasse bewirkt",
+          "url": "https://materialnest.de/ratgeber/rollen-beim-mobbing",
+          "date": "2026-12-09"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Erklärvideos im Matheunterricht: Video vorab, üben in der Stunde",
+          "url": "https://materialnest.de/ratgeber/erklaervideos-matheunterricht-flipped-classroom",
+          "date": "2026-12-09"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Verben erkennen, Klasse 3/4: die Personenprobe mit ich, du, wir",
+          "url": "https://materialnest.de/ratgeber/verben-erkennen-personenprobe",
+          "date": "2026-12-09"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Trennbare Verben, Klasse 3/4: Trennt es sich oder nicht?",
+          "url": "https://materialnest.de/ratgeber/trennbare-verben-klasse-3-4",
+          "date": "2026-12-09"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Brüche kürzen und erweitern, Klasse 5/6: verstehen statt nur Regel",
+          "url": "https://materialnest.de/ratgeber/brueche-kuerzen-und-erweitern",
+          "date": "2026-12-09"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Bruch als Anteil, Klasse 5/6: typische Fehler und was sie zeigen",
+          "url": "https://materialnest.de/ratgeber/bruch-als-anteil-klasse-5-6",
+          "date": "2026-12-09"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Weihnachten im Mittelalter, Klasse 3/4: Was ist wirklich alt?",
+          "url": "https://materialnest.de/ratgeber/weihnachten-im-mittelalter",
+          "date": "2026-12-09"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Soziogramm kostenlos auswerten: Klassen-Mobile im Browser",
+          "url": "https://materialnest.de/ratgeber/soziogramm-kostenlos-auswerten",
+          "date": "2026-12-09"
+        },
         {
           "platform": "materialnest",
           "title": "Zahlen-bis-20-Check · Förderstunde Mathe Grundschule",
@@ -76,69 +131,6 @@
           "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-2",
           "date": "2026-12-07",
           "eduki_url": "https://eduki.com/de/material/2573022/zaehlen-bis-20-klasse-1-2-vorwaerts-rueckwaerts-in-schritten-foerderstunde"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Stunde 3: Die Zehn zerlegen · Förderstunde Mathe Grundschule",
-          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-3",
-          "date": "2026-12-07",
-          "eduki_url": "https://eduki.com/de/material/2573027/die-10-zerlegen-klasse-1-2-zehnerpartner-finden-und-merken-foerderstunde"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Stunde 4: Zehn und noch … · Förderstunde Mathe Grundschule",
-          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-4",
-          "date": "2026-12-07",
-          "eduki_url": "https://eduki.com/de/material/2573029/zehner-und-einer-bis-20-klasse-1-2-die-zahlen-von-11-bis-20-foerderstunde"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Stunde 5: Zahlen am Zahlenstrahl · Förderstunde Mathe Grundschule",
-          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-5",
-          "date": "2026-12-07",
-          "eduki_url": "https://eduki.com/de/material/2573030/zahlenstrahl-bis-20-klasse-1-2-nachbarzahlen-finden-zwischen-10-und-20-foerderstunde"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Stunde 6: Mehr, weniger, gleich · Förderstunde Mathe Grundschule",
-          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-6",
-          "date": "2026-12-07",
-          "eduki_url": "https://eduki.com/de/material/2573033/groesser-kleiner-gleich-klasse-1-2-paare-bilden-und-das-zeichen-lesen-foerderstunde"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Stunde 7: Doppelt und halb · Förderstunde Mathe Grundschule",
-          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-7",
-          "date": "2026-12-07",
-          "eduki_url": "https://eduki.com/de/material/2573036/verdoppeln-und-halbieren-bis-20-klasse-1-2-foerderstunde-mit-material"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Paket Zahlen bis 20 · Förderstunde Mathe Grundschule",
-          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-p",
-          "date": "2026-12-07",
-          "eduki_url": "https://eduki.com/de/material/2573420/zahlen-bis-20-klasse-1-2-check-7-foerderstunden-mit-loesungen-paket"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Plus-und-Minus-Check · Förderstunde Mathe Grundschule",
-          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g02-0",
-          "date": "2026-12-07",
-          "eduki_url": "https://eduki.com/de/material/2573038/plus-und-minus-bis-20-klasse-1-2-check-mit-beobachtung-zeigt-die-passende-foerderstunde-gratis"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Stunde 1: Plus und minus verstehen · Förderstunde Mathe Grundschule",
-          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g02-1",
-          "date": "2026-12-07",
-          "eduki_url": "https://eduki.com/de/material/2573040/plus-und-minus-verstehen-klasse-1-2-was-passiert-in-der-geschichte-foerderstunde"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Stunde 2: Kleine Aufgabe hilft großer · Förderstunde Mathe Grundschule",
-          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g02-2",
-          "date": "2026-12-07",
-          "eduki_url": "https://eduki.com/de/material/2573041/analogieaufgaben-bis-20-klasse-1-2-die-10-bleibt-unten-wird-gerechnet-foerderstunde"
         }
       ]
     },
@@ -148,7 +140,28 @@
       "items": [
         {
           "platform": "youtube",
-          "title": "Soziogramm auswerten im Browser: Klassen-Mobile Schritt für Schritt (für Lehrkräfte)",
+          "title": "Finde den Fehler: 7/8 = 9/10? | Brüche vergleichen #Shorts",
+          "url": "https://www.youtube.com/shorts/T6MDZjZT9L8",
+          "date": "2026-12-09",
+          "image": "https://i1.ytimg.com/vi/T6MDZjZT9L8/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Brüche vergleichen einfach erklärt | Mathe Klasse 5/6 | Förderstunde Mathe",
+          "url": "https://www.youtube.com/watch?v=jmYixJBWZ3s",
+          "date": "2026-12-09",
+          "image": "https://i3.ytimg.com/vi/jmYixJBWZ3s/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Finde den Fehler: 2/6 gekürzt = 1/6? | Brüche kürzen #Shorts",
+          "url": "https://www.youtube.com/shorts/sxoskNcHToo",
+          "date": "2026-12-08",
+          "image": "https://i4.ytimg.com/vi/sxoskNcHToo/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Soziogramm erstellen und auswerten: kostenlos im Browser | Klassen-Mobile",
           "url": "https://www.youtube.com/watch?v=dTW6HQZ8Isg",
           "date": "2026-12-08",
           "image": "https://i1.ytimg.com/vi/dTW6HQZ8Isg/hqdefault.jpg"
@@ -208,27 +221,6 @@
           "url": "https://www.youtube.com/watch?v=jriAaPzSivc",
           "date": "2026-12-08",
           "image": "https://i3.ytimg.com/vi/jriAaPzSivc/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Finde den Fehler: 7 Stücke, 2 gegessen: 2/7 übrig? | Bruch als Anteil #Shorts",
-          "url": "https://www.youtube.com/shorts/MxVWfRbGdQs",
-          "date": "2026-12-07",
-          "image": "https://i2.ytimg.com/vi/MxVWfRbGdQs/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Bruch als Anteil einfach erklärt | Brüche Klasse 5/6 | Förderstunde Mathe",
-          "url": "https://www.youtube.com/watch?v=MGUIWpN7vgI",
-          "date": "2026-12-07",
-          "image": "https://i2.ytimg.com/vi/MGUIWpN7vgI/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Polnisch: Die Tasche ändert ihr Ende. Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/h37TbJ5eF4w",
-          "date": "2026-12-07",
-          "image": "https://i1.ytimg.com/vi/h37TbJ5eF4w/hqdefault.jpg"
         }
       ]
     },
