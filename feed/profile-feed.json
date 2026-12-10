@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T18:59:26+00:00",
+  "generated_at": "2026-12-10T20:55:09+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -65,26 +65,8 @@
         },
         {
           "platform": "materialnest",
-          "title": "Die sechs Rollen beim Mobbing: Was die Klasse bewirkt",
-          "url": "https://materialnest.de/ratgeber/rollen-beim-mobbing",
-          "date": "2026-12-09"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Erklärvideos im Matheunterricht: Video vorab, üben in der Stunde",
-          "url": "https://materialnest.de/ratgeber/erklaervideos-matheunterricht-flipped-classroom",
-          "date": "2026-12-09"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Verben erkennen, Klasse 3/4: die Personenprobe mit ich, du, wir",
-          "url": "https://materialnest.de/ratgeber/verben-erkennen-personenprobe",
-          "date": "2026-12-09"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Trennbare Verben, Klasse 3/4: Trennt es sich oder nicht?",
-          "url": "https://materialnest.de/ratgeber/trennbare-verben-klasse-3-4",
+          "title": "Bruch als Anteil, Klasse 5/6: typische Fehler und was sie zeigen",
+          "url": "https://materialnest.de/ratgeber/bruch-als-anteil-klasse-5-6",
           "date": "2026-12-09"
         },
         {
@@ -95,20 +77,38 @@
         },
         {
           "platform": "materialnest",
-          "title": "Bruch als Anteil, Klasse 5/6: typische Fehler und was sie zeigen",
-          "url": "https://materialnest.de/ratgeber/bruch-als-anteil-klasse-5-6",
+          "title": "Erklärvideos im Matheunterricht: Video vorab, üben in der Stunde",
+          "url": "https://materialnest.de/ratgeber/erklaervideos-matheunterricht-flipped-classroom",
           "date": "2026-12-09"
         },
         {
           "platform": "materialnest",
-          "title": "Weihnachten im Mittelalter, Klasse 3/4: Was ist wirklich alt?",
-          "url": "https://materialnest.de/ratgeber/weihnachten-im-mittelalter",
+          "title": "Die sechs Rollen beim Mobbing: Was die Klasse bewirkt",
+          "url": "https://materialnest.de/ratgeber/rollen-beim-mobbing",
           "date": "2026-12-09"
         },
         {
           "platform": "materialnest",
           "title": "Soziogramm kostenlos auswerten: Klassen-Mobile im Browser",
           "url": "https://materialnest.de/ratgeber/soziogramm-kostenlos-auswerten",
+          "date": "2026-12-09"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Trennbare Verben, Klasse 3/4: Trennt es sich oder nicht?",
+          "url": "https://materialnest.de/ratgeber/trennbare-verben-klasse-3-4",
+          "date": "2026-12-09"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Verben erkennen, Klasse 3/4: die Personenprobe mit ich, du, wir",
+          "url": "https://materialnest.de/ratgeber/verben-erkennen-personenprobe",
+          "date": "2026-12-09"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Weihnachten im Mittelalter, Klasse 3/4: Was ist wirklich alt?",
+          "url": "https://materialnest.de/ratgeber/weihnachten-im-mittelalter",
           "date": "2026-12-09"
         },
         {
@@ -138,6 +138,27 @@
       "platform": "youtube",
       "title": "Neue Videos auf YouTube",
       "items": [
+        {
+          "platform": "youtube",
+          "title": "Finde den Fehler: 3/100 = 0,3? | Brüche und Dezimalzahlen #Shorts",
+          "url": "https://www.youtube.com/shorts/jUeFIcLEp54",
+          "date": "2026-12-10",
+          "image": "https://i3.ytimg.com/vi/jUeFIcLEp54/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Brüche und Dezimalzahlen einfach erklärt | Mathe Klasse 5/6 | Förderstunde Mathe",
+          "url": "https://www.youtube.com/watch?v=AcEor-DNTzE",
+          "date": "2026-12-10",
+          "image": "https://i2.ytimg.com/vi/AcEor-DNTzE/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Englisch zählt anders. Krabbe Klara vergleicht #Shorts",
+          "url": "https://www.youtube.com/shorts/CbjDenJzFns",
+          "date": "2026-12-10",
+          "image": "https://i4.ytimg.com/vi/CbjDenJzFns/hqdefault.jpg"
+        },
         {
           "platform": "youtube",
           "title": "Finde den Fehler: 7/8 = 9/10? | Brüche vergleichen #Shorts",
@@ -200,27 +221,6 @@
           "url": "https://www.youtube.com/watch?v=DSZ5vrrbg9s",
           "date": "2026-12-08",
           "image": "https://i1.ytimg.com/vi/DSZ5vrrbg9s/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Klassen-Mobile Hilfe 5/7: Sitzordnung aus den Sitzwünschen",
-          "url": "https://www.youtube.com/watch?v=r04RZizjR_M",
-          "date": "2026-12-08",
-          "image": "https://i3.ytimg.com/vi/r04RZizjR_M/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Brüche kürzen und erweitern einfach erklärt | Mathe Klasse 5/6 | Förderstunde Mathe",
-          "url": "https://www.youtube.com/watch?v=nv917eC-e2k",
-          "date": "2026-12-08",
-          "image": "https://i3.ytimg.com/vi/nv917eC-e2k/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Klassen-Mobile Hilfe 6/7: Herbst und Frühjahr vergleichen, Karten wählen",
-          "url": "https://www.youtube.com/watch?v=jriAaPzSivc",
-          "date": "2026-12-08",
-          "image": "https://i3.ytimg.com/vi/jriAaPzSivc/hqdefault.jpg"
         }
       ]
     },
