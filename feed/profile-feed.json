@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T20:55:09+00:00",
+  "generated_at": "2026-12-11T21:59:44+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -140,6 +140,27 @@
       "items": [
         {
           "platform": "youtube",
+          "title": "Finde den Fehler: 1/9 + 7/9 = 8/18? | Brüche addieren #Shorts",
+          "url": "https://www.youtube.com/shorts/1ApWkVNofKY",
+          "date": "2026-12-11",
+          "image": "https://i2.ytimg.com/vi/1ApWkVNofKY/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Brüche addieren und subtrahieren einfach erklärt | Mathe Klasse 5/6 | Förderstunde Mathe",
+          "url": "https://www.youtube.com/watch?v=l1y4tQg8u_I",
+          "date": "2026-12-11",
+          "image": "https://i1.ytimg.com/vi/l1y4tQg8u_I/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Was sehen die Kinder in Ihrer Klasse, was Sie von vorn nicht sehen?",
+          "url": "https://www.youtube.com/shorts/F9AHT9KRe6Q",
+          "date": "2026-12-11",
+          "image": "https://i3.ytimg.com/vi/F9AHT9KRe6Q/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
           "title": "Finde den Fehler: 3/100 = 0,3? | Brüche und Dezimalzahlen #Shorts",
           "url": "https://www.youtube.com/shorts/jUeFIcLEp54",
           "date": "2026-12-10",
@@ -200,27 +221,6 @@
           "url": "https://www.youtube.com/watch?v=D7xexqgK-BI",
           "date": "2026-12-08",
           "image": "https://i1.ytimg.com/vi/D7xexqgK-BI/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Klassen-Mobile Hilfe 3/7: Auswertung lesen – Kennzahlen und Einbindungs-Check",
-          "url": "https://www.youtube.com/watch?v=F6IlWB6V8WI",
-          "date": "2026-12-08",
-          "image": "https://i3.ytimg.com/vi/F6IlWB6V8WI/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Klassen-Mobile Hilfe 4/7: Das Soziogramm lesen",
-          "url": "https://www.youtube.com/watch?v=A-X5nPKk6ZQ",
-          "date": "2026-12-08",
-          "image": "https://i2.ytimg.com/vi/A-X5nPKk6ZQ/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Klassen-Mobile Hilfe 7/7: Wahlkabine – Sitzwünsche am Gerät antippen",
-          "url": "https://www.youtube.com/watch?v=DSZ5vrrbg9s",
-          "date": "2026-12-08",
-          "image": "https://i1.ytimg.com/vi/DSZ5vrrbg9s/hqdefault.jpg"
         }
       ]
     },
