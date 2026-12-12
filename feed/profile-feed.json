@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T21:59:44+00:00",
+  "generated_at": "2026-12-12T20:46:47+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -50,12 +50,54 @@
       "description": "Wissenschaftliche Veröffentlichungen"
     }
   ],
-  "eduki_material_count": 452,
+  "eduki_material_count": 457,
   "sections": [
     {
       "platform": "materialnest",
       "title": "Neu bei Materialnest",
       "items": [
+        {
+          "platform": "materialnest",
+          "title": "Rechnen an der Dartscheibe · Darts-Werkstatt",
+          "url": "https://materialnest.de/darts/dw1",
+          "date": "2026-12-12",
+          "eduki_url": "https://eduki.com/de/material/2596442/kopfrechnen-klasse-3-4-an-der-dartscheibe-verdoppeln-verdreifachen-und-spiel-301-1"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Winkel, Mittelwert, Zufall · Darts-Werkstatt",
+          "url": "https://materialnest.de/darts/dw2",
+          "date": "2026-12-12",
+          "eduki_url": "https://eduki.com/de/material/2596453/winkel-messen-und-mittelwert-klasse-6-7-zufall-und-wahrscheinlichkeit-an-der-dartscheibe-1"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Darts verstehen und erzählen · Darts-Werkstatt",
+          "url": "https://materialnest.de/darts/dw3",
+          "date": "2026-12-12",
+          "eduki_url": "https://eduki.com/de/material/2596458/sachtext-und-reportage-klasse-5-6-mit-daz-hilfen-darts-fachwoerter-anglizismen-zahlwoerter-1"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Zielwurf-Stationen · Darts-Werkstatt",
+          "url": "https://materialnest.de/darts/dw4",
+          "date": "2026-12-12",
+          "eduki_url": "https://eduki.com/de/material/2596470/zielwerfen-im-sport-klasse-3-4-6-stationen-an-der-darts-bodenscheibe-ohne-pfeile"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Darts im Unterricht · Darts-Werkstatt",
+          "url": "https://materialnest.de/darts/dwp",
+          "date": "2026-12-12",
+          "eduki_url": "https://eduki.com/de/material/2596491/darts-im-unterricht-klasse-3-7-mathe-deutsch-mit-daz-und-sport-4-hefte-darts-werkstatt"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Kopfrechnen mit Darts in Klasse 3/4: Spiel 301 im Matheunterricht",
+          "url": "https://materialnest.de/ratgeber/kopfrechnen-darts-spiel-301-klasse-3-4",
+          "date": "2026-12-12",
+          "eduki_url": "https://eduki.com/de/material/2596442/kopfrechnen-klasse-3-4-an-der-dartscheibe-verdoppeln-verdreifachen-und-spiel-301-1"
+        },
         {
           "platform": "materialnest",
           "title": "Zuschauen ist auch eine Rolle · Klassen-Mobile",
@@ -92,45 +134,6 @@
           "title": "Soziogramm kostenlos auswerten: Klassen-Mobile im Browser",
           "url": "https://materialnest.de/ratgeber/soziogramm-kostenlos-auswerten",
           "date": "2026-12-09"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Trennbare Verben, Klasse 3/4: Trennt es sich oder nicht?",
-          "url": "https://materialnest.de/ratgeber/trennbare-verben-klasse-3-4",
-          "date": "2026-12-09"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Verben erkennen, Klasse 3/4: die Personenprobe mit ich, du, wir",
-          "url": "https://materialnest.de/ratgeber/verben-erkennen-personenprobe",
-          "date": "2026-12-09"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Weihnachten im Mittelalter, Klasse 3/4: Was ist wirklich alt?",
-          "url": "https://materialnest.de/ratgeber/weihnachten-im-mittelalter",
-          "date": "2026-12-09"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Zahlen-bis-20-Check · Förderstunde Mathe Grundschule",
-          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-0",
-          "date": "2026-12-07",
-          "eduki_url": "https://eduki.com/de/material/2572941/zahlen-bis-20-klasse-1-2-check-mit-beobachtung-zeigt-die-passende-foerderstunde-gratis"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Stunde 1: Wie viele? Sehen statt zählen · Förderstunde Mathe Grundschule",
-          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-1",
-          "date": "2026-12-07",
-          "eduki_url": "https://eduki.com/de/material/2573015/mengen-erfassen-bis-20-klasse-1-2-die-fuenf-und-die-zehn-auf-einen-blick-foerderstunde"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Stunde 2: Zählen mit System · Förderstunde Mathe Grundschule",
-          "url": "https://materialnest.de/foerderstunde-mathe-grundschule/g01-2",
-          "date": "2026-12-07",
-          "eduki_url": "https://eduki.com/de/material/2573022/zaehlen-bis-20-klasse-1-2-vorwaerts-rueckwaerts-in-schritten-foerderstunde"
         }
       ]
     },
@@ -138,6 +141,48 @@
       "platform": "youtube",
       "title": "Neue Videos auf YouTube",
       "items": [
+        {
+          "platform": "youtube",
+          "title": "Zielwerfen im Sport Klasse 3/4: Darts ohne Pfeile an der Bodenscheibe",
+          "url": "https://www.youtube.com/shorts/i-W7Z-qPp-Q",
+          "date": "2026-12-12",
+          "image": "https://i2.ytimg.com/vi/i-W7Z-qPp-Q/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Finde den Fehler: 2 · 3/7 = 6/14? | Brüche multiplizieren #Shorts",
+          "url": "https://www.youtube.com/shorts/__hg7lGxg7I",
+          "date": "2026-12-12",
+          "image": "https://i4.ytimg.com/vi/__hg7lGxg7I/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Anglizismen Klasse 5/6 mit DaZ: Wie sagt man Double, Treble und Bull’s Eye auf Deutsch?",
+          "url": "https://www.youtube.com/shorts/zs7ik12if1s",
+          "date": "2026-12-12",
+          "image": "https://i3.ytimg.com/vi/zs7ik12if1s/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Brüche multiplizieren und dividieren einfach erklärt | Mathe Klasse 5/6 | Förderstunde Mathe",
+          "url": "https://www.youtube.com/watch?v=UPS_UQc3N68",
+          "date": "2026-12-12",
+          "image": "https://i2.ytimg.com/vi/UPS_UQc3N68/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Wahrscheinlichkeit Klasse 6/7: Welches Dartfeld triffst du zufällig öfter?",
+          "url": "https://www.youtube.com/shorts/-qu-jCfw7lg",
+          "date": "2026-12-12",
+          "image": "https://i2.ytimg.com/vi/-qu-jCfw7lg/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Kopfrechnen Klasse 3/4 an der Dartscheibe: 301 minus 60, 57 und 45?",
+          "url": "https://www.youtube.com/shorts/3-FsX268d20",
+          "date": "2026-12-12",
+          "image": "https://i4.ytimg.com/vi/3-FsX268d20/hqdefault.jpg"
+        },
         {
           "platform": "youtube",
           "title": "Finde den Fehler: 1/9 + 7/9 = 8/18? | Brüche addieren #Shorts",
@@ -179,48 +224,6 @@
           "url": "https://www.youtube.com/shorts/CbjDenJzFns",
           "date": "2026-12-10",
           "image": "https://i4.ytimg.com/vi/CbjDenJzFns/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Finde den Fehler: 7/8 = 9/10? | Brüche vergleichen #Shorts",
-          "url": "https://www.youtube.com/shorts/T6MDZjZT9L8",
-          "date": "2026-12-09",
-          "image": "https://i1.ytimg.com/vi/T6MDZjZT9L8/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Brüche vergleichen einfach erklärt | Mathe Klasse 5/6 | Förderstunde Mathe",
-          "url": "https://www.youtube.com/watch?v=jmYixJBWZ3s",
-          "date": "2026-12-09",
-          "image": "https://i3.ytimg.com/vi/jmYixJBWZ3s/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Finde den Fehler: 2/6 gekürzt = 1/6? | Brüche kürzen #Shorts",
-          "url": "https://www.youtube.com/shorts/sxoskNcHToo",
-          "date": "2026-12-08",
-          "image": "https://i4.ytimg.com/vi/sxoskNcHToo/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Soziogramm erstellen und auswerten: kostenlos im Browser | Klassen-Mobile",
-          "url": "https://www.youtube.com/watch?v=dTW6HQZ8Isg",
-          "date": "2026-12-08",
-          "image": "https://i1.ytimg.com/vi/dTW6HQZ8Isg/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Klassen-Mobile Hilfe 2/7: Prognose notieren und Wahlen eingeben",
-          "url": "https://www.youtube.com/watch?v=CSu_t1Ijz_w",
-          "date": "2026-12-08",
-          "image": "https://i4.ytimg.com/vi/CSu_t1Ijz_w/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Klassen-Mobile Hilfe 1/7: Start und Klasse anlegen",
-          "url": "https://www.youtube.com/watch?v=D7xexqgK-BI",
-          "date": "2026-12-08",
-          "image": "https://i1.ytimg.com/vi/D7xexqgK-BI/hqdefault.jpg"
         }
       ]
     },
