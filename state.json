@@ -331,62 +331,62 @@
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2431218/ferien-wohin-der-erste-schultag-ohne-vergleichen-schreibanlaesse-fuer-alle-klasse-3-4": {
-   "checked_at": "2026-11-27T21:32:13+00:00",
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2431233/ferien-wohin-der-erste-schultag-ohne-vergleichen-schreibanlaesse-fuer-alle-klasse-5-6": {
-   "checked_at": "2026-11-27T21:32:13+00:00",
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2431244/nebenan-lehrkraftband-ungleichheit-sehen-schule-fair-gestalten-klasse-3-6": {
-   "checked_at": "2026-11-27T21:32:13+00:00",
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2431265/nebenan-48-perspektiv-karten-figuren-ereignisse-fragen-und-vier-spiele-klasse-3-6": {
-   "checked_at": "2026-11-28T14:15:24+00:00",
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2431355/winterabenteuer-klasse-3-4-4-einheiten-erlebnispaedagogik-fuer-advent-und-winter": {
-   "checked_at": "2026-11-28T14:15:24+00:00",
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2431373/winterabenteuer-klasse-5-6-4-einheiten-erlebnispaedagogik-fuer-advent-und-winter": {
-   "checked_at": "2026-11-28T14:15:24+00:00",
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2432784/brueche-check-klasse-6-kurzdiagnose-mit-auswertungsraster-wo-fange-ich-mit-der-foerderung-an": {
-   "checked_at": "2026-11-28T14:15:24+00:00",
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2432811/bruch-als-anteil-foerderstunde-mathe-klasse-5-6-teil-ganzes-anteil": {
-   "checked_at": "2026-11-28T14:15:24+00:00",
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2432818/brueche-kuerzen-und-erweitern-foerderstunde-mathe-klasse-6-gleichwertige-brueche-verstehen": {
-   "checked_at": "2026-11-28T14:15:24+00:00",
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2432829/nebenan-gesamtpaket-perspektivwechsel-und-soziale-vielfalt-fuer-ein-ganzes-schuljahr-klasse-3-4": {
-   "checked_at": "2026-11-28T14:15:24+00:00",
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2432832/brueche-vergleichen-und-ordnen-foerderstunde-mathe-klasse-6-mit-streifen-und-zahlenstrahl": {
-   "checked_at": "2026-11-28T14:15:24+00:00",
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2432842/brueche-und-dezimalzahlen-foerderstunde-mathe-klasse-6-das-komma-verstehen": {
-   "checked_at": "2026-11-28T14:15:24+00:00",
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
@@ -2405,6 +2405,56 @@
    "status": 200,
    "verdict": "ok"
   },
+  "https://eduki.com/de/material/2628412/licht-und-schatten-mondphasen-und-jahreszeiten-klasse-5-7-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2631768/keimung-klasse-5-6-arbeitsheft-mit-kresse-versuch-braucht-kresse-erde-und-licht-zum-keimen": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2631783/keimung-beobachten-klasse-5-6-kostenlos-keimtagebuch-eine-erbse-im-glas-zehn-tage-messen-und-zeichnen": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2631791/pflanzenwachstum-klasse-5-6-arbeitsheft-mit-van-helmonts-weidenversuch-woher-nimmt-der-baum-sein-holz": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2631804/ueberwinterung-und-winterschlaf-klasse-5-6-arbeitsheft-mit-laubnest-versuch-friert-der-igel-im-winter": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2631812/angepasstheit-klasse-5-6-arbeitsheft-mit-schnabel-versuch-hat-sich-die-giraffe-den-langen-hals-gewuenscht": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2631815/nahrungsnetz-klasse-5-6-arbeitsheft-mit-wollnetz-und-datenprobe-was-passiert-wenn-der-fuchs-verschwindet": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2631819/pflanzen-und-tiere-klasse-5-6-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2633038/wirbeltiere-klasse-5-6-arbeitsheft-mit-merkmalskarten-und-bestimmungsschluessel-ist-der-wal-ein-fisch-1": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2633067/keimung-wirbeltiere-ueberwintern-und-nahrungsnetz-klasse-5-6-6-arbeitshefte-zu-pflanzen-und-tieren-gegenprobe": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
   "https://www.facebook.com/materialnest.martin": {
    "checked_at": "2026-12-03T12:23:39+00:00",
    "status": null,
@@ -2445,8 +2495,18 @@
    "status": 200,
    "verdict": "ok"
   },
+  "https://www.youtube.com/shorts/21y_jNSwAmY": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
   "https://www.youtube.com/shorts/4bQy905k7bA": {
    "checked_at": "2026-12-16T01:14:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/shorts/4ceESuNR4Qw": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
@@ -2455,8 +2515,8 @@
    "status": 200,
    "verdict": "ok"
   },
-  "https://www.youtube.com/shorts/jI2FrneiRNw": {
-   "checked_at": "2026-12-14T22:44:08+00:00",
+  "https://www.youtube.com/shorts/CPFiAy7CozA": {
+   "checked_at": "2026-12-17T11:42:52+00:00",
    "status": 200,
    "verdict": "ok"
   },
@@ -2487,16 +2547,6 @@
   },
   "https://www.youtube.com/watch?v=VFmHNREO2DQ": {
    "checked_at": "2026-12-16T01:14:31+00:00",
-   "status": 200,
-   "verdict": "ok"
-  },
-  "https://www.youtube.com/watch?v=YDYjYAv6BXI": {
-   "checked_at": "2026-12-14T22:44:08+00:00",
-   "status": 200,
-   "verdict": "ok"
-  },
-  "https://www.youtube.com/watch?v=e43axyJii7g": {
-   "checked_at": "2026-12-14T22:44:08+00:00",
    "status": 200,
    "verdict": "ok"
   },
@@ -4907,6 +4957,56 @@
     "platform": "eduki",
     "title": "Gegenprobe · Materialnest",
     "url": "https://eduki.com/de/material/2627797/verdauung-atmung-blutkreislauf-und-muskeln-klasse-5-6-4-arbeitshefte-zum-koerper-gegenprobe"
+   },
+   {
+    "platform": "eduki",
+    "title": "Gegenprobe · Materialnest",
+    "url": "https://eduki.com/de/material/2628412/licht-und-schatten-mondphasen-und-jahreszeiten-klasse-5-7-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle"
+   },
+   {
+    "platform": "eduki",
+    "title": "Gegenprobe · Materialnest",
+    "url": "https://eduki.com/de/material/2631768/keimung-klasse-5-6-arbeitsheft-mit-kresse-versuch-braucht-kresse-erde-und-licht-zum-keimen"
+   },
+   {
+    "platform": "eduki",
+    "title": "Gegenprobe · Materialnest",
+    "url": "https://eduki.com/de/material/2631783/keimung-beobachten-klasse-5-6-kostenlos-keimtagebuch-eine-erbse-im-glas-zehn-tage-messen-und-zeichnen"
+   },
+   {
+    "platform": "eduki",
+    "title": "Gegenprobe · Materialnest",
+    "url": "https://eduki.com/de/material/2631791/pflanzenwachstum-klasse-5-6-arbeitsheft-mit-van-helmonts-weidenversuch-woher-nimmt-der-baum-sein-holz"
+   },
+   {
+    "platform": "eduki",
+    "title": "Gegenprobe · Materialnest",
+    "url": "https://eduki.com/de/material/2631804/ueberwinterung-und-winterschlaf-klasse-5-6-arbeitsheft-mit-laubnest-versuch-friert-der-igel-im-winter"
+   },
+   {
+    "platform": "eduki",
+    "title": "Gegenprobe · Materialnest",
+    "url": "https://eduki.com/de/material/2631812/angepasstheit-klasse-5-6-arbeitsheft-mit-schnabel-versuch-hat-sich-die-giraffe-den-langen-hals-gewuenscht"
+   },
+   {
+    "platform": "eduki",
+    "title": "Gegenprobe · Materialnest",
+    "url": "https://eduki.com/de/material/2631815/nahrungsnetz-klasse-5-6-arbeitsheft-mit-wollnetz-und-datenprobe-was-passiert-wenn-der-fuchs-verschwindet"
+   },
+   {
+    "platform": "eduki",
+    "title": "Gegenprobe · Materialnest",
+    "url": "https://eduki.com/de/material/2631819/pflanzen-und-tiere-klasse-5-6-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle"
+   },
+   {
+    "platform": "eduki",
+    "title": "Gegenprobe · Materialnest",
+    "url": "https://eduki.com/de/material/2633038/wirbeltiere-klasse-5-6-arbeitsheft-mit-merkmalskarten-und-bestimmungsschluessel-ist-der-wal-ein-fisch-1"
+   },
+   {
+    "platform": "eduki",
+    "title": "Gegenprobe · Materialnest",
+    "url": "https://eduki.com/de/material/2633067/keimung-wirbeltiere-ueberwintern-und-nahrungsnetz-klasse-5-6-6-arbeitshefte-zu-pflanzen-und-tieren-gegenprobe"
    }
   ],
   "manual": [
@@ -4930,32 +5030,74 @@
   ],
   "materialnest": [
    {
-    "date": "2026-12-16",
-    "eduki_url": "https://eduki.com/de/material/2626275/satzbau-mit-wortkarten-klasse-2-saetze-bilden-verben-finden-satzanfang-und-punkt-satzkiste-mit-32-legekarten-und-10-kurzeinheiten-klasse-1-2",
+    "date": "2026-12-17",
+    "eduki_url": "https://eduki.com/de/material/2628412/licht-und-schatten-mondphasen-und-jahreszeiten-klasse-5-7-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle",
     "platform": "materialnest",
-    "title": "Satzkiste: Sätze legen · Satzklammer",
-    "url": "https://materialnest.de/satzklammer/skk12"
+    "title": "Lehrkraft-Band Licht und Himmel · Gegenprobe",
+    "url": "https://materialnest.de/gegenprobe/gpb21"
    },
    {
-    "date": "2026-12-16",
-    "eduki_url": "https://eduki.com/de/material/2626232/saetze-bilden-und-verben-finden-klasse-2-arbeitsheft-satzbau-mit-wortkarten-satzanfang-gross-punkt-satz-check-klasse-1-2",
+    "date": "2026-12-17",
+    "eduki_url": "https://eduki.com/de/material/2631783/keimung-beobachten-klasse-5-6-kostenlos-keimtagebuch-eine-erbse-im-glas-zehn-tage-messen-und-zeichnen",
     "platform": "materialnest",
-    "title": "Sätze legen mit Klara · Satzklammer",
-    "url": "https://materialnest.de/satzklammer/skkh12"
+    "title": "Keimtagebuch: Was kommt zuerst aus der Erbse? · Gegenprobe",
+    "url": "https://materialnest.de/gegenprobe/gpg-keimtagebuch"
    },
    {
-    "date": "2026-12-16",
-    "eduki_url": "https://eduki.com/de/material/2626322/saetze-bilden-klasse-2-paket-satzkiste-und-arbeitsheft-wortkarten-10-kurzeinheiten-verben-finden-satzanfang-und-punkt-klasse-1-2",
+    "date": "2026-12-17",
+    "eduki_url": "https://eduki.com/de/material/2631768/keimung-klasse-5-6-arbeitsheft-mit-kresse-versuch-braucht-kresse-erde-und-licht-zum-keimen",
     "platform": "materialnest",
-    "title": "Paket Klasse 1/2: Sätze legen · Satzklammer",
-    "url": "https://materialnest.de/satzklammer/skkp12"
+    "title": "Braucht Kresse Erde und Licht zum Keimen? · Gegenprobe",
+    "url": "https://materialnest.de/gegenprobe/gp18"
    },
    {
-    "date": "2026-12-16",
-    "eduki_url": "https://eduki.com/de/material/2552309/versuchsprotokoll-klasse-5-7-kostenlos-forscher-protokoll-eine-sache-aendern-als-kopiervorlage",
+    "date": "2026-12-17",
+    "eduki_url": "https://eduki.com/de/material/2631791/pflanzenwachstum-klasse-5-6-arbeitsheft-mit-van-helmonts-weidenversuch-woher-nimmt-der-baum-sein-holz",
     "platform": "materialnest",
-    "title": "Forscher-Protokoll: Eine Sache ändern · Gegenprobe",
-    "url": "https://materialnest.de/gegenprobe/gpg-forscher"
+    "title": "Woher nimmt der Baum sein Holz? · Gegenprobe",
+    "url": "https://materialnest.de/gegenprobe/gp19"
+   },
+   {
+    "date": "2026-12-17",
+    "eduki_url": "https://eduki.com/de/material/2633038/wirbeltiere-klasse-5-6-arbeitsheft-mit-merkmalskarten-und-bestimmungsschluessel-ist-der-wal-ein-fisch-1",
+    "platform": "materialnest",
+    "title": "Ist der Wal ein Fisch? · Gegenprobe",
+    "url": "https://materialnest.de/gegenprobe/gp20"
+   },
+   {
+    "date": "2026-12-17",
+    "eduki_url": "https://eduki.com/de/material/2631804/ueberwinterung-und-winterschlaf-klasse-5-6-arbeitsheft-mit-laubnest-versuch-friert-der-igel-im-winter",
+    "platform": "materialnest",
+    "title": "Friert der Igel im Winter? · Gegenprobe",
+    "url": "https://materialnest.de/gegenprobe/gp21"
+   },
+   {
+    "date": "2026-12-17",
+    "eduki_url": "https://eduki.com/de/material/2631812/angepasstheit-klasse-5-6-arbeitsheft-mit-schnabel-versuch-hat-sich-die-giraffe-den-langen-hals-gewuenscht",
+    "platform": "materialnest",
+    "title": "Hat sich die Giraffe den langen Hals gewünscht? · Gegenprobe",
+    "url": "https://materialnest.de/gegenprobe/gp22"
+   },
+   {
+    "date": "2026-12-17",
+    "eduki_url": "https://eduki.com/de/material/2631815/nahrungsnetz-klasse-5-6-arbeitsheft-mit-wollnetz-und-datenprobe-was-passiert-wenn-der-fuchs-verschwindet",
+    "platform": "materialnest",
+    "title": "Was passiert, wenn der Fuchs verschwindet? · Gegenprobe",
+    "url": "https://materialnest.de/gegenprobe/gp23"
+   },
+   {
+    "date": "2026-12-17",
+    "eduki_url": "https://eduki.com/de/material/2631819/pflanzen-und-tiere-klasse-5-6-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle",
+    "platform": "materialnest",
+    "title": "Lehrkraft-Band Pflanzen und Tiere · Gegenprobe",
+    "url": "https://materialnest.de/gegenprobe/gpb25"
+   },
+   {
+    "date": "2026-12-17",
+    "eduki_url": "https://eduki.com/de/material/2633067/keimung-wirbeltiere-ueberwintern-und-nahrungsnetz-klasse-5-6-6-arbeitshefte-zu-pflanzen-und-tieren-gegenprobe",
+    "platform": "materialnest",
+    "title": "Paket Pflanzen und Tiere: Keimen, Wachsen, Wirbeltiere, Überwintern, Angepasstheit und Nahrungsnetz · Gegenprobe",
+    "url": "https://materialnest.de/gegenprobe/gpp-pflanzen"
    },
    {
     "date": "2026-12-16",
@@ -4970,52 +5112,31 @@
     "platform": "materialnest",
     "title": "Wohin verschwindet die Pfütze? · Gegenprobe",
     "url": "https://materialnest.de/gegenprobe/gp08"
-   },
-   {
-    "date": "2026-12-16",
-    "eduki_url": "https://eduki.com/de/material/2552275/waermedaemmung-klasse-5-6-arbeitsheft-mit-versuch-eis-im-schal-warum-die-jacke-warm-haelt",
-    "platform": "materialnest",
-    "title": "Wärmt die Jacke? · Gegenprobe",
-    "url": "https://materialnest.de/gegenprobe/gp09"
-   },
-   {
-    "date": "2026-12-16",
-    "eduki_url": "https://eduki.com/de/material/2552286/loesen-und-trennen-klasse-5-6-chemie-arbeitsheft-mit-versuch-kuechenwaage-wo-der-zucker-bleibt",
-    "platform": "materialnest",
-    "title": "Wo ist der Zucker hin? · Gegenprobe",
-    "url": "https://materialnest.de/gegenprobe/gp10"
-   },
-   {
-    "date": "2026-12-16",
-    "eduki_url": "https://eduki.com/de/material/2552296/waerme-und-stoffe-klasse-5-6-lehrkraft-band-mit-reihenplan-diagnosekarten-und-lernzielkontrolle",
-    "platform": "materialnest",
-    "title": "Lehrkraft-Band Stoffe und Wärme · Gegenprobe",
-    "url": "https://materialnest.de/gegenprobe/gpb22"
-   },
-   {
-    "date": "2026-12-16",
-    "eduki_url": "https://eduki.com/de/material/2553324/schaltzeichen-klasse-5-6-kostenlos-poster-mit-uebung-schaltplaene-lesen-und-zeichnen",
-    "platform": "materialnest",
-    "title": "Schaltzeichen-Poster · Gegenprobe",
-    "url": "https://materialnest.de/gegenprobe/gpg-schaltzeichen"
-   },
-   {
-    "date": "2026-12-16",
-    "eduki_url": "https://eduki.com/de/material/2553243/stromkreis-klasse-5-6-arbeitsheft-mit-versuch-zwei-laempchen-wird-strom-verbraucht",
-    "platform": "materialnest",
-    "title": "Wird Strom verbraucht? · Gegenprobe",
-    "url": "https://materialnest.de/gegenprobe/gp11"
-   },
-   {
-    "date": "2026-12-16",
-    "eduki_url": "https://eduki.com/de/material/2553271/magnetismus-klasse-5-6-arbeitsheft-mit-magnetsuche-in-der-kueche-was-zieht-der-magnet-an",
-    "platform": "materialnest",
-    "title": "Was zieht der Magnet an? · Gegenprobe",
-    "url": "https://materialnest.de/gegenprobe/gp12"
    }
   ],
   "orcid": [],
   "youtube": [
+   {
+    "date": "2026-12-17",
+    "image": "https://i3.ytimg.com/vi/21y_jNSwAmY/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "Rumänisch: Wo ist das „der“? Krabbe Klara vergleicht #Shorts",
+    "url": "https://www.youtube.com/shorts/21y_jNSwAmY"
+   },
+   {
+    "date": "2026-12-16",
+    "image": "https://i1.ytimg.com/vi/4ceESuNR4Qw/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "Finde den Fehler: 2 Becher 1,40 €, 10 Becher 2,80 €? | Dreisatz #Shorts",
+    "url": "https://www.youtube.com/shorts/4ceESuNR4Qw"
+   },
+   {
+    "date": "2026-12-16",
+    "image": "https://i4.ytimg.com/vi/CPFiAy7CozA/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "Finde den Fehler: 0,3 · 0,3 = 0,9? | Dezimalzahlen multiplizieren #Shorts",
+    "url": "https://www.youtube.com/shorts/CPFiAy7CozA"
+   },
    {
     "date": "2026-12-16",
     "image": "https://i2.ytimg.com/vi/Ix_ZzKaFJDQ/hqdefault.jpg",
@@ -5078,27 +5199,6 @@
     "platform": "youtube",
     "title": "Finde den Fehler: Von 9 cm auf 15 cm = 15 cm gewachsen? | Zuordnungen #Shorts",
     "url": "https://www.youtube.com/shorts/llZkcsdVXG4"
-   },
-   {
-    "date": "2026-12-14",
-    "image": "https://i3.ytimg.com/vi/jI2FrneiRNw/hqdefault.jpg",
-    "platform": "youtube",
-    "title": "Finde den Fehler: 6,78 ≈ 6,7? | Dezimalzahlen runden #Shorts",
-    "url": "https://www.youtube.com/shorts/jI2FrneiRNw"
-   },
-   {
-    "date": "2026-12-14",
-    "image": "https://i2.ytimg.com/vi/YDYjYAv6BXI/hqdefault.jpg",
-    "platform": "youtube",
-    "title": "Zuordnungen darstellen einfach erklärt | Mathe Klasse 7 | Förderstunde Mathe",
-    "url": "https://www.youtube.com/watch?v=YDYjYAv6BXI"
-   },
-   {
-    "date": "2026-12-14",
-    "image": "https://i2.ytimg.com/vi/e43axyJii7g/hqdefault.jpg",
-    "platform": "youtube",
-    "title": "Dezimalzahlen verstehen einfach erklärt | Mathe Klasse 6 | Förderstunde Mathe",
-    "url": "https://www.youtube.com/watch?v=e43axyJii7g"
    }
   ]
  },
@@ -5108,8 +5208,8 @@
    "count": 3
   },
   "materialnest.de": {
-   "at": "2026-12-16T15:59:36+00:00",
-   "count": 33
+   "at": "2026-12-17T11:42:52+00:00",
+   "count": 40
   }
  },
  "pages": {
@@ -10473,15 +10573,25 @@
     "https://eduki.com/de/material/2627595/muskeln-und-gelenke-klasse-5-6-arbeitsheft-mit-modell-warum-knickt-der-arm-nur-in-eine-richtung",
     "https://eduki.com/de/material/2627614/menschlicher-koerper-klasse-5-6-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle",
     "https://eduki.com/de/material/2627632/puls-messen-klasse-5-6-kostenlos-puls-protokoll-in-ruhe-nach-kniebeugen-und-nach-einer-pause",
-    "https://eduki.com/de/material/2627797/verdauung-atmung-blutkreislauf-und-muskeln-klasse-5-6-4-arbeitshefte-zum-koerper-gegenprobe"
+    "https://eduki.com/de/material/2627797/verdauung-atmung-blutkreislauf-und-muskeln-klasse-5-6-4-arbeitshefte-zum-koerper-gegenprobe",
+    "https://eduki.com/de/material/2628412/licht-und-schatten-mondphasen-und-jahreszeiten-klasse-5-7-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle",
+    "https://eduki.com/de/material/2631768/keimung-klasse-5-6-arbeitsheft-mit-kresse-versuch-braucht-kresse-erde-und-licht-zum-keimen",
+    "https://eduki.com/de/material/2631783/keimung-beobachten-klasse-5-6-kostenlos-keimtagebuch-eine-erbse-im-glas-zehn-tage-messen-und-zeichnen",
+    "https://eduki.com/de/material/2631791/pflanzenwachstum-klasse-5-6-arbeitsheft-mit-van-helmonts-weidenversuch-woher-nimmt-der-baum-sein-holz",
+    "https://eduki.com/de/material/2631804/ueberwinterung-und-winterschlaf-klasse-5-6-arbeitsheft-mit-laubnest-versuch-friert-der-igel-im-winter",
+    "https://eduki.com/de/material/2631812/angepasstheit-klasse-5-6-arbeitsheft-mit-schnabel-versuch-hat-sich-die-giraffe-den-langen-hals-gewuenscht",
+    "https://eduki.com/de/material/2631815/nahrungsnetz-klasse-5-6-arbeitsheft-mit-wollnetz-und-datenprobe-was-passiert-wenn-der-fuchs-verschwindet",
+    "https://eduki.com/de/material/2631819/pflanzen-und-tiere-klasse-5-6-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle",
+    "https://eduki.com/de/material/2633038/wirbeltiere-klasse-5-6-arbeitsheft-mit-merkmalskarten-und-bestimmungsschluessel-ist-der-wal-ein-fisch-1",
+    "https://eduki.com/de/material/2633067/keimung-wirbeltiere-ueberwintern-und-nahrungsnetz-klasse-5-6-6-arbeitshefte-zu-pflanzen-und-tieren-gegenprobe"
    ],
-   "etag": "\"9pllzv7bt96e3a\"",
+   "etag": "\"eio6scxmqv832w\"",
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "5f000b4062f8b7757fc4",
+   "hash": "a66d589edc3840301a3d",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Gegenprobe · Materialnest"
   },
   "https://materialnest.de/gegenprobe/gp00": {
@@ -10490,11 +10600,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "22da29f91192daf62bf7",
+   "hash": "9875de5e8a52f6148619",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Mein Mond-Kalender · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp01": {
@@ -10503,11 +10613,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "8591d5889cc7dd4cd2a9",
+   "hash": "3b71469aa1e20f31c815",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Warum sehe ich, was nicht leuchtet? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp02": {
@@ -10516,11 +10626,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "a71d480bc7be2b6627a0",
+   "hash": "44b7384cc3a7fa3c2f1f",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Warum hat mein Schatten zwei Ränder? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp03": {
@@ -10529,11 +10639,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "17c0d27c8f43efcd5a9c",
+   "hash": "0c8fea1d4dbedd0cf104",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Warum steht das Bild auf dem Kopf? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp04": {
@@ -10542,11 +10652,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "1991cf1e819329decda6",
+   "hash": "1bd0462c082a995ea422",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Wer beißt vom Mond ab? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp05": {
@@ -10555,11 +10665,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "57add4c0634193e4d93e",
+   "hash": "d8377e87a9c0ae241209",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Warum ist nicht jeden Monat Finsternis? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp06": {
@@ -10568,11 +10678,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "3ee72669c0e8c14df9c2",
+   "hash": "db64817d4537f0e79836",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Warum ist es im Sommer wärmer? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp07": {
@@ -10581,11 +10691,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "83a9f79ca9f79b8c38f7",
+   "hash": "748848c0d4b6a0d77450",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Ist der Metalllöffel kälter als der Holzlöffel? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp08": {
@@ -10594,11 +10704,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "38c3fb24c4a8f17fe906",
+   "hash": "594c1595ef5a832c4ad2",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Wohin verschwindet die Pfütze? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp09": {
@@ -10607,11 +10717,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "4a80d1b097d65ca44673",
+   "hash": "d93d4adcc2d86d9c1a8a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Wärmt die Jacke? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp10": {
@@ -10620,11 +10730,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "54a893c49ce907a2e0d8",
+   "hash": "8b9f3d182828ef7b3a2e",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Wo ist der Zucker hin? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp11": {
@@ -10633,11 +10743,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "c416e428de0866fdcba6",
+   "hash": "5ff64d93be44769170b4",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Wird Strom verbraucht? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp12": {
@@ -10646,11 +10756,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "deea7f638694ba7256ed",
+   "hash": "bf199c034b6d03335f6d",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Was zieht der Magnet an? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp13": {
@@ -10659,11 +10769,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "37ec7b8a6aa0672f69a4",
+   "hash": "af8ecbe27c9a56c1db36",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Wie kommt der Ton ins Ohr? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp14": {
@@ -10672,11 +10782,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "2d4d96b70227a7511f2d",
+   "hash": "1eafaff9d7ae396e6eb4",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Wo bleibt mein Pausenbrot? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp15": {
@@ -10685,11 +10795,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "bb4c0a7aa5536158f442",
+   "hash": "afe3caee272afbc6bb6b",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Wohin geht die Luft, die ich einatme? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp16": {
@@ -10698,11 +10808,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "38c4547bf4907dff1efa",
+   "hash": "396cad2e699994f6f4fe",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Fließt das Blut zurück? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gp17": {
@@ -10711,12 +10821,103 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "893c70f45b28fd110b66",
+   "hash": "b44b8148c23df4fd73b0",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Warum knickt der Arm nur in eine Richtung? · Gegenprobe"
+  },
+  "https://materialnest.de/gegenprobe/gp18": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2631768/keimung-klasse-5-6-arbeitsheft-mit-kresse-versuch-braucht-kresse-erde-und-licht-zum-keimen"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-17T11:42:52+00:00",
+   "hash": "f783c0269cbddb904007",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-17T11:42:52+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-17T00:00:00.000Z",
+   "title": "Braucht Kresse Erde und Licht zum Keimen? · Gegenprobe"
+  },
+  "https://materialnest.de/gegenprobe/gp19": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2631791/pflanzenwachstum-klasse-5-6-arbeitsheft-mit-van-helmonts-weidenversuch-woher-nimmt-der-baum-sein-holz"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-17T11:42:52+00:00",
+   "hash": "e75080cb8128652eafba",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-17T11:42:52+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-17T00:00:00.000Z",
+   "title": "Woher nimmt der Baum sein Holz? · Gegenprobe"
+  },
+  "https://materialnest.de/gegenprobe/gp20": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2633038/wirbeltiere-klasse-5-6-arbeitsheft-mit-merkmalskarten-und-bestimmungsschluessel-ist-der-wal-ein-fisch-1"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-17T11:42:52+00:00",
+   "hash": "8bd7a7143c91f2361937",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-17T11:42:52+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-17T00:00:00.000Z",
+   "title": "Ist der Wal ein Fisch? · Gegenprobe"
+  },
+  "https://materialnest.de/gegenprobe/gp21": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2631804/ueberwinterung-und-winterschlaf-klasse-5-6-arbeitsheft-mit-laubnest-versuch-friert-der-igel-im-winter"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-17T11:42:52+00:00",
+   "hash": "edf72e17be9230a33016",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-17T11:42:52+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-17T00:00:00.000Z",
+   "title": "Friert der Igel im Winter? · Gegenprobe"
+  },
+  "https://materialnest.de/gegenprobe/gp22": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2631812/angepasstheit-klasse-5-6-arbeitsheft-mit-schnabel-versuch-hat-sich-die-giraffe-den-langen-hals-gewuenscht"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-17T11:42:52+00:00",
+   "hash": "3dbfd8db9cdeceb3d9d1",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-17T11:42:52+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-17T00:00:00.000Z",
+   "title": "Hat sich die Giraffe den langen Hals gewünscht? · Gegenprobe"
+  },
+  "https://materialnest.de/gegenprobe/gp23": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2631815/nahrungsnetz-klasse-5-6-arbeitsheft-mit-wollnetz-und-datenprobe-was-passiert-wenn-der-fuchs-verschwindet"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-17T11:42:52+00:00",
+   "hash": "f7a071a54cf7ad691181",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-17T11:42:52+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-17T00:00:00.000Z",
+   "title": "Was passiert, wenn der Fuchs verschwindet? · Gegenprobe"
+  },
+  "https://materialnest.de/gegenprobe/gpb21": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2628412/licht-und-schatten-mondphasen-und-jahreszeiten-klasse-5-7-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-17T11:42:52+00:00",
+   "hash": "88ffd934e43c94a607ca",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-17T11:42:52+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-17T00:00:00.000Z",
+   "title": "Lehrkraft-Band Licht und Himmel · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpb22": {
    "eduki_links": [
@@ -10724,11 +10925,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "f39d6fb8cb88bb984e52",
+   "hash": "742b3309bb39a11c6438",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Lehrkraft-Band Stoffe und Wärme · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpb23": {
@@ -10737,11 +10938,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "1c88d563ad45666d440b",
+   "hash": "bb350a0571fe54a38a79",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Lehrkraft-Band Strom, Magnet, Schall · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpb24": {
@@ -10750,12 +10951,25 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "ed16e2e10fb85d23a4a1",
+   "hash": "4d297300ce4a21a54edf",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Lehrkraft-Band Körper · Gegenprobe"
+  },
+  "https://materialnest.de/gegenprobe/gpb25": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2631819/pflanzen-und-tiere-klasse-5-6-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-17T11:42:52+00:00",
+   "hash": "54a4fb434441223e401b",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-17T11:42:52+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-17T00:00:00.000Z",
+   "title": "Lehrkraft-Band Pflanzen und Tiere · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpg-forscher": {
    "eduki_links": [
@@ -10763,12 +10977,25 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "37d1befabeccdc16a012",
+   "hash": "b14e214644e9ce767a3d",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Forscher-Protokoll: Eine Sache ändern · Gegenprobe"
+  },
+  "https://materialnest.de/gegenprobe/gpg-keimtagebuch": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2631783/keimung-beobachten-klasse-5-6-kostenlos-keimtagebuch-eine-erbse-im-glas-zehn-tage-messen-und-zeichnen"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-17T11:42:52+00:00",
+   "hash": "ed40ec0c1b299dd0b5bd",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-17T11:42:52+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-17T00:00:00.000Z",
+   "title": "Keimtagebuch: Was kommt zuerst aus der Erbse? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpg-puls": {
    "eduki_links": [
@@ -10776,11 +11003,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "a948492a9b3006d371d6",
+   "hash": "3870a65f1f366eb0433e",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Puls-Protokoll: Wie schnell schlägt mein Herz? · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpg-schaltzeichen": {
@@ -10789,11 +11016,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "c030e9b157f68af3a50c",
+   "hash": "5e5bbfe11b48f5d0733c",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Schaltzeichen-Poster · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpp-himmel": {
@@ -10802,11 +11029,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "ad10d02acbd7f4387ba6",
+   "hash": "ce8eac4f8961b5b18c30",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Paket Himmel: Mondphasen, Finsternisse und Jahreszeiten · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpp-koerper": {
@@ -10815,11 +11042,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "3faea3f51259ac11791b",
+   "hash": "73dc6bf51ff5b5bb8410",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Paket Körper: Verdauung, Atmung, Blutkreislauf und Muskeln · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpp-optik": {
@@ -10828,12 +11055,25 @@
    ],
    "etag": null,
    "first_seen": "2026-12-03T05:05:30+00:00",
-   "hash": "dc668be2541b77796ca3",
+   "hash": "9f541799b91b9e3db3af",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Paket Optik: Licht, Schatten und Lochkamera · Gegenprobe"
+  },
+  "https://materialnest.de/gegenprobe/gpp-pflanzen": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2633067/keimung-wirbeltiere-ueberwintern-und-nahrungsnetz-klasse-5-6-6-arbeitshefte-zu-pflanzen-und-tieren-gegenprobe"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-17T11:42:52+00:00",
+   "hash": "62f6793658e47084e2d1",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-17T11:42:52+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-17T00:00:00.000Z",
+   "title": "Paket Pflanzen und Tiere: Keimen, Wachsen, Wirbeltiere, Überwintern, Angepasstheit und Nahrungsnetz · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpp-stoffe": {
    "eduki_links": [
@@ -10841,11 +11081,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "10293f799bc8f335e1a6",
+   "hash": "955239586838a2fbd11a",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Paket Stoffe und Wärme: Metall, Pfütze, Jacke und Zucker · Gegenprobe"
   },
   "https://materialnest.de/gegenprobe/gpp-strom": {
@@ -10854,11 +11094,11 @@
    ],
    "etag": null,
    "first_seen": "2026-12-16T15:59:36+00:00",
-   "hash": "b23d9c54a27bfc509de8",
+   "hash": "57a48d55732390e919df",
    "host": "materialnest.de",
-   "last_changed": "2026-12-16T15:59:36+00:00",
+   "last_changed": "2026-12-17T11:42:52+00:00",
    "last_modified": null,
-   "lastmod": "2026-12-16T00:00:00.000Z",
+   "lastmod": "2026-12-17T00:00:00.000Z",
    "title": "Paket Strom, Magnet, Schall: Stromkreis, Magnetismus und Schall · Gegenprobe"
   },
   "https://materialnest.de/klassen-mobile": {
