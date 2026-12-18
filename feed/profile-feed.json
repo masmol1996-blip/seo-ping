@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T11:42:52+00:00",
+  "generated_at": "2026-12-18T11:22:06+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -58,20 +58,6 @@
       "items": [
         {
           "platform": "materialnest",
-          "title": "Lehrkraft-Band Licht und Himmel · Gegenprobe",
-          "url": "https://materialnest.de/gegenprobe/gpb21",
-          "date": "2026-12-17",
-          "eduki_url": "https://eduki.com/de/material/2628412/licht-und-schatten-mondphasen-und-jahreszeiten-klasse-5-7-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Keimtagebuch: Was kommt zuerst aus der Erbse? · Gegenprobe",
-          "url": "https://materialnest.de/gegenprobe/gpg-keimtagebuch",
-          "date": "2026-12-17",
-          "eduki_url": "https://eduki.com/de/material/2631783/keimung-beobachten-klasse-5-6-kostenlos-keimtagebuch-eine-erbse-im-glas-zehn-tage-messen-und-zeichnen"
-        },
-        {
-          "platform": "materialnest",
           "title": "Braucht Kresse Erde und Licht zum Keimen? · Gegenprobe",
           "url": "https://materialnest.de/gegenprobe/gp18",
           "date": "2026-12-17",
@@ -114,10 +100,24 @@
         },
         {
           "platform": "materialnest",
+          "title": "Lehrkraft-Band Licht und Himmel · Gegenprobe",
+          "url": "https://materialnest.de/gegenprobe/gpb21",
+          "date": "2026-12-17",
+          "eduki_url": "https://eduki.com/de/material/2628412/licht-und-schatten-mondphasen-und-jahreszeiten-klasse-5-7-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle"
+        },
+        {
+          "platform": "materialnest",
           "title": "Lehrkraft-Band Pflanzen und Tiere · Gegenprobe",
           "url": "https://materialnest.de/gegenprobe/gpb25",
           "date": "2026-12-17",
           "eduki_url": "https://eduki.com/de/material/2631819/pflanzen-und-tiere-klasse-5-6-lehrkraft-band-mit-reihenplan-und-lernzielkontrolle"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Keimtagebuch: Was kommt zuerst aus der Erbse? · Gegenprobe",
+          "url": "https://materialnest.de/gegenprobe/gpg-keimtagebuch",
+          "date": "2026-12-17",
+          "eduki_url": "https://eduki.com/de/material/2631783/keimung-beobachten-klasse-5-6-kostenlos-keimtagebuch-eine-erbse-im-glas-zehn-tage-messen-und-zeichnen"
         },
         {
           "platform": "materialnest",
@@ -146,6 +146,55 @@
       "platform": "youtube",
       "title": "Neue Videos auf YouTube",
       "items": [
+        {
+          "platform": "youtube",
+          "title": "Wohin gehört »zurück«? Trennbare Verben und die Probe mit »will« | Grammatik Grundschule",
+          "url": "https://www.youtube.com/shorts/HE2b7hcrnvg",
+          "date": "2026-12-18",
+          "image": "https://i1.ytimg.com/vi/HE2b7hcrnvg/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Wie gut kennen Lehrkräfte das Netzwerk ihrer Klasse? Vier von zehn",
+          "url": "https://www.youtube.com/shorts/qkjXpv5xy1c",
+          "date": "2026-12-18",
+          "image": "https://i2.ytimg.com/vi/qkjXpv5xy1c/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Finde den Fehler: 7 Biber 4 h, 14 Biber 8 h? | Antiproportional #Shorts",
+          "url": "https://www.youtube.com/shorts/8ty5Br1KELY",
+          "date": "2026-12-17",
+          "image": "https://i1.ytimg.com/vi/8ty5Br1KELY/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Finde den Fehler: 5,4 : 10 = 54? | Dezimalzahlen dividieren #Shorts",
+          "url": "https://www.youtube.com/shorts/ZskVhRuhrig",
+          "date": "2026-12-17",
+          "image": "https://i3.ytimg.com/vi/ZskVhRuhrig/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Antiproportionale Zuordnungen einfach erklärt | Mathe Klasse 7 | Förderstunde Mathe",
+          "url": "https://www.youtube.com/watch?v=2UzPMQ5LaO4",
+          "date": "2026-12-17",
+          "image": "https://i3.ytimg.com/vi/2UzPMQ5LaO4/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Dezimalzahlen dividieren einfach erklärt | Mathe Klasse 6 | Förderstunde Mathe",
+          "url": "https://www.youtube.com/watch?v=Av_R7y_L-JU",
+          "date": "2026-12-17",
+          "image": "https://i2.ytimg.com/vi/Av_R7y_L-JU/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Flipped Classroom: Was die Forschung sagt und wie du anfängst",
+          "url": "https://www.youtube.com/watch?v=rSU4eAM1pr0",
+          "date": "2026-12-17",
+          "image": "https://i3.ytimg.com/vi/rSU4eAM1pr0/hqdefault.jpg"
+        },
         {
           "platform": "youtube",
           "title": "Rumänisch: Wo ist das „der“? Krabbe Klara vergleicht #Shorts",
@@ -180,55 +229,6 @@
           "url": "https://www.youtube.com/watch?v=M9vj4R8DZmY",
           "date": "2026-12-16",
           "image": "https://i2.ytimg.com/vi/M9vj4R8DZmY/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Finde den Fehler: 10 Kekse 6 €, 20 Kekse 9 €? | Proportional #Shorts",
-          "url": "https://www.youtube.com/shorts/BuToDdv1Rrs",
-          "date": "2026-12-15",
-          "image": "https://i3.ytimg.com/vi/BuToDdv1Rrs/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Finde den Fehler: 4,6 + 2,13 = 2,59? | Dezimalzahlen addieren #Shorts",
-          "url": "https://www.youtube.com/shorts/4bQy905k7bA",
-          "date": "2026-12-15",
-          "image": "https://i1.ytimg.com/vi/4bQy905k7bA/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Proportionale Zuordnungen einfach erklärt | Mathe Klasse 7 | Förderstunde Mathe",
-          "url": "https://www.youtube.com/watch?v=CxB-d-Ywjno",
-          "date": "2026-12-15",
-          "image": "https://i4.ytimg.com/vi/CxB-d-Ywjno/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Dezimalzahlen addieren und subtrahieren einfach erklärt | Mathe Klasse 6 | Förderstunde Mathe",
-          "url": "https://www.youtube.com/watch?v=VFmHNREO2DQ",
-          "date": "2026-12-15",
-          "image": "https://i3.ytimg.com/vi/VFmHNREO2DQ/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Soziogramm und Soziometrie kurz erklärt: Was sehen die Kinder, was Sie von vorn nicht sehen?",
-          "url": "https://www.youtube.com/watch?v=niqZBh2Y3vU",
-          "date": "2026-12-15",
-          "image": "https://i3.ytimg.com/vi/niqZBh2Y3vU/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Das Kind, das niemand gewählt hat | Soziogramm Klasse 5/6",
-          "url": "https://www.youtube.com/shorts/zsnxl84Ydi0",
-          "date": "2026-12-15",
-          "image": "https://i3.ytimg.com/vi/zsnxl84Ydi0/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Finde den Fehler: Von 9 cm auf 15 cm = 15 cm gewachsen? | Zuordnungen #Shorts",
-          "url": "https://www.youtube.com/shorts/llZkcsdVXG4",
-          "date": "2026-12-14",
-          "image": "https://i1.ytimg.com/vi/llZkcsdVXG4/hqdefault.jpg"
         }
       ]
     },
