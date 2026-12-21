@@ -636,27 +636,27 @@
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2433866/burg-und-ritter-im-mittelalter-kinderheft-und-lehrkraft-band-klasse-3-4": {
-   "checked_at": "2026-11-30T16:57:44+00:00",
+   "checked_at": "2026-12-21T13:01:31+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2433869/markt-und-stadt-im-mittelalter-kinderheft-und-lehrkraft-band-klasse-3-4": {
-   "checked_at": "2026-11-30T16:57:44+00:00",
+   "checked_at": "2026-12-21T13:01:31+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2433873/dorf-und-bauern-im-mittelalter-kinderheft-und-lehrkraft-band-klasse-3-4": {
-   "checked_at": "2026-11-30T16:57:44+00:00",
+   "checked_at": "2026-12-21T13:01:31+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2433877/mittelalter-geschichte-8-hefte-mit-quellenarbeit-und-urteilsbildung-klasse-5-7": {
-   "checked_at": "2026-11-30T16:57:44+00:00",
+   "checked_at": "2026-12-21T13:01:31+00:00",
    "status": 200,
    "verdict": "ok"
   },
   "https://eduki.com/de/material/2434254/dezimalzahlen-check-klasse-6-kurzdiagnose-mit-auswertungsraster-dezimalzahlen-groessen-prozente-diagramme": {
-   "checked_at": "2026-11-30T16:57:44+00:00",
+   "checked_at": "2026-12-21T13:01:31+00:00",
    "status": 200,
    "verdict": "ok"
   },
@@ -2490,6 +2490,66 @@
    "status": 200,
    "verdict": "ok"
   },
+  "https://eduki.com/de/material/2654565/wortarten-klasse-3-4-mit-proben-bestimmen-nomen-verb-adjektiv-artikel-pronomen-satzklammer": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2654610/wortarten-klasse-5-6-mit-proben-bestimmen-pronomen-praeposition-konjunktion-adverb-satzklammer": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2655635/geometrie-check-klasse-5-6-kurzdiagnose-mit-auswertungsraster-winkel-vierecke-symmetrie-flaeche-quader": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2655652/winkel-verstehen-und-schaetzen-foerderstunde-mathe-klasse-5-6-die-groesse-ist-die-drehung": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2655669/winkel-messen-und-zeichnen-foerderstunde-mathe-klasse-5-6-erst-schaetzen-dann-die-skala-mit-der-0": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2655684/parallel-senkrecht-und-vierecke-foerderstunde-mathe-klasse-5-6-mit-dem-geodreieck-pruefen-und-ordnen": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2655701/symmetrie-und-spiegeln-foerderstunde-mathe-klasse-5-6-gleich-weit-von-der-achse-auch-schraeg": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2655718/vom-kaestchen-zum-quadratzentimeter-foerderstunde-mathe-klasse-5-6-4-kaestchen-sind-1-cm2": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2655730/rechteck-und-zusammengesetzte-figuren-foerderstunde-mathe-klasse-5-6-erst-die-reihen-sehen": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2655751/flaecheneinheiten-umwandeln-foerderstunde-mathe-klasse-5-6-die-100-am-quadrat-sehen": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2655770/quader-und-wuerfel-foerderstunde-mathe-klasse-5-6-volumen-in-schichten-oberflaeche-am-netz": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2655810/foerderstunde-mathe-geometrie-klasse-5-6-geometrie-check-8-druckfertige-foerderstunden-paket": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
   "https://www.facebook.com/materialnest.martin": {
    "checked_at": "2026-12-03T12:23:39+00:00",
    "status": null,
@@ -2535,38 +2595,43 @@
    "status": 200,
    "verdict": "ok"
   },
+  "https://www.youtube.com/shorts/DI9WGbwed44": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://www.youtube.com/shorts/GPdn4B4sv3E": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
   "https://www.youtube.com/shorts/NJzYxC_5pcM": {
    "checked_at": "2026-12-20T10:52:20+00:00",
    "status": 200,
    "verdict": "ok"
   },
-  "https://www.youtube.com/shorts/RKUgy_eAE0A": {
-   "checked_at": "2026-12-19T10:48:25+00:00",
+  "https://www.youtube.com/shorts/op83GaMRR14": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
    "status": 200,
    "verdict": "ok"
   },
-  "https://www.youtube.com/shorts/cQSYQs-uGfY": {
-   "checked_at": "2026-12-19T10:48:25+00:00",
+  "https://www.youtube.com/shorts/thnHQDcLN4M": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
    "status": 200,
    "verdict": "ok"
   },
-  "https://www.youtube.com/shorts/dicrhHKs6d4": {
-   "checked_at": "2026-12-19T10:48:25+00:00",
+  "https://www.youtube.com/watch?v=39KlS0Ana5I": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
    "status": 200,
    "verdict": "ok"
   },
-  "https://www.youtube.com/shorts/pJJTpfMEXnE": {
-   "checked_at": "2026-12-19T10:48:25+00:00",
+  "https://www.youtube.com/watch?v=8LztuN3JlUk": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
    "status": 200,
    "verdict": "ok"
   },
-  "https://www.youtube.com/shorts/xqxvBgeBHLg": {
-   "checked_at": "2026-12-19T10:48:25+00:00",
-   "status": 200,
-   "verdict": "ok"
-  },
-  "https://www.youtube.com/watch?v=PbmV-W3Vzj0": {
-   "checked_at": "2026-12-19T10:48:25+00:00",
+  "https://www.youtube.com/watch?v=NSecc7yQ8QQ": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
    "status": 200,
    "verdict": "ok"
   },
@@ -2575,18 +2640,13 @@
    "status": 200,
    "verdict": "ok"
   },
-  "https://www.youtube.com/watch?v=W1YF0REKInQ": {
-   "checked_at": "2026-12-19T10:48:25+00:00",
-   "status": 200,
-   "verdict": "ok"
-  },
   "https://www.youtube.com/watch?v=ersXtU36oJQ": {
    "checked_at": "2026-12-20T10:52:20+00:00",
    "status": 200,
    "verdict": "ok"
   },
-  "https://www.youtube.com/watch?v=o10Klf1kMVk": {
-   "checked_at": "2026-12-20T10:52:20+00:00",
+  "https://www.youtube.com/watch?v=wzS9kmf2-u4": {
+   "checked_at": "2026-12-21T13:01:31+00:00",
    "status": 200,
    "verdict": "ok"
   }
@@ -5077,6 +5137,66 @@
     "platform": "eduki",
     "title": "Gesamtpaket Klasse 7/8 · Satzklammer",
     "url": "https://eduki.com/de/material/2649718/gesamtpaket-grammatik-klasse-7-8-satzgefuege-komma-2024-passiv-konjunktiv-satzklammer"
+   },
+   {
+    "platform": "eduki",
+    "title": "Wortarten: Was das Wort im Satz tut · Satzklammer",
+    "url": "https://eduki.com/de/material/2654565/wortarten-klasse-3-4-mit-proben-bestimmen-nomen-verb-adjektiv-artikel-pronomen-satzklammer"
+   },
+   {
+    "platform": "eduki",
+    "title": "Wortarten: Was das Wort im Satz tut · Satzklammer",
+    "url": "https://eduki.com/de/material/2654610/wortarten-klasse-5-6-mit-proben-bestimmen-pronomen-praeposition-konjunktion-adverb-satzklammer"
+   },
+   {
+    "platform": "eduki",
+    "title": "Geometrie-Check · Förderstunde Mathe",
+    "url": "https://eduki.com/de/material/2655635/geometrie-check-klasse-5-6-kurzdiagnose-mit-auswertungsraster-winkel-vierecke-symmetrie-flaeche-quader"
+   },
+   {
+    "platform": "eduki",
+    "title": "Stunde 1: Winkel verstehen und schätzen · Förderstunde Mathe",
+    "url": "https://eduki.com/de/material/2655652/winkel-verstehen-und-schaetzen-foerderstunde-mathe-klasse-5-6-die-groesse-ist-die-drehung"
+   },
+   {
+    "platform": "eduki",
+    "title": "Stunde 2: Winkel messen und zeichnen · Förderstunde Mathe",
+    "url": "https://eduki.com/de/material/2655669/winkel-messen-und-zeichnen-foerderstunde-mathe-klasse-5-6-erst-schaetzen-dann-die-skala-mit-der-0"
+   },
+   {
+    "platform": "eduki",
+    "title": "Stunde 3: Parallel, senkrecht und Vierecke · Förderstunde Mathe",
+    "url": "https://eduki.com/de/material/2655684/parallel-senkrecht-und-vierecke-foerderstunde-mathe-klasse-5-6-mit-dem-geodreieck-pruefen-und-ordnen"
+   },
+   {
+    "platform": "eduki",
+    "title": "Stunde 4: Symmetrie und Spiegeln · Förderstunde Mathe",
+    "url": "https://eduki.com/de/material/2655701/symmetrie-und-spiegeln-foerderstunde-mathe-klasse-5-6-gleich-weit-von-der-achse-auch-schraeg"
+   },
+   {
+    "platform": "eduki",
+    "title": "Stunde 5: Vom Kästchen zum Quadratzentimeter · Förderstunde Mathe",
+    "url": "https://eduki.com/de/material/2655718/vom-kaestchen-zum-quadratzentimeter-foerderstunde-mathe-klasse-5-6-4-kaestchen-sind-1-cm2"
+   },
+   {
+    "platform": "eduki",
+    "title": "Stunde 6: Rechteck und zusammengesetzte Figuren · Förderstunde Mathe",
+    "url": "https://eduki.com/de/material/2655730/rechteck-und-zusammengesetzte-figuren-foerderstunde-mathe-klasse-5-6-erst-die-reihen-sehen"
+   },
+   {
+    "platform": "eduki",
+    "title": "Stunde 7: Flächeneinheiten umwandeln · Förderstunde Mathe",
+    "url": "https://eduki.com/de/material/2655751/flaecheneinheiten-umwandeln-foerderstunde-mathe-klasse-5-6-die-100-am-quadrat-sehen"
+   },
+   {
+    "platform": "eduki",
+    "title": "Stunde 8: Quader und Würfel · Förderstunde Mathe",
+    "url": "https://eduki.com/de/material/2655770/quader-und-wuerfel-foerderstunde-mathe-klasse-5-6-volumen-in-schichten-oberflaeche-am-netz"
+   },
+   {
+    "platform": "eduki",
+    "title": "Paket Band Geometrie · Förderstunde Mathe",
+    "url": "https://eduki.com/de/material/2655810/foerderstunde-mathe-geometrie-klasse-5-6-geometrie-check-8-druckfertige-foerderstunden-paket"
    }
   ],
   "manual": [
@@ -5100,92 +5220,148 @@
   ],
   "materialnest": [
    {
-    "date": "2026-12-20",
-    "eduki_url": "https://eduki.com/de/material/2649509/satz-check-grammatik-klasse-7-8-diagnose-satzgefuege-komma-passiv-konjunktiv-kostenlos",
+    "date": "2026-12-21",
+    "eduki_url": "https://eduki.com/de/material/2655635/geometrie-check-klasse-5-6-kurzdiagnose-mit-auswertungsraster-winkel-vierecke-symmetrie-flaeche-quader",
     "platform": "materialnest",
-    "title": "Satz-Check 7/8 · Satzklammer",
-    "url": "https://materialnest.de/satzklammer/sk78c"
+    "title": "Geometrie-Check · Förderstunde Mathe",
+    "url": "https://materialnest.de/foerderstunde-mathe/ge0"
    },
    {
-    "date": "2026-12-20",
-    "eduki_url": "https://eduki.com/de/material/2649559/satz-im-satz-satzgefuege-im-feldermodell-gliedsaetze-relativsaetze-das-und-dass-klasse-7-8",
+    "date": "2026-12-21",
+    "eduki_url": "https://eduki.com/de/material/2655652/winkel-verstehen-und-schaetzen-foerderstunde-mathe-klasse-5-6-die-groesse-ist-die-drehung",
     "platform": "materialnest",
-    "title": "Heft 1: Satz im Satz · Satzklammer",
-    "url": "https://materialnest.de/satzklammer/sk781"
+    "title": "Stunde 1: Winkel verstehen und schätzen · Förderstunde Mathe",
+    "url": "https://materialnest.de/foerderstunde-mathe/ge1"
    },
    {
-    "date": "2026-12-20",
-    "eduki_url": "https://eduki.com/de/material/2649596/komma-an-der-grenze-kommaregeln-2024-satzgefuege-infinitivgruppen-zusaetze-klasse-7-8",
+    "date": "2026-12-21",
+    "eduki_url": "https://eduki.com/de/material/2655669/winkel-messen-und-zeichnen-foerderstunde-mathe-klasse-5-6-erst-schaetzen-dann-die-skala-mit-der-0",
     "platform": "materialnest",
-    "title": "Heft 2: Komma an der Grenze · Satzklammer",
-    "url": "https://materialnest.de/satzklammer/sk782"
+    "title": "Stunde 2: Winkel messen und zeichnen · Förderstunde Mathe",
+    "url": "https://materialnest.de/foerderstunde-mathe/ge2"
    },
    {
-    "date": "2026-12-20",
-    "eduki_url": "https://eduki.com/de/material/2649641/wer-tut-es-aktiv-und-passiv-vorgangspassiv-zustandspassiv-handelnde-klasse-7-8",
+    "date": "2026-12-21",
+    "eduki_url": "https://eduki.com/de/material/2655684/parallel-senkrecht-und-vierecke-foerderstunde-mathe-klasse-5-6-mit-dem-geodreieck-pruefen-und-ordnen",
     "platform": "materialnest",
-    "title": "Heft 3: Wer tut es? · Satzklammer",
-    "url": "https://materialnest.de/satzklammer/sk783"
+    "title": "Stunde 3: Parallel, senkrecht und Vierecke · Förderstunde Mathe",
+    "url": "https://materialnest.de/foerderstunde-mathe/ge3"
    },
    {
-    "date": "2026-12-20",
-    "eduki_url": "https://eduki.com/de/material/2649663/er-sagt-sie-habe-konjunktiv-i-und-ii-indirekte-rede-bericht-und-inhaltsangabe-klasse-7-8",
+    "date": "2026-12-21",
+    "eduki_url": "https://eduki.com/de/material/2655701/symmetrie-und-spiegeln-foerderstunde-mathe-klasse-5-6-gleich-weit-von-der-achse-auch-schraeg",
     "platform": "materialnest",
-    "title": "Heft 4: Er sagt, sie habe … · Satzklammer",
-    "url": "https://materialnest.de/satzklammer/sk784"
+    "title": "Stunde 4: Symmetrie und Spiegeln · Förderstunde Mathe",
+    "url": "https://materialnest.de/foerderstunde-mathe/ge4"
    },
    {
-    "date": "2026-12-20",
-    "eduki_url": "https://eduki.com/de/material/2649687/lehrkraftband-grammatik-klasse-7-8-sachanalyse-lehrplan-daz-8-klassenarbeiten-mit-loesungen",
+    "date": "2026-12-21",
+    "eduki_url": "https://eduki.com/de/material/2655718/vom-kaestchen-zum-quadratzentimeter-foerderstunde-mathe-klasse-5-6-4-kaestchen-sind-1-cm2",
     "platform": "materialnest",
-    "title": "Lehrkraftband 7/8 · Satzklammer",
-    "url": "https://materialnest.de/satzklammer/sk78b"
+    "title": "Stunde 5: Vom Kästchen zum Quadratzentimeter · Förderstunde Mathe",
+    "url": "https://materialnest.de/foerderstunde-mathe/ge5"
    },
    {
-    "date": "2026-12-20",
-    "eduki_url": "https://eduki.com/de/material/2649718/gesamtpaket-grammatik-klasse-7-8-satzgefuege-komma-2024-passiv-konjunktiv-satzklammer",
+    "date": "2026-12-21",
+    "eduki_url": "https://eduki.com/de/material/2655730/rechteck-und-zusammengesetzte-figuren-foerderstunde-mathe-klasse-5-6-erst-die-reihen-sehen",
     "platform": "materialnest",
-    "title": "Gesamtpaket Klasse 7/8 · Satzklammer",
-    "url": "https://materialnest.de/satzklammer/sk78p"
+    "title": "Stunde 6: Rechteck und zusammengesetzte Figuren · Förderstunde Mathe",
+    "url": "https://materialnest.de/foerderstunde-mathe/ge6"
    },
    {
-    "date": "2026-12-17",
-    "eduki_url": "https://eduki.com/de/material/2631768/keimung-klasse-5-6-arbeitsheft-mit-kresse-versuch-braucht-kresse-erde-und-licht-zum-keimen",
+    "date": "2026-12-21",
+    "eduki_url": "https://eduki.com/de/material/2655751/flaecheneinheiten-umwandeln-foerderstunde-mathe-klasse-5-6-die-100-am-quadrat-sehen",
     "platform": "materialnest",
-    "title": "Braucht Kresse Erde und Licht zum Keimen? · Gegenprobe",
-    "url": "https://materialnest.de/gegenprobe/gp18"
+    "title": "Stunde 7: Flächeneinheiten umwandeln · Förderstunde Mathe",
+    "url": "https://materialnest.de/foerderstunde-mathe/ge7"
    },
    {
-    "date": "2026-12-17",
-    "eduki_url": "https://eduki.com/de/material/2631791/pflanzenwachstum-klasse-5-6-arbeitsheft-mit-van-helmonts-weidenversuch-woher-nimmt-der-baum-sein-holz",
+    "date": "2026-12-21",
+    "eduki_url": "https://eduki.com/de/material/2655770/quader-und-wuerfel-foerderstunde-mathe-klasse-5-6-volumen-in-schichten-oberflaeche-am-netz",
     "platform": "materialnest",
-    "title": "Woher nimmt der Baum sein Holz? · Gegenprobe",
-    "url": "https://materialnest.de/gegenprobe/gp19"
+    "title": "Stunde 8: Quader und Würfel · Förderstunde Mathe",
+    "url": "https://materialnest.de/foerderstunde-mathe/ge8"
    },
    {
-    "date": "2026-12-17",
-    "eduki_url": "https://eduki.com/de/material/2633038/wirbeltiere-klasse-5-6-arbeitsheft-mit-merkmalskarten-und-bestimmungsschluessel-ist-der-wal-ein-fisch-1",
+    "date": "2026-12-21",
+    "eduki_url": "https://eduki.com/de/material/2655810/foerderstunde-mathe-geometrie-klasse-5-6-geometrie-check-8-druckfertige-foerderstunden-paket",
     "platform": "materialnest",
-    "title": "Ist der Wal ein Fisch? · Gegenprobe",
-    "url": "https://materialnest.de/gegenprobe/gp20"
+    "title": "Paket Band Geometrie · Förderstunde Mathe",
+    "url": "https://materialnest.de/foerderstunde-mathe/gep"
    },
    {
-    "date": "2026-12-17",
-    "eduki_url": "https://eduki.com/de/material/2631804/ueberwinterung-und-winterschlaf-klasse-5-6-arbeitsheft-mit-laubnest-versuch-friert-der-igel-im-winter",
+    "date": "2026-12-21",
+    "eduki_url": "https://eduki.com/de/material/2654565/wortarten-klasse-3-4-mit-proben-bestimmen-nomen-verb-adjektiv-artikel-pronomen-satzklammer",
     "platform": "materialnest",
-    "title": "Friert der Igel im Winter? · Gegenprobe",
-    "url": "https://materialnest.de/gegenprobe/gp21"
+    "title": "Wortarten: Was das Wort im Satz tut · Satzklammer",
+    "url": "https://materialnest.de/satzklammer/skw34"
    },
    {
-    "date": "2026-12-17",
-    "eduki_url": "https://eduki.com/de/material/2631812/angepasstheit-klasse-5-6-arbeitsheft-mit-schnabel-versuch-hat-sich-die-giraffe-den-langen-hals-gewuenscht",
+    "date": "2026-12-21",
+    "eduki_url": "https://eduki.com/de/material/2654610/wortarten-klasse-5-6-mit-proben-bestimmen-pronomen-praeposition-konjunktion-adverb-satzklammer",
     "platform": "materialnest",
-    "title": "Hat sich die Giraffe den langen Hals gewünscht? · Gegenprobe",
-    "url": "https://materialnest.de/gegenprobe/gp22"
+    "title": "Wortarten: Was das Wort im Satz tut · Satzklammer",
+    "url": "https://materialnest.de/satzklammer/skw56"
    }
   ],
   "orcid": [],
   "youtube": [
+   {
+    "date": "2026-12-21",
+    "image": "https://i1.ytimg.com/vi/DI9WGbwed44/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "Italienisch: Warum „lo zaino“? Krabbe Klara vergleicht #Shorts",
+    "url": "https://www.youtube.com/shorts/DI9WGbwed44"
+   },
+   {
+    "date": "2026-12-20",
+    "image": "https://i4.ytimg.com/vi/GPdn4B4sv3E/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "Finde den Fehler: 120 € mit 20 % Rabatt = 100 €? | Rabatt berechnen #Shorts",
+    "url": "https://www.youtube.com/shorts/GPdn4B4sv3E"
+   },
+   {
+    "date": "2026-12-20",
+    "image": "https://i1.ytimg.com/vi/thnHQDcLN4M/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "Finde den Fehler: Mittelwert von 5, 0, 7, 0 = 6? | Mittelwert #Shorts",
+    "url": "https://www.youtube.com/shorts/thnHQDcLN4M"
+   },
+   {
+    "date": "2026-12-20",
+    "image": "https://i1.ytimg.com/vi/8LztuN3JlUk/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "W-Fragen mit »wo« und »was« – ein Versteckspiel mit Legekarten | Krabbe Klara · Werkstatt 5",
+    "url": "https://www.youtube.com/watch?v=8LztuN3JlUk"
+   },
+   {
+    "date": "2026-12-20",
+    "image": "https://i3.ytimg.com/vi/NSecc7yQ8QQ/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "W-Fragen bilden mit „wo“ und „was“ – Klaras Versteckspiel | Krabbe Klara · Folge 5",
+    "url": "https://www.youtube.com/watch?v=NSecc7yQ8QQ"
+   },
+   {
+    "date": "2026-12-20",
+    "image": "https://i4.ytimg.com/vi/39KlS0Ana5I/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "Rabatt und Preiserhöhung einfach erklärt | Mathe Klasse 7 | Förderstunde Mathe",
+    "url": "https://www.youtube.com/watch?v=39KlS0Ana5I"
+   },
+   {
+    "date": "2026-12-20",
+    "image": "https://i4.ytimg.com/vi/wzS9kmf2-u4/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "Daten erheben und darstellen einfach erklärt | Mathe Klasse 6 | Förderstunde Mathe",
+    "url": "https://www.youtube.com/watch?v=wzS9kmf2-u4"
+   },
+   {
+    "date": "2026-12-20",
+    "image": "https://i4.ytimg.com/vi/op83GaMRR14/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "Warum sehe ich, was nicht leuchtet? Drei Kinder, drei Erklärungen #Shorts",
+    "url": "https://www.youtube.com/shorts/op83GaMRR14"
+   },
    {
     "date": "2026-12-19",
     "image": "https://i2.ytimg.com/vi/-53JMBAp4hM/hqdefault.jpg",
@@ -5213,62 +5389,6 @@
     "platform": "youtube",
     "title": "Prozente als Anteile einfach erklärt | Mathe Klasse 6 | Förderstunde Mathe",
     "url": "https://www.youtube.com/watch?v=ersXtU36oJQ"
-   },
-   {
-    "date": "2026-12-19",
-    "image": "https://i4.ytimg.com/vi/o10Klf1kMVk/hqdefault.jpg",
-    "platform": "youtube",
-    "title": "Warum sehe ich, was nicht leuchtet? Sehen und Licht mit dem Dunkelkasten erklärt (Klasse 5–7)",
-    "url": "https://www.youtube.com/watch?v=o10Klf1kMVk"
-   },
-   {
-    "date": "2026-12-19",
-    "image": "https://i3.ytimg.com/vi/RKUgy_eAE0A/hqdefault.jpg",
-    "platform": "youtube",
-    "title": "Flipped Classroom: Und wenn die Hälfte das Video nicht gesehen hat?",
-    "url": "https://www.youtube.com/shorts/RKUgy_eAE0A"
-   },
-   {
-    "date": "2026-12-18",
-    "image": "https://i1.ytimg.com/vi/xqxvBgeBHLg/hqdefault.jpg",
-    "platform": "youtube",
-    "title": "Finde den Fehler: 30 % von 50 € = 1500 €? | Prozentrechnung #Shorts",
-    "url": "https://www.youtube.com/shorts/xqxvBgeBHLg"
-   },
-   {
-    "date": "2026-12-18",
-    "image": "https://i1.ytimg.com/vi/pJJTpfMEXnE/hqdefault.jpg",
-    "platform": "youtube",
-    "title": "Martin Schindler checkt 114 bei der Darts-WM: Wie würdest du checken?",
-    "url": "https://www.youtube.com/shorts/pJJTpfMEXnE"
-   },
-   {
-    "date": "2026-12-18",
-    "image": "https://i4.ytimg.com/vi/cQSYQs-uGfY/hqdefault.jpg",
-    "platform": "youtube",
-    "title": "Ein Wort, zwei Gegenteile: »umfahren« | Trennbare Verben einfach erklärt",
-    "url": "https://www.youtube.com/shorts/cQSYQs-uGfY"
-   },
-   {
-    "date": "2026-12-18",
-    "image": "https://i1.ytimg.com/vi/dicrhHKs6d4/hqdefault.jpg",
-    "platform": "youtube",
-    "title": "Finde den Fehler: 8 kg 30 g = 8,3 kg? | Größen umrechnen #Shorts",
-    "url": "https://www.youtube.com/shorts/dicrhHKs6d4"
-   },
-   {
-    "date": "2026-12-18",
-    "image": "https://i1.ytimg.com/vi/PbmV-W3Vzj0/hqdefault.jpg",
-    "platform": "youtube",
-    "title": "Prozentwert berechnen einfach erklärt | Mathe Klasse 7 | Förderstunde Mathe",
-    "url": "https://www.youtube.com/watch?v=PbmV-W3Vzj0"
-   },
-   {
-    "date": "2026-12-18",
-    "image": "https://i4.ytimg.com/vi/W1YF0REKInQ/hqdefault.jpg",
-    "platform": "youtube",
-    "title": "Größen umrechnen einfach erklärt | Mathe Klasse 6 | Förderstunde Mathe",
-    "url": "https://www.youtube.com/watch?v=W1YF0REKInQ"
    }
   ]
  },
@@ -5278,8 +5398,8 @@
    "count": 3
   },
   "materialnest.de": {
-   "at": "2026-12-20T10:52:20+00:00",
-   "count": 7
+   "at": "2026-12-21T13:01:31+00:00",
+   "count": 12
   }
  },
  "pages": {
@@ -8528,6 +8648,136 @@
    "last_modified": null,
    "lastmod": "2026-12-07T00:00:00.000Z",
    "title": "Paket Band Brüche · Förderstunde Mathe"
+  },
+  "https://materialnest.de/foerderstunde-mathe/ge0": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2655635/geometrie-check-klasse-5-6-kurzdiagnose-mit-auswertungsraster-winkel-vierecke-symmetrie-flaeche-quader"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-21T13:01:31+00:00",
+   "hash": "524195b0e7f1851273ab",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-21T13:01:31+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-07T00:00:00.000Z",
+   "title": "Geometrie-Check · Förderstunde Mathe"
+  },
+  "https://materialnest.de/foerderstunde-mathe/ge1": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2655652/winkel-verstehen-und-schaetzen-foerderstunde-mathe-klasse-5-6-die-groesse-ist-die-drehung"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-21T13:01:31+00:00",
+   "hash": "9b83ec9da1b1f9d8122d",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-21T13:01:31+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-07T00:00:00.000Z",
+   "title": "Stunde 1: Winkel verstehen und schätzen · Förderstunde Mathe"
+  },
+  "https://materialnest.de/foerderstunde-mathe/ge2": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2655669/winkel-messen-und-zeichnen-foerderstunde-mathe-klasse-5-6-erst-schaetzen-dann-die-skala-mit-der-0"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-21T13:01:31+00:00",
+   "hash": "bb67135ee8e692bc0425",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-21T13:01:31+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-07T00:00:00.000Z",
+   "title": "Stunde 2: Winkel messen und zeichnen · Förderstunde Mathe"
+  },
+  "https://materialnest.de/foerderstunde-mathe/ge3": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2655684/parallel-senkrecht-und-vierecke-foerderstunde-mathe-klasse-5-6-mit-dem-geodreieck-pruefen-und-ordnen"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-21T13:01:31+00:00",
+   "hash": "b3a16bbd558bf49484ea",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-21T13:01:31+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-07T00:00:00.000Z",
+   "title": "Stunde 3: Parallel, senkrecht und Vierecke · Förderstunde Mathe"
+  },
+  "https://materialnest.de/foerderstunde-mathe/ge4": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2655701/symmetrie-und-spiegeln-foerderstunde-mathe-klasse-5-6-gleich-weit-von-der-achse-auch-schraeg"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-21T13:01:31+00:00",
+   "hash": "bc22bf5d2bb3712456f2",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-21T13:01:31+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-07T00:00:00.000Z",
+   "title": "Stunde 4: Symmetrie und Spiegeln · Förderstunde Mathe"
+  },
+  "https://materialnest.de/foerderstunde-mathe/ge5": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2655718/vom-kaestchen-zum-quadratzentimeter-foerderstunde-mathe-klasse-5-6-4-kaestchen-sind-1-cm2"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-21T13:01:31+00:00",
+   "hash": "0729506fbb9b55508fdd",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-21T13:01:31+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-07T00:00:00.000Z",
+   "title": "Stunde 5: Vom Kästchen zum Quadratzentimeter · Förderstunde Mathe"
+  },
+  "https://materialnest.de/foerderstunde-mathe/ge6": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2655730/rechteck-und-zusammengesetzte-figuren-foerderstunde-mathe-klasse-5-6-erst-die-reihen-sehen"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-21T13:01:31+00:00",
+   "hash": "c5ec3d01d9432aa8b8e0",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-21T13:01:31+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-07T00:00:00.000Z",
+   "title": "Stunde 6: Rechteck und zusammengesetzte Figuren · Förderstunde Mathe"
+  },
+  "https://materialnest.de/foerderstunde-mathe/ge7": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2655751/flaecheneinheiten-umwandeln-foerderstunde-mathe-klasse-5-6-die-100-am-quadrat-sehen"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-21T13:01:31+00:00",
+   "hash": "948e7c3eb9baf81f60b0",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-21T13:01:31+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-07T00:00:00.000Z",
+   "title": "Stunde 7: Flächeneinheiten umwandeln · Förderstunde Mathe"
+  },
+  "https://materialnest.de/foerderstunde-mathe/ge8": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2655770/quader-und-wuerfel-foerderstunde-mathe-klasse-5-6-volumen-in-schichten-oberflaeche-am-netz"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-21T13:01:31+00:00",
+   "hash": "c4cd313f2aae075261c0",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-21T13:01:31+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-07T00:00:00.000Z",
+   "title": "Stunde 8: Quader und Würfel · Förderstunde Mathe"
+  },
+  "https://materialnest.de/foerderstunde-mathe/gep": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2655810/foerderstunde-mathe-geometrie-klasse-5-6-geometrie-check-8-druckfertige-foerderstunden-paket"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-21T13:01:31+00:00",
+   "hash": "c42a227fdac803feaf64",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-21T13:01:31+00:00",
+   "last_modified": null,
+   "lastmod": "2026-12-07T00:00:00.000Z",
+   "title": "Paket Band Geometrie · Förderstunde Mathe"
   },
   "https://materialnest.de/foerderstunde-mathe/gl0": {
    "eduki_links": [
@@ -12760,6 +13010,32 @@
    "last_modified": null,
    "lastmod": "2026-11-27T00:00:00.000Z",
    "title": "Sprachenbrücke Türkisch · Satzklammer"
+  },
+  "https://materialnest.de/satzklammer/skw34": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2654565/wortarten-klasse-3-4-mit-proben-bestimmen-nomen-verb-adjektiv-artikel-pronomen-satzklammer"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-21T13:01:31+00:00",
+   "hash": "d40bcba644cb9a1f4537",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-21T13:01:31+00:00",
+   "last_modified": null,
+   "lastmod": "2026-11-27T00:00:00.000Z",
+   "title": "Wortarten: Was das Wort im Satz tut · Satzklammer"
+  },
+  "https://materialnest.de/satzklammer/skw56": {
+   "eduki_links": [
+    "https://eduki.com/de/material/2654610/wortarten-klasse-5-6-mit-proben-bestimmen-pronomen-praeposition-konjunktion-adverb-satzklammer"
+   ],
+   "etag": null,
+   "first_seen": "2026-12-21T13:01:31+00:00",
+   "hash": "40e007063881a62aae4d",
+   "host": "materialnest.de",
+   "last_changed": "2026-12-21T13:01:31+00:00",
+   "last_modified": null,
+   "lastmod": "2026-11-27T00:00:00.000Z",
+   "title": "Wortarten: Was das Wort im Satz tut · Satzklammer"
   },
   "https://materialnest.de/werkzeug/klassen-mobile/index.html": {
    "eduki_links": [],
