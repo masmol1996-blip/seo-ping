@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T12:21:46+00:00",
+  "generated_at": "2026-12-24T12:30:28+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -50,7 +50,7 @@
       "description": "Wissenschaftliche Veröffentlichungen"
     }
   ],
-  "eduki_material_count": 509,
+  "eduki_material_count": 543,
   "sections": [
     {
       "platform": "materialnest",
@@ -58,87 +58,87 @@
       "items": [
         {
           "platform": "materialnest",
-          "title": "Geometrie-Check · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/ge0",
-          "date": "2026-12-21",
-          "eduki_url": "https://eduki.com/de/material/2655635/geometrie-check-klasse-5-6-kurzdiagnose-mit-auswertungsraster-winkel-vierecke-symmetrie-flaeche-quader"
+          "title": "Raum als dritter Erzieher · Erzieherausbildung · Raum für Aufmerksamkeit",
+          "url": "https://materialnest.de/raum-fuer-aufmerksamkeit/r07",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667583/raum-als-dritter-erzieher-lernsituation"
         },
         {
           "platform": "materialnest",
-          "title": "Stunde 1: Winkel verstehen und schätzen · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/ge1",
-          "date": "2026-12-21",
-          "eduki_url": "https://eduki.com/de/material/2655652/winkel-verstehen-und-schaetzen-foerderstunde-mathe-klasse-5-6-die-groesse-ist-die-drehung"
+          "title": "Wer spielt mit wem? · Erzieherausbildung · Raum für Aufmerksamkeit",
+          "url": "https://materialnest.de/raum-fuer-aufmerksamkeit/r09",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2668468/wer-spielt-mit-wem-soziogramm-und-gruppenprozesse-in-der-kita-lernsituation"
         },
         {
           "platform": "materialnest",
-          "title": "Stunde 2: Winkel messen und zeichnen · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/ge2",
-          "date": "2026-12-21",
-          "eduki_url": "https://eduki.com/de/material/2655669/winkel-messen-und-zeichnen-foerderstunde-mathe-klasse-5-6-erst-schaetzen-dann-die-skala-mit-der-0"
+          "title": "Raum und Gruppe im Paket · Erzieherausbildung · Raum für Aufmerksamkeit",
+          "url": "https://materialnest.de/raum-fuer-aufmerksamkeit/r10",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2668848/erzieherausbildung-zwei-lernsituationen-im-paket-raum-und-gruppe"
         },
         {
           "platform": "materialnest",
-          "title": "Stunde 3: Parallel, senkrecht und Vierecke · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/ge3",
-          "date": "2026-12-21",
-          "eduki_url": "https://eduki.com/de/material/2655684/parallel-senkrecht-und-vierecke-foerderstunde-mathe-klasse-5-6-mit-dem-geodreieck-pruefen-und-ordnen"
+          "title": "Ein Raum, vier Höhen (gratis) · Erzieherausbildung · Raum für Aufmerksamkeit",
+          "url": "https://materialnest.de/raum-fuer-aufmerksamkeit/r08",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667574/erzieherausbildung-ein-raum-vier-hoehen"
         },
         {
           "platform": "materialnest",
-          "title": "Stunde 4: Symmetrie und Spiegeln · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/ge4",
-          "date": "2026-12-21",
-          "eduki_url": "https://eduki.com/de/material/2655701/symmetrie-und-spiegeln-foerderstunde-mathe-klasse-5-6-gleich-weit-von-der-achse-auch-schraeg"
+          "title": "Fasching für alle: Sieben Kostüme, ein Fest · Klasse 3/4 · Soziales Lernen · Nebenan",
+          "url": "https://materialnest.de/nebenan/nfas34",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2640794/fasching-fuer-alle-sieben-kostueme-ein-fest-kostueme-ohne-klischee-kosten-mitfeiern-klasse-3-4"
         },
         {
           "platform": "materialnest",
-          "title": "Stunde 5: Vom Kästchen zum Quadratzentimeter · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/ge5",
-          "date": "2026-12-21",
-          "eduki_url": "https://eduki.com/de/material/2655718/vom-kaestchen-zum-quadratzentimeter-foerderstunde-mathe-klasse-5-6-4-kaestchen-sind-1-cm2"
+          "title": "Fasching für alle: Sieben Kostüme, ein Fest · Klasse 5/6 · Soziales Lernen · Nebenan",
+          "url": "https://materialnest.de/nebenan/nfas56",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2640815/fasching-fuer-alle-sieben-kostueme-ein-fest-kostueme-ohne-klischee-kosten-mitfeiern-klasse-5-6"
         },
         {
           "platform": "materialnest",
-          "title": "Stunde 6: Rechteck und zusammengesetzte Figuren · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/ge6",
-          "date": "2026-12-21",
-          "eduki_url": "https://eduki.com/de/material/2655730/rechteck-und-zusammengesetzte-figuren-foerderstunde-mathe-klasse-5-6-erst-die-reihen-sehen"
+          "title": "Februar-Paket Klasse 3/4 · Fasching und Ramadan · Soziales Lernen · Nebenan",
+          "url": "https://materialnest.de/nebenan/nfeb34",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2641014/fasching-und-ramadan-paket-februar-nebenan-kostueme-ohne-klischee-fastenmonat-ohne-sonderrolle-klasse-3-4"
         },
         {
           "platform": "materialnest",
-          "title": "Stunde 7: Flächeneinheiten umwandeln · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/ge7",
-          "date": "2026-12-21",
-          "eduki_url": "https://eduki.com/de/material/2655751/flaecheneinheiten-umwandeln-foerderstunde-mathe-klasse-5-6-die-100-am-quadrat-sehen"
+          "title": "Februar-Paket Klasse 5/6 · Fasching und Ramadan · Soziales Lernen · Nebenan",
+          "url": "https://materialnest.de/nebenan/nfeb56",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2641021/fasching-und-ramadan-paket-februar-nebenan-kostueme-ohne-klischee-fastenmonat-ohne-sonderrolle-klasse-5-6"
         },
         {
           "platform": "materialnest",
-          "title": "Stunde 8: Quader und Würfel · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/ge8",
-          "date": "2026-12-21",
-          "eduki_url": "https://eduki.com/de/material/2655770/quader-und-wuerfel-foerderstunde-mathe-klasse-5-6-volumen-in-schichten-oberflaeche-am-netz"
+          "title": "Gesamtpaket Klasse 5 · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/fg5",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667956/rechnen-und-geometrie-klasse-5-gesamtpaket-mit-2-checks-16-foerderstunden-foerderstunde-mathe"
         },
         {
           "platform": "materialnest",
-          "title": "Paket Band Geometrie · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/gep",
-          "date": "2026-12-21",
-          "eduki_url": "https://eduki.com/de/material/2655810/foerderstunde-mathe-geometrie-klasse-5-6-geometrie-check-8-druckfertige-foerderstunden-paket"
+          "title": "Rechen-Check (gratis) · Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/zr0",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667723/rechen-check-klasse-5-kurzdiagnose-mit-auswertungsraster-grosse-zahlen-terme-teiler-massstab"
         },
         {
           "platform": "materialnest",
-          "title": "Wortarten: Was das Wort im Satz tut · Satzklammer",
-          "url": "https://materialnest.de/satzklammer/skw34",
-          "date": "2026-12-21",
-          "eduki_url": "https://eduki.com/de/material/2654565/wortarten-klasse-3-4-mit-proben-bestimmen-nomen-verb-adjektiv-artikel-pronomen-satzklammer"
+          "title": "Große Zahlen · Klasse 5 · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/zr1",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667741/grosse-zahlen-foerderstunde-mathe-klasse-5-bis-zur-billion-lesen-schreiben-und-sinnvoll-runden"
         },
         {
           "platform": "materialnest",
-          "title": "Wortarten: Was das Wort im Satz tut · Satzklammer",
-          "url": "https://materialnest.de/satzklammer/skw56",
-          "date": "2026-12-21",
-          "eduki_url": "https://eduki.com/de/material/2654610/wortarten-klasse-5-6-mit-proben-bestimmen-pronomen-praeposition-konjunktion-adverb-satzklammer"
+          "title": "Rechenbaum und Fachwörter · Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/zr2",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667744/rechenbaum-und-fachwoerter-foerderstunde-mathe-klasse-5-summe-differenz-produkt-quotient"
         }
       ]
     },
@@ -146,6 +146,27 @@
       "platform": "youtube",
       "title": "Neue Videos auf YouTube",
       "items": [
+        {
+          "platform": "youtube",
+          "title": "Finde den Fehler: −24 ist größer als −18? | Negative Zahlen ordnen #Shorts",
+          "url": "https://www.youtube.com/shorts/E0CJJEKHEU8",
+          "date": "2026-12-23",
+          "image": "https://i2.ytimg.com/vi/E0CJJEKHEU8/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Wer trug dieses Gesicht aus Eisen? #Geschichte",
+          "url": "https://www.youtube.com/shorts/KUnByF8-He0",
+          "date": "2026-12-23",
+          "image": "https://i4.ytimg.com/vi/KUnByF8-He0/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Negative Zahlen ordnen einfach erklärt | Mathe Klasse 7 | Förderstunde Mathe",
+          "url": "https://www.youtube.com/watch?v=OHYTjMVCqbg",
+          "date": "2026-12-23",
+          "image": "https://i4.ytimg.com/vi/OHYTjMVCqbg/hqdefault.jpg"
+        },
         {
           "platform": "youtube",
           "title": "Varusschlacht: Lag das Schlachtfeld wirklich in Kalkriese? | Doku",
@@ -208,27 +229,6 @@
           "url": "https://www.youtube.com/watch?v=DStFcb7DtTc",
           "date": "2026-12-21",
           "image": "https://i1.ytimg.com/vi/DStFcb7DtTc/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Italienisch: Warum „lo zaino“? Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/DI9WGbwed44",
-          "date": "2026-12-21",
-          "image": "https://i1.ytimg.com/vi/DI9WGbwed44/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Finde den Fehler: 120 € mit 20 % Rabatt = 100 €? | Rabatt berechnen #Shorts",
-          "url": "https://www.youtube.com/shorts/GPdn4B4sv3E",
-          "date": "2026-12-20",
-          "image": "https://i4.ytimg.com/vi/GPdn4B4sv3E/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Finde den Fehler: Mittelwert von 5, 0, 7, 0 = 6? | Mittelwert #Shorts",
-          "url": "https://www.youtube.com/shorts/thnHQDcLN4M",
-          "date": "2026-12-20",
-          "image": "https://i1.ytimg.com/vi/thnHQDcLN4M/hqdefault.jpg"
         }
       ]
     },
