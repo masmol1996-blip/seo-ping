@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T12:30:28+00:00",
+  "generated_at": "2026-12-25T12:15:51+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -58,62 +58,6 @@
       "items": [
         {
           "platform": "materialnest",
-          "title": "Raum als dritter Erzieher · Erzieherausbildung · Raum für Aufmerksamkeit",
-          "url": "https://materialnest.de/raum-fuer-aufmerksamkeit/r07",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667583/raum-als-dritter-erzieher-lernsituation"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Wer spielt mit wem? · Erzieherausbildung · Raum für Aufmerksamkeit",
-          "url": "https://materialnest.de/raum-fuer-aufmerksamkeit/r09",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2668468/wer-spielt-mit-wem-soziogramm-und-gruppenprozesse-in-der-kita-lernsituation"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Raum und Gruppe im Paket · Erzieherausbildung · Raum für Aufmerksamkeit",
-          "url": "https://materialnest.de/raum-fuer-aufmerksamkeit/r10",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2668848/erzieherausbildung-zwei-lernsituationen-im-paket-raum-und-gruppe"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Ein Raum, vier Höhen (gratis) · Erzieherausbildung · Raum für Aufmerksamkeit",
-          "url": "https://materialnest.de/raum-fuer-aufmerksamkeit/r08",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667574/erzieherausbildung-ein-raum-vier-hoehen"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Fasching für alle: Sieben Kostüme, ein Fest · Klasse 3/4 · Soziales Lernen · Nebenan",
-          "url": "https://materialnest.de/nebenan/nfas34",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2640794/fasching-fuer-alle-sieben-kostueme-ein-fest-kostueme-ohne-klischee-kosten-mitfeiern-klasse-3-4"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Fasching für alle: Sieben Kostüme, ein Fest · Klasse 5/6 · Soziales Lernen · Nebenan",
-          "url": "https://materialnest.de/nebenan/nfas56",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2640815/fasching-fuer-alle-sieben-kostueme-ein-fest-kostueme-ohne-klischee-kosten-mitfeiern-klasse-5-6"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Februar-Paket Klasse 3/4 · Fasching und Ramadan · Soziales Lernen · Nebenan",
-          "url": "https://materialnest.de/nebenan/nfeb34",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2641014/fasching-und-ramadan-paket-februar-nebenan-kostueme-ohne-klischee-fastenmonat-ohne-sonderrolle-klasse-3-4"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Februar-Paket Klasse 5/6 · Fasching und Ramadan · Soziales Lernen · Nebenan",
-          "url": "https://materialnest.de/nebenan/nfeb56",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2641021/fasching-und-ramadan-paket-februar-nebenan-kostueme-ohne-klischee-fastenmonat-ohne-sonderrolle-klasse-5-6"
-        },
-        {
-          "platform": "materialnest",
           "title": "Gesamtpaket Klasse 5 · Förderstunde Mathe",
           "url": "https://materialnest.de/foerderstunde-mathe/fg5",
           "date": "2026-12-24",
@@ -139,6 +83,62 @@
           "url": "https://materialnest.de/foerderstunde-mathe/zr2",
           "date": "2026-12-24",
           "eduki_url": "https://eduki.com/de/material/2667744/rechenbaum-und-fachwoerter-foerderstunde-mathe-klasse-5-summe-differenz-produkt-quotient"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Punkt vor Strich, Klammer zuerst · Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/zr3",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667746/punkt-vor-strich-klammer-zuerst-foerderstunde-mathe-klasse-5-in-der-richtigen-reihenfolge-rechnen"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Geschickt rechnen · Klasse 5 · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/zr4",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667749/geschickt-rechnen-foerderstunde-mathe-klasse-5-rechengesetze-zum-tauschen-verbinden-zerlegen"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Schriftlich mal und geteilt · Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/zr5",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667787/schriftlich-mal-und-geteilt-foerderstunde-mathe-klasse-5-durch-zweistellige-zahlen-teilen"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Teiler und Vielfache · Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/zr6",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667789/teiler-und-vielfache-foerderstunde-mathe-klasse-5-teilbarkeitsregeln-fuer-2-3-5-und-10"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Primzahlen · Klasse 5 · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/zr7",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667790/primzahlen-foerderstunde-mathe-klasse-5-zahlen-mit-genau-zwei-teilern"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Maßstab · Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/zr8",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667793/massstab-foerderstunde-mathe-klasse-5-vom-plan-zur-wirklichkeit-und-zurueck"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Paket Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
+          "url": "https://materialnest.de/foerderstunde-mathe/zrp",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2667864/foerderstunde-mathe-zahlen-rechnen-klasse-5-rechen-check-8-druckfertige-foerderstunden-paket"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Gibt es Bielefeld? · Behauptungen prüfen · Klasse 7/8 · Deutsch",
+          "url": "https://materialnest.de/gibt-es-bielefeld/gb1",
+          "date": "2026-12-24",
+          "eduki_url": "https://eduki.com/de/material/2683587/fake-news-und-behauptungen-pruefen-klasse-7-8-gibt-es-bielefeld-quellen-vergleichen"
         }
       ]
     },
@@ -146,6 +146,13 @@
       "platform": "youtube",
       "title": "Neue Videos auf YouTube",
       "items": [
+        {
+          "platform": "youtube",
+          "title": "Wie wird aus dem Satz eine Frage? Ja-Nein-Fragen mit Wortkarten legen | Grammatik Grundschule",
+          "url": "https://www.youtube.com/shorts/esiVz8-8LaU",
+          "date": "2026-12-25",
+          "image": "https://i2.ytimg.com/vi/esiVz8-8LaU/hqdefault.jpg"
+        },
         {
           "platform": "youtube",
           "title": "Finde den Fehler: −24 ist größer als −18? | Negative Zahlen ordnen #Shorts",
@@ -222,13 +229,6 @@
           "url": "https://www.youtube.com/watch?v=1A85WpRQdgI",
           "date": "2026-12-21",
           "image": "https://i2.ytimg.com/vi/1A85WpRQdgI/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Kreisdiagramme einfach erklärt | Mathe Klasse 6 | Förderstunde Mathe",
-          "url": "https://www.youtube.com/watch?v=DStFcb7DtTc",
-          "date": "2026-12-21",
-          "image": "https://i1.ytimg.com/vi/DStFcb7DtTc/hqdefault.jpg"
         }
       ]
     },
