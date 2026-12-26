@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T12:15:51+00:00",
+  "generated_at": "2026-12-26T11:42:40+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -56,6 +56,12 @@
       "platform": "materialnest",
       "title": "Neu bei Materialnest",
       "items": [
+        {
+          "platform": "materialnest",
+          "title": "Kaiserkrönung Karls des Großen: Quellenvergleich für Klasse 6 und 7",
+          "url": "https://materialnest.de/ratgeber/kaiserkroenung-karl-der-grosse",
+          "date": "2026-12-26"
+        },
         {
           "platform": "materialnest",
           "title": "Gesamtpaket Klasse 5 · Förderstunde Mathe",
@@ -132,13 +138,6 @@
           "url": "https://materialnest.de/foerderstunde-mathe/zrp",
           "date": "2026-12-24",
           "eduki_url": "https://eduki.com/de/material/2667864/foerderstunde-mathe-zahlen-rechnen-klasse-5-rechen-check-8-druckfertige-foerderstunden-paket"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Gibt es Bielefeld? · Behauptungen prüfen · Klasse 7/8 · Deutsch",
-          "url": "https://materialnest.de/gibt-es-bielefeld/gb1",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2683587/fake-news-und-behauptungen-pruefen-klasse-7-8-gibt-es-bielefeld-quellen-vergleichen"
         }
       ]
     },
@@ -146,6 +145,27 @@
       "platform": "youtube",
       "title": "Neue Videos auf YouTube",
       "items": [
+        {
+          "platform": "youtube",
+          "title": "800 oder 801: Wann wurde Karl der Große Kaiser? #Geschichte",
+          "url": "https://www.youtube.com/shorts/BgaTlSe1C94",
+          "date": "2026-12-25",
+          "image": "https://i3.ytimg.com/vi/BgaTlSe1C94/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Trug Karl der Große diese Krone? #Geschichte",
+          "url": "https://www.youtube.com/shorts/hQ4FIG2OVgw",
+          "date": "2026-12-25",
+          "image": "https://i1.ytimg.com/vi/hQ4FIG2OVgw/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Karl der Große: Die Kaiserkrönung, die er angeblich nicht wollte | Doku",
+          "url": "https://www.youtube.com/watch?v=oY1mc8Trasg",
+          "date": "2026-12-25",
+          "image": "https://i4.ytimg.com/vi/oY1mc8Trasg/hqdefault.jpg"
+        },
         {
           "platform": "youtube",
           "title": "Wie wird aus dem Satz eine Frage? Ja-Nein-Fragen mit Wortkarten legen | Grammatik Grundschule",
@@ -208,27 +228,6 @@
           "url": "https://www.youtube.com/shorts/BC8Q_tEhLfc",
           "date": "2026-12-22",
           "image": "https://i3.ytimg.com/vi/BC8Q_tEhLfc/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Finde den Fehler: 200 € zu 4 % = 4 € Zinsen? | Zinsrechnung #Shorts",
-          "url": "https://www.youtube.com/shorts/gv9TnWTxJjo",
-          "date": "2026-12-21",
-          "image": "https://i4.ytimg.com/vi/gv9TnWTxJjo/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Finde den Fehler: 5 % vom Kreis = 1800°? | Kreisdiagramme #Shorts",
-          "url": "https://www.youtube.com/shorts/HDmw_DDbClE",
-          "date": "2026-12-21",
-          "image": "https://i1.ytimg.com/vi/HDmw_DDbClE/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Zinsen einfach erklärt | Mathe Klasse 7 | Förderstunde Mathe",
-          "url": "https://www.youtube.com/watch?v=1A85WpRQdgI",
-          "date": "2026-12-21",
-          "image": "https://i2.ytimg.com/vi/1A85WpRQdgI/hqdefault.jpg"
         }
       ]
     },
