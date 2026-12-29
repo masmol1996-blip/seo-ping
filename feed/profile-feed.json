@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T14:22:01+00:00",
+  "generated_at": "2026-12-29T13:34:45+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -147,6 +147,34 @@
       "items": [
         {
           "platform": "youtube",
+          "title": "Wo steht das Fragewort? W-Fragen mit »wo« und »was« auf der Feldertafel | Grammatik Grundschule",
+          "url": "https://www.youtube.com/shorts/yYwBcmCjgfI",
+          "date": "2026-12-29",
+          "image": "https://i2.ytimg.com/vi/yYwBcmCjgfI/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Woran merken Sie, ob ein Kind in der Klasse dazugehört? Drei Fragen",
+          "url": "https://www.youtube.com/shorts/OVWlr1lbGpg",
+          "date": "2026-12-29",
+          "image": "https://i4.ytimg.com/vi/OVWlr1lbGpg/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Finde den Fehler: 7 − (−2) = 5? | Minus und Minus #Shorts",
+          "url": "https://www.youtube.com/shorts/i4ZDnsxb6og",
+          "date": "2026-12-28",
+          "image": "https://i2.ytimg.com/vi/i4ZDnsxb6og/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Vorzeichen und Rechenzeichen einfach erklärt | Mathe Klasse 7 | Förderstunde Mathe",
+          "url": "https://www.youtube.com/watch?v=NOCwlW3OwW8",
+          "date": "2026-12-28",
+          "image": "https://i3.ytimg.com/vi/NOCwlW3OwW8/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
           "title": "„Schaut zu Hause das Video“ ist noch kein Flipped Classroom",
           "url": "https://www.youtube.com/shorts/bPwIcq8Neh8",
           "date": "2026-12-28",
@@ -200,34 +228,6 @@
           "url": "https://www.youtube.com/watch?v=xH4vNNA1r-M",
           "date": "2026-12-27",
           "image": "https://i1.ytimg.com/vi/xH4vNNA1r-M/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Pompeji und der Vesuv: Das Rätsel an der Wand | Doku",
-          "url": "https://www.youtube.com/watch?v=BvKHkoTn_Rw",
-          "date": "2026-12-27",
-          "image": "https://i3.ytimg.com/vi/BvKHkoTn_Rw/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Warum dreht sich das Spinnrad? Die zwölf Raunächte – Wintergeschichte für Klasse 3–6",
-          "url": "https://www.youtube.com/shorts/YrjujQKh9lM",
-          "date": "2026-12-26",
-          "image": "https://i2.ytimg.com/vi/YrjujQKh9lM/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "800 oder 801: Wann wurde Karl der Große Kaiser? #Geschichte",
-          "url": "https://www.youtube.com/shorts/BgaTlSe1C94",
-          "date": "2026-12-25",
-          "image": "https://i3.ytimg.com/vi/BgaTlSe1C94/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Trug Karl der Große diese Krone? #Geschichte",
-          "url": "https://www.youtube.com/shorts/hQ4FIG2OVgw",
-          "date": "2026-12-25",
-          "image": "https://i1.ytimg.com/vi/hQ4FIG2OVgw/hqdefault.jpg"
         }
       ]
     },
