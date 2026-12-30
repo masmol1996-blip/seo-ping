@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T13:34:45+00:00",
+  "generated_at": "2026-12-30T12:52:41+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -50,7 +50,7 @@
       "description": "Wissenschaftliche Veröffentlichungen"
     }
   ],
-  "eduki_material_count": 543,
+  "eduki_material_count": 556,
   "sections": [
     {
       "platform": "materialnest",
@@ -58,86 +58,87 @@
       "items": [
         {
           "platform": "materialnest",
-          "title": "Kaiserkrönung Karls des Großen: Quellenvergleich für Klasse 6 und 7",
-          "url": "https://materialnest.de/ratgeber/kaiserkroenung-karl-der-grosse",
-          "date": "2026-12-26"
+          "title": "Zeit-Detektive · Aufgaben zur Zeitleiste · Klasse 3/4 · Sachunterricht · Zeitleiste und Zeit-Detektive",
+          "url": "https://materialnest.de/fundstueck-zeitleiste/zd34",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2519060/zeitleiste-klasse-3-4-zeit-detektive-24-forscherkarten-suchbild-und-legespiel-zur-zeitleiste-von-der-steinzeit-bis-heute"
         },
         {
           "platform": "materialnest",
-          "title": "Gesamtpaket Klasse 5 · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/fg5",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667956/rechnen-und-geometrie-klasse-5-gesamtpaket-mit-2-checks-16-foerderstunden-foerderstunde-mathe"
+          "title": "Zeit-Detektive · Zeitrechnung vor und nach Christus · Klasse 5/6 · Geschichte · Zeitleiste und Zeit-Detektive",
+          "url": "https://materialnest.de/fundstueck-zeitleiste/zd56",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2519072/zeitrechnung-geschichte-klasse-5-6-zeit-detektive-vor-und-nach-christus-jahrhunderte-suchbild-und-legespiel"
         },
         {
           "platform": "materialnest",
-          "title": "Rechen-Check (gratis) · Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/zr0",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667723/rechen-check-klasse-5-kurzdiagnose-mit-auswertungsraster-grosse-zahlen-terme-teiler-massstab"
+          "title": "Wie True Crime erzählt · True Crime und Podcast · Klasse 8–10 · Deutsch · Beweisstück",
+          "url": "https://materialnest.de/beweisstueck/bs1",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2633098/true-crime-im-deutschunterricht-klasse-8-10-podcast-untersuchen-belegt-erzaehlt-oder-erfunden-2"
         },
         {
           "platform": "materialnest",
-          "title": "Große Zahlen · Klasse 5 · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/zr1",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667741/grosse-zahlen-foerderstunde-mathe-klasse-5-bis-zur-billion-lesen-schreiben-und-sinnvoll-runden"
+          "title": "Wer fehlt in der Geschichte? · Perspektiven und Medienkritik · Klasse 8–10 · Deutsch · Beweisstück",
+          "url": "https://materialnest.de/beweisstueck/bs2",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2633114/medienkritik-klasse-8-10-true-crime-wer-fehlt-in-der-geschichte-perspektiven-und-leerstellen-2"
         },
         {
           "platform": "materialnest",
-          "title": "Rechenbaum und Fachwörter · Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/zr2",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667744/rechenbaum-und-fachwoerter-foerderstunde-mathe-klasse-5-summe-differenz-produkt-quotient"
+          "title": "Was darf Berichterstattung? · Pressekodex und Medienethik · Klasse 8–10 · Deutsch · Beweisstück",
+          "url": "https://materialnest.de/beweisstueck/bs3",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2633122/pressekodex-und-medienethik-klasse-8-10-was-darf-berichterstattung-stellungnahme-schreiben-2"
         },
         {
           "platform": "materialnest",
-          "title": "Punkt vor Strich, Klammer zuerst · Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/zr3",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667746/punkt-vor-strich-klammer-zuerst-foerderstunde-mathe-klasse-5-in-der-richtigen-reihenfolge-rechnen"
+          "title": "Selbst verantwortlich erzählen · Podcast-Skript schreiben · Klasse 8–10 · Deutsch · Beweisstück",
+          "url": "https://materialnest.de/beweisstueck/bs4",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2633130/podcast-skript-schreiben-klasse-8-10-true-crime-wahr-und-fair-erzaehlen-mit-quellenkritik-2"
         },
         {
           "platform": "materialnest",
-          "title": "Geschickt rechnen · Klasse 5 · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/zr4",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667749/geschickt-rechnen-foerderstunde-mathe-klasse-5-rechengesetze-zum-tauschen-verbinden-zerlegen"
+          "title": "Lehrkraftband zur Reihe · True Crime und Medienkritik · Klasse 8–10 · Deutsch · Beweisstück",
+          "url": "https://materialnest.de/beweisstueck/bsl",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2633138/true-crime-und-medienkritik-klasse-8-10-lehrkraftband-mit-klassenarbeit-raster-und-elternbrief-2"
         },
         {
           "platform": "materialnest",
-          "title": "Schriftlich mal und geteilt · Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/zr5",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667787/schriftlich-mal-und-geteilt-foerderstunde-mathe-klasse-5-durch-zweistellige-zahlen-teilen"
+          "title": "Montag startklar (gratis) · Lautlesetandem · Klasse 5/6 · Deutsch · Lautlesen",
+          "url": "https://materialnest.de/lautlesen/lt0",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2622826/lautlesetandem-klasse-5-6-kostenlos-lesefluessigkeit-in-drei-stufen"
         },
         {
           "platform": "materialnest",
-          "title": "Teiler und Vielfache · Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/zr6",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667789/teiler-und-vielfache-foerderstunde-mathe-klasse-5-teilbarkeitsregeln-fuer-2-3-5-und-10"
+          "title": "Trainingsstart · Lautlesetandem · Klasse 5/6 · Deutsch · Lautlesen",
+          "url": "https://materialnest.de/lautlesen/lt1",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2622873/lautlesetandem-klasse-5-6-heft-1-lesefluessigkeit-wochen-1-bis-5"
         },
         {
           "platform": "materialnest",
-          "title": "Primzahlen · Klasse 5 · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/zr7",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667790/primzahlen-foerderstunde-mathe-klasse-5-zahlen-mit-genau-zwei-teilern"
+          "title": "Dranbleiben · Lautlesetandem · Klasse 5/6 · Deutsch · Lautlesen",
+          "url": "https://materialnest.de/lautlesen/lt2",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2622899/lautlesetandem-klasse-5-6-heft-2-lesefluessigkeit-wochen-6-bis-10"
         },
         {
           "platform": "materialnest",
-          "title": "Maßstab · Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/zr8",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667793/massstab-foerderstunde-mathe-klasse-5-vom-plan-zur-wirklichkeit-und-zurueck"
+          "title": "Endspurt · Lautlesetandem · Klasse 5/6 · Deutsch · Lautlesen",
+          "url": "https://materialnest.de/lautlesen/lt3",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2622925/lautlesetandem-klasse-5-6-heft-3-lesefluessigkeit-wochen-11-bis-15"
         },
         {
           "platform": "materialnest",
-          "title": "Paket Zahlen & Rechnen · Klasse 5 · Förderstunde Mathe",
-          "url": "https://materialnest.de/foerderstunde-mathe/zrp",
-          "date": "2026-12-24",
-          "eduki_url": "https://eduki.com/de/material/2667864/foerderstunde-mathe-zahlen-rechnen-klasse-5-rechen-check-8-druckfertige-foerderstunden-paket"
+          "title": "Die Reihe im Blick · Lautlesetandem · Klasse 5/6 · Deutsch · Lautlesen",
+          "url": "https://materialnest.de/lautlesen/ltl",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2633071/lautlesetandem-klasse-5-6-lehrkraftband-mit-messtexten-und-loesungen-2"
         }
       ]
     },
@@ -145,6 +146,27 @@
       "platform": "youtube",
       "title": "Neue Videos auf YouTube",
       "items": [
+        {
+          "platform": "youtube",
+          "title": "Zwei Fragen zum Erklärvideo: die Video-Karte",
+          "url": "https://www.youtube.com/shorts/ePNT6blGGA0",
+          "date": "2026-12-30",
+          "image": "https://i2.ytimg.com/vi/ePNT6blGGA0/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Finde den Fehler: (−2) · (−11) = −22? | Minus mal Minus #Shorts",
+          "url": "https://www.youtube.com/shorts/pfOjoPEiEzw",
+          "date": "2026-12-29",
+          "image": "https://i1.ytimg.com/vi/pfOjoPEiEzw/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Negative Zahlen multiplizieren und dividieren einfach erklärt | Mathe Klasse 7 | Förderstunde Mathe",
+          "url": "https://www.youtube.com/watch?v=FlhP8hGrcT4",
+          "date": "2026-12-29",
+          "image": "https://i3.ytimg.com/vi/FlhP8hGrcT4/hqdefault.jpg"
+        },
         {
           "platform": "youtube",
           "title": "Wo steht das Fragewort? W-Fragen mit »wo« und »was« auf der Feldertafel | Grammatik Grundschule",
@@ -207,27 +229,6 @@
           "url": "https://www.youtube.com/watch?v=uQLDMThqooU",
           "date": "2026-12-27",
           "image": "https://i2.ytimg.com/vi/uQLDMThqooU/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Weil-Sätze bilden – das Verb wandert ans Ende | Krabbe Klara · Werkstatt 6",
-          "url": "https://www.youtube.com/watch?v=ipdACSt0Iug",
-          "date": "2026-12-27",
-          "image": "https://i2.ytimg.com/vi/ipdACSt0Iug/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "An welchem Tag brach der Vesuv aus? #Geschichte",
-          "url": "https://www.youtube.com/shorts/eDn79oftaY8",
-          "date": "2026-12-27",
-          "image": "https://i2.ytimg.com/vi/eDn79oftaY8/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Negative Zahlen addieren und subtrahieren einfach erklärt | Mathe Klasse 7 | Förderstunde Mathe",
-          "url": "https://www.youtube.com/watch?v=xH4vNNA1r-M",
-          "date": "2026-12-27",
-          "image": "https://i1.ytimg.com/vi/xH4vNNA1r-M/hqdefault.jpg"
         }
       ]
     },
