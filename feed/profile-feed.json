@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T12:52:41+00:00",
+  "generated_at": "2026-12-31T13:09:34+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -58,20 +58,6 @@
       "items": [
         {
           "platform": "materialnest",
-          "title": "Zeit-Detektive · Aufgaben zur Zeitleiste · Klasse 3/4 · Sachunterricht · Zeitleiste und Zeit-Detektive",
-          "url": "https://materialnest.de/fundstueck-zeitleiste/zd34",
-          "date": "2026-12-30",
-          "eduki_url": "https://eduki.com/de/material/2519060/zeitleiste-klasse-3-4-zeit-detektive-24-forscherkarten-suchbild-und-legespiel-zur-zeitleiste-von-der-steinzeit-bis-heute"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Zeit-Detektive · Zeitrechnung vor und nach Christus · Klasse 5/6 · Geschichte · Zeitleiste und Zeit-Detektive",
-          "url": "https://materialnest.de/fundstueck-zeitleiste/zd56",
-          "date": "2026-12-30",
-          "eduki_url": "https://eduki.com/de/material/2519072/zeitrechnung-geschichte-klasse-5-6-zeit-detektive-vor-und-nach-christus-jahrhunderte-suchbild-und-legespiel"
-        },
-        {
-          "platform": "materialnest",
           "title": "Wie True Crime erzählt · True Crime und Podcast · Klasse 8–10 · Deutsch · Beweisstück",
           "url": "https://materialnest.de/beweisstueck/bs1",
           "date": "2026-12-30",
@@ -107,6 +93,27 @@
         },
         {
           "platform": "materialnest",
+          "title": "Zeit-Detektive · Aufgaben zur Zeitleiste · Klasse 3/4 · Sachunterricht · Zeitleiste und Zeit-Detektive",
+          "url": "https://materialnest.de/fundstueck-zeitleiste/zd34",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2519060/zeitleiste-klasse-3-4-zeit-detektive-24-forscherkarten-suchbild-und-legespiel-zur-zeitleiste-von-der-steinzeit-bis-heute"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Zeit-Detektive · Zeitrechnung vor und nach Christus · Klasse 5/6 · Geschichte · Zeitleiste und Zeit-Detektive",
+          "url": "https://materialnest.de/fundstueck-zeitleiste/zd56",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2519072/zeitrechnung-geschichte-klasse-5-6-zeit-detektive-vor-und-nach-christus-jahrhunderte-suchbild-und-legespiel"
+        },
+        {
+          "platform": "materialnest",
+          "title": "Der Schal am Zaun (gratis) · Leseband und Chorlesen · Klasse 3/4 · Deutsch · Lautlesen",
+          "url": "https://materialnest.de/lautlesen/lc0",
+          "date": "2026-12-30",
+          "eduki_url": "https://eduki.com/de/material/2622976/leseband-klasse-3-4-kostenlos-mitlesen-chorlesen-und-partnerlesen"
+        },
+        {
+          "platform": "materialnest",
           "title": "Montag startklar (gratis) · Lautlesetandem · Klasse 5/6 · Deutsch · Lautlesen",
           "url": "https://materialnest.de/lautlesen/lt0",
           "date": "2026-12-30",
@@ -132,13 +139,6 @@
           "url": "https://materialnest.de/lautlesen/lt3",
           "date": "2026-12-30",
           "eduki_url": "https://eduki.com/de/material/2622925/lautlesetandem-klasse-5-6-heft-3-lesefluessigkeit-wochen-11-bis-15"
-        },
-        {
-          "platform": "materialnest",
-          "title": "Die Reihe im Blick · Lautlesetandem · Klasse 5/6 · Deutsch · Lautlesen",
-          "url": "https://materialnest.de/lautlesen/ltl",
-          "date": "2026-12-30",
-          "eduki_url": "https://eduki.com/de/material/2633071/lautlesetandem-klasse-5-6-lehrkraftband-mit-messtexten-und-loesungen-2"
         }
       ]
     },
@@ -146,6 +146,34 @@
       "platform": "youtube",
       "title": "Neue Videos auf YouTube",
       "items": [
+        {
+          "platform": "youtube",
+          "title": "Warum heißt der Teutoburger Wald so? #Geschichte",
+          "url": "https://www.youtube.com/shorts/pjcieociPKI",
+          "date": "2026-12-31",
+          "image": "https://i1.ytimg.com/vi/pjcieociPKI/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Finde den Fehler: 6 − 4 · 2 = 4? | Punkt vor Strich #Shorts",
+          "url": "https://www.youtube.com/shorts/83SqIzuPWOU",
+          "date": "2026-12-30",
+          "image": "https://i1.ytimg.com/vi/83SqIzuPWOU/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Rechenausdrücke und Sachaufgaben einfach erklärt | Mathe Klasse 7 | Förderstunde Mathe",
+          "url": "https://www.youtube.com/watch?v=JZgQYkTiuPQ",
+          "date": "2026-12-30",
+          "image": "https://i3.ytimg.com/vi/JZgQYkTiuPQ/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
+          "title": "Warum durfte man in den Raunächten nicht spinnen? Schaurige Wintersage für Klasse 3–6",
+          "url": "https://www.youtube.com/shorts/fLx3lYK0I9g",
+          "date": "2026-12-30",
+          "image": "https://i3.ytimg.com/vi/fLx3lYK0I9g/hqdefault.jpg"
+        },
         {
           "platform": "youtube",
           "title": "Zwei Fragen zum Erklärvideo: die Video-Karte",
@@ -201,34 +229,6 @@
           "url": "https://www.youtube.com/shorts/bPwIcq8Neh8",
           "date": "2026-12-28",
           "image": "https://i3.ytimg.com/vi/bPwIcq8Neh8/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Bosnisch, Kroatisch, Serbisch: Wer steht auf Platz 2? Krabbe Klara vergleicht #Shorts",
-          "url": "https://www.youtube.com/shorts/YjwIpeR_qqQ",
-          "date": "2026-12-28",
-          "image": "https://i2.ytimg.com/vi/YjwIpeR_qqQ/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Napoleon war es nicht: Willkommen bei Materialnest",
-          "url": "https://www.youtube.com/watch?v=9kX8S2R2ROU",
-          "date": "2026-12-27",
-          "image": "https://i2.ytimg.com/vi/9kX8S2R2ROU/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Finde den Fehler: −6 + 2 = −8? | Negative Zahlen addieren #Shorts",
-          "url": "https://www.youtube.com/shorts/Kswk44XhSuo",
-          "date": "2026-12-27",
-          "image": "https://i4.ytimg.com/vi/Kswk44XhSuo/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "Weil-Sätze bilden – wo stehen Verb und Komma? | Krabbe Klara · Folge 6",
-          "url": "https://www.youtube.com/watch?v=uQLDMThqooU",
-          "date": "2026-12-27",
-          "image": "https://i2.ytimg.com/vi/uQLDMThqooU/hqdefault.jpg"
         }
       ]
     },
