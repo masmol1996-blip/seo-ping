@@ -1940,6 +1940,131 @@
    "status": 200,
    "verdict": "ok"
   },
+  "https://eduki.com/de/material/2585618/halbschriftlich-rechnen-bis-1000-klasse-3-4-in-schritten-ueber-den-hunderter-foerderstunde-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585621/hunderteruebergang-klasse-3-4-erst-zur-hunderterzahl-dann-weiter-foerderstunde-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585624/mal-und-geteilt-mit-zehnerzahlen-klasse-3-4-foerderstunde-mit-material-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585627/runden-und-ueberschlagen-bis-1000-klasse-3-4-welcher-nachbar-ist-naeher-foerderstunde-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585629/schriftlich-plus-und-minus-klasse-3-4-check-mit-beobachtung-zeigt-die-passende-foerderstunde-gratis-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585637/schriftlich-rechnen-stellen-untereinander-klasse-3-4-foerderstunde-mit-material-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585640/schriftliche-addition-mit-uebertrag-klasse-3-4-foerderstunde-mit-material-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585644/schriftliche-addition-mehrere-summanden-klasse-3-4-foerderstunde-mit-loesungen-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585646/schriftliche-subtraktion-entbuendeln-klasse-3-4-foerderstunde-mit-material-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585652/schriftliche-subtraktion-mit-null-klasse-3-4-foerderstunde-mit-material-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585653/schriftliche-subtraktion-ergaenzungsverfahren-klasse-3-4-foerderstunde-mit-material-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585660/ueberschlag-und-probe-klasse-3-4-eigene-fehler-selbst-finden-foerderstunde-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585664/kopfrechnen-oder-schriftlich-klasse-3-4-erst-schauen-dann-entscheiden-foerderstunde-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585669/zahlen-bis-zur-million-klasse-4-check-mit-beobachtung-zeigt-die-passende-foerderstunde-gratis-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585674/stellenwerttafel-bis-1-million-klasse-4-immer-drei-stellen-gehoeren-zusammen-foerderstunde-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585677/grosse-zahlen-sprechen-und-schreiben-klasse-4-foerderstunde-mit-loesungen-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585685/zahlenstrahl-bis-1-million-klasse-4-foerderstunde-mit-loesungen-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585691/runden-grosser-zahlen-klasse-4-die-ziffer-rechts-daneben-entscheidet-foerderstunde-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585694/rechnen-mit-stufenzahlen-klasse-4-mit-tausendern-rechnen-wie-mit-einern-foerderstunde-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585707/zweiersystem-klasse-4-buendeln-mit-2-statt-mit-10-foerderstunde-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585712/mal-und-geteilt-mit-grossen-zahlen-klasse-4-check-mit-beobachtung-zeigt-die-passende-foerderstunde-gratis-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585717/halbschriftlich-multiplizieren-klasse-4-jeder-teil-kommt-ins-malkreuz-foerderstunde-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585724/schriftliche-multiplikation-einstellig-klasse-4-foerderstunde-mit-loesungen-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585731/schriftliche-multiplikation-mehrstellig-klasse-4-erst-mal-20-dann-mal-6-foerderstunde-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
+  "https://eduki.com/de/material/2585736/halbschriftlich-dividieren-klasse-4-portion-fuer-portion-teilen-foerderstunde-1": {
+   "checked_at": "2027-01-01T13:42:34+00:00",
+   "status": 200,
+   "verdict": "ok"
+  },
   "https://eduki.com/de/material/2596442/kopfrechnen-klasse-3-4-an-der-dartscheibe-verdoppeln-verdreifachen-und-spiel-301-1": {
    "checked_at": "2026-12-13T19:58:01+00:00",
    "status": 200,
@@ -2367,11 +2492,6 @@
   },
   "https://www.youtube.com/shorts/OVWlr1lbGpg": {
    "checked_at": "2026-12-29T13:34:45+00:00",
-   "status": 200,
-   "verdict": "ok"
-  },
-  "https://www.youtube.com/shorts/bPwIcq8Neh8": {
-   "checked_at": "2026-12-28T14:22:01+00:00",
    "status": 200,
    "verdict": "ok"
   },
@@ -5282,6 +5402,13 @@
   "orcid": [],
   "youtube": [
    {
+    "date": "2027-01-01",
+    "image": "https://i1.ytimg.com/vi/T2OLyJdYRuk/hqdefault.jpg",
+    "platform": "youtube",
+    "title": "Was macht »weil« mit dem Verb? Weil-Sätze mit Wortkarten und Feldertafel | Grammatik Grundschule",
+    "url": "https://www.youtube.com/shorts/T2OLyJdYRuk"
+   },
+   {
     "date": "2026-12-31",
     "image": "https://i1.ytimg.com/vi/pjcieociPKI/hqdefault.jpg",
     "platform": "youtube",
@@ -5357,13 +5484,6 @@
     "platform": "youtube",
     "title": "Vorzeichen und Rechenzeichen einfach erklärt | Mathe Klasse 7 | Förderstunde Mathe",
     "url": "https://www.youtube.com/watch?v=NOCwlW3OwW8"
-   },
-   {
-    "date": "2026-12-28",
-    "image": "https://i3.ytimg.com/vi/bPwIcq8Neh8/hqdefault.jpg",
-    "platform": "youtube",
-    "title": "„Schaut zu Hause das Video“ ist noch kein Flipped Classroom",
-    "url": "https://www.youtube.com/shorts/bPwIcq8Neh8"
    }
   ]
  },
@@ -5842,7 +5962,7 @@
     "https://eduki.com/de/material/2565928/schreib-adventskalender-deutsch-klasse-5-6-24-erzaehlfunken-fuer-eine-eigene-wintergeschichte",
     "https://eduki.com/de/material/2566286/adventskalender-paket-klasse-3-6-8-kalender-mit-je-24-tuerchen-mathe-deutsch-sachunterricht-ki"
    ],
-   "etag": "\"4n97h5szic4efh\"",
+   "etag": "\"lmyja67qb54edh\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
    "hash": "2fde2f751dc4901ddff1",
    "host": "materialnest.de",
@@ -6009,7 +6129,7 @@
   },
   "https://materialnest.de/alle": {
    "eduki_links": [],
-   "etag": "\"nph177wdnp8mz1\"",
+   "etag": "\"5iyzrkck3t8mxe\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
    "hash": "5de842204918d1607d1e",
    "host": "materialnest.de",
@@ -9875,7 +9995,7 @@
     "https://eduki.com/de/material/2455393/altes-aegypten-grab-und-jenseits-kinderheft-und-lehrkraft-band-im-paket-klasse-3-4",
     "https://eduki.com/de/material/2455407/altes-aegypten-das-komplettpaket-fuer-klasse-3-4-4-kinderhefte-4-lehrkraft-baende-projekttag-und-fries"
    ],
-   "etag": "\"9k68xpwlfg63e8\"",
+   "etag": "\"7vh0qp08lh63g8\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
    "hash": "b6b1661d8650cf3810cb",
    "host": "materialnest.de",
@@ -10768,7 +10888,7 @@
     "https://eduki.com/de/material/2433520/roemisch-bauen-und-baden-mosaik-fussbodenheizung-oellampe-lehrkraft-band-klasse-3-4",
     "https://eduki.com/de/material/2433532/wie-die-roemer-schreiben-und-rechnen-wachstafel-griffel-rechenbrett-lehrkraft-band-klasse-3-4"
    ],
-   "etag": "\"53oryv5xfu47bk\"",
+   "etag": "\"6shivksefa479k\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
    "hash": "b75449884db46941d572",
    "host": "materialnest.de",
@@ -10925,7 +11045,7 @@
     "https://eduki.com/de/material/2423299/steinzeit-hoehlenmalerei-wie-in-lascaux-themenpaket-heft-lehrkraft-band-klasse-3-6",
     "https://eduki.com/de/material/2423336/steinzeit-zum-anfassen-gesamtpaket-4-hefte-4-lehrkraft-baende-projekttag-zeitleiste-kl-3-6"
    ],
-   "etag": "\"bdlrhbsmvq47sw\"",
+   "etag": "\"tx2af79dfv47qw\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
    "hash": "089b41750c50a6d1261f",
    "host": "materialnest.de",
@@ -11135,7 +11255,7 @@
     "https://eduki.com/de/material/2519060/zeitleiste-klasse-3-4-zeit-detektive-24-forscherkarten-suchbild-und-legespiel-zur-zeitleiste-von-der-steinzeit-bis-heute",
     "https://eduki.com/de/material/2519072/zeitrechnung-geschichte-klasse-5-6-zeit-detektive-vor-und-nach-christus-jahrhunderte-suchbild-und-legespiel"
    ],
-   "etag": "\"y03eola72b2jn6\"",
+   "etag": "\"2ihkz2r5iw2jl6\"",
    "first_seen": "2026-11-27T20:59:55+00:00",
    "hash": "f976404cae3fe9706956",
    "host": "materialnest.de",

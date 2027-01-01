@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T13:09:34+00:00",
+  "generated_at": "2027-01-01T13:42:34+00:00",
   "person": {
     "name": "Martin Schäpe",
     "url": "https://martin-schaepe.de",
@@ -148,6 +148,13 @@
       "items": [
         {
           "platform": "youtube",
+          "title": "Was macht »weil« mit dem Verb? Weil-Sätze mit Wortkarten und Feldertafel | Grammatik Grundschule",
+          "url": "https://www.youtube.com/shorts/T2OLyJdYRuk",
+          "date": "2027-01-01",
+          "image": "https://i1.ytimg.com/vi/T2OLyJdYRuk/hqdefault.jpg"
+        },
+        {
+          "platform": "youtube",
           "title": "Warum heißt der Teutoburger Wald so? #Geschichte",
           "url": "https://www.youtube.com/shorts/pjcieociPKI",
           "date": "2026-12-31",
@@ -222,13 +229,6 @@
           "url": "https://www.youtube.com/watch?v=NOCwlW3OwW8",
           "date": "2026-12-28",
           "image": "https://i3.ytimg.com/vi/NOCwlW3OwW8/hqdefault.jpg"
-        },
-        {
-          "platform": "youtube",
-          "title": "„Schaut zu Hause das Video“ ist noch kein Flipped Classroom",
-          "url": "https://www.youtube.com/shorts/bPwIcq8Neh8",
-          "date": "2026-12-28",
-          "image": "https://i3.ytimg.com/vi/bPwIcq8Neh8/hqdefault.jpg"
         }
       ]
     },
